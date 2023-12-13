@@ -8,4 +8,4 @@ In general, references to author and work should follow LSJ for Greek and TLL fo
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/a2ba4dd2-bb68-4d98-ad59-ffebf5d39208" width="75%" />
 
 ## Single-letter abbreviations 
-For authors that have single-letter abbreviations in LSJ, use the abbreviations in the [Oxford Classical Dictionary](https://oxfordre.com/classics/page/3993) instead. Thus, Soph., Eur., Aesch., etc., are preferable to S., E., A., etc.
+For authors that have single-letter abbreviations in LSJ, use the abbreviations in the [Oxford Classical Dictionary](https://oxfordre.com/classics/page/3993) instead. Thus, Soph., Eur., Aesch., Thuc., etc., are preferable to S., E., A., Th., etc.
