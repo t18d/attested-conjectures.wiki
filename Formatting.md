@@ -3,11 +3,12 @@
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="75%" />
 
 # Ref.
-Follow LSJ for Greek but use [OCD](https://oxfordre.com/classics/page/3993) when LSJ has [single-letter abbreviations]() for an author. 
+For Greek, follow LSJ but use [OCD’s](https://oxfordre.com/classics/page/3993) when LSJ has [single-letter abbreviations](#single-letter-abbreviations) for an author. Supplement this with [DGE](http://dge.cchs.csic.es/lst/2lst1.htm) and [RE](https://de.m.wikipedia.org/wiki/Liste_der_Abkürzungen_antiker_Autoren_und_Werktitel) when an author or work is not in LSJ.
 
-Follow TLL for Latin.
+For Latin, follow TLL.
 
-Exceptions are noted below.
+Exceptions for individual authors are noted below.
+
 ## Isocrates 
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/a2ba4dd2-bb68-4d98-ad59-ffebf5d39208" width="75%" />
 
