@@ -1,7 +1,3 @@
-# Year
-## Dating formula for early critics
-<img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="75%" />
-
 # Ref.
 For Greek, follow LSJ but use [OCD’s](https://oxfordre.com/classics/page/3993) when LSJ has [single-letter abbreviations](#single-letter-abbreviations) for an author. Supplement this with [DGE](http://dge.cchs.csic.es/lst/2lst1.htm) and [RE](https://de.m.wikipedia.org/wiki/Liste_der_Abkürzungen_antiker_Autoren_und_Werktitel) when an author or work is not in LSJ.
 
@@ -18,3 +14,12 @@ Exceptions for individual authors are noted below.
 
 ## Single-letter abbreviations
 For authors that have single-letter abbreviations in LSJ, use the abbreviations in [OCD](https://oxfordre.com/classics/page/3993) instead. Thus, Soph., Eur., Aesch., Thuc., Dem., etc., are preferable to S., E., A., Th., D., etc.
+
+# Paradosis
+Whenever possible, this column aims to capture not just what other readings are available in the tradition but specifically the one that were available to the critic at the time an emendation was made. Help with improving the accuracy here is most welcome.
+
+The text printed in NA<sup>28</sup> is used for NT conjectures, following upstream practice.
+
+# Year
+## Dating formula for early critics
+<img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="75%" />
