@@ -1,1 +1,3 @@
-A Guide for Contributors
+This [database](https://t18d.github.io/attested-conjectures/) was created in December 2023 by [Samuel Forrest](https://github.com/Adoria298) of St John’s College, Oxford. He was responsible for updating Kenyon (1914) and Grenfell (1919) with P.Oxy. I-XLIX and most of the scripting of the database. The resulting collection has since been greatly augmented from other sources, and is expected to reach at least 5000 entries.
+
+The schema was designed to harmonise with that used in the [Amsterdam Database of NT Conjectures](https://ntvmr.uni-muenster.de/nt-conjectures-attribution). 
