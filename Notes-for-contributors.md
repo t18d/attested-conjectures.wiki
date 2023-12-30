@@ -55,3 +55,6 @@ These may be dated through published biographies or archival records. Self-repor
 This aims to give enough information to locate the relevant manuscript sources. Sigla used in the best available edition of the material at the time of the creation of an entry are usually included to aid cross-reference with critical editions.
 
 For papyri, a [Checklist](https://papyri.info/docs/checklist)-style citation is given when this is available.
+
+# Rem.
+This can record a papyrus reading, the relevant bibliography, or anything that is noteworthy about an emendation or critic. 
