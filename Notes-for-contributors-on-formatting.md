@@ -3,7 +3,7 @@ For Greek, follow LSJ but use [OCD’s](https://oxfordre.com/classics/page/3993)
 
 For Latin, follow TLL.
 
-Exceptions for individual authors are noted below.
+More detailed instructions for individual authors are noted below.
 
 ## Isocrates 
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/a2ba4dd2-bb68-4d98-ad59-ffebf5d39208" width="75%" />
@@ -19,6 +19,9 @@ For authors that have single-letter abbreviations in LSJ, use the abbreviations 
 Whenever possible, this column aims to capture not just what other readings are available in the tradition but specifically the one that were available to the critic at the time an emendation was made. Help with improving the accuracy here is most welcome.
 
 The text printed in NA<sup>28</sup> is used for NT conjectures, following upstream practice.
+
+# Conjecture
+This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading found e.g. in a papyrus tends to be recorded in Rem. The practice has only been observed as far as such a distinction is made in the source, however, and improvements are welcome on this front.
 
 # Year
 ## Dating formula for early critics
