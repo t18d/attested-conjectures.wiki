@@ -3,7 +3,11 @@
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="75%" />
 
 # Ref.
-In general, references to author and work should follow LSJ (supplemented by [OCD](https://oxfordre.com/classics/page/3993)) for Greek and TLL for Latin. Exceptions are noted below.
+Follow LSJ for Greek but use [OCD](https://oxfordre.com/classics/page/3993) when LSJ has [single-letter abbreviations]() for an author. 
+
+Follow TLL for Latin.
+
+Exceptions are noted below.
 ## Isocrates 
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/a2ba4dd2-bb68-4d98-ad59-ffebf5d39208" width="75%" />
 
@@ -11,5 +15,5 @@ In general, references to author and work should follow LSJ (supplemented by [OC
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/00bd0375-06f1-4cae-b0f6-64188379966e" width="75%" />
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/72d71c5b-6d24-412f-8aa6-4dd9f9d927b3" width="75%" />
 
-## Single-letter abbreviations 
+## Single-letter abbreviations
 For authors that have single-letter abbreviations in LSJ, use the abbreviations in [OCD](https://oxfordre.com/classics/page/3993) instead. Thus, Soph., Eur., Aesch., Thuc., Dem., etc., are preferable to S., E., A., Th., D., etc.
