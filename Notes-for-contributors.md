@@ -43,7 +43,7 @@ These are frequently given with single initial when this is enough to find them 
 This aims to record the year in which an emendation was made, whether or not it was published at the time. 
 
 ## Posthumous emendations
-An attempt has been made to date these to the period during which an emendation was made, rather than the publication date. This often means [no precise date]() can be given.
+An attempt has been made to date these to the period during which an emendation was made, rather than the publication date. This often means [no precise date](#year-not-known) can be given.
 
 ## Unpublished emendations
 These may be dated through published biographies or archival records. Self-reported emendations cannot be verified and are excluded.
