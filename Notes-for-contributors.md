@@ -21,7 +21,23 @@ Whenever possible, this column aims to capture not just what other readings are 
 The text printed in NA<sup>28</sup> is used for NT conjectures, following upstream practice.
 
 # Conjecture
-This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading found e.g. in a papyrus tends to be recorded in Rem. The practice has only been observed as far as such a distinction is made in the source, however, and improvements are welcome on this front.
+This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading found e.g. in a papyrus tends to be recorded in Rem. The practice has only been observed when this  information is readily available in the source, however, and improvements are welcome on this front.
+
+# Author
+This is the name of the critic. Five categories are distinguished:
+## Famous critics
+These are well-known names in classical scholarship that need no further identification. They are represented by surname alone.
+## Less-known critics 
+They are identified by the given name or multiple initials, depending on what they published under.
+## Single initial
+Critics identified with a single initial are of three kinds:
+### Past critics 
+#### The namesakes
+Less-known critics who have a famous name are thus identified, e.g. L. Dindorf.
+#### The unknown 
+These are names of which only the initial has been identified and for which a N&Q note would be welcome.
+### Living critics
+These are frequently given with single initial when this is enough to find them through search engines.
 
 # Year
 ## Dating formula for early critics
