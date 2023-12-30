@@ -40,5 +40,13 @@ These are names of which only the initial has been identified and for which a N&
 These are frequently given with single initial when this is enough to find them through search engines.
 
 # Year
-## Dating formula for early critics
+This aims to record the year in which an emendation was made, whether or not it was published at the time. 
+
+## Posthumous emendations
+An attempt has been made to date these to the period during which an emendation was made, rather than the publication date. This often means [no precise date]() can be given.
+
+## Unpublished emendations
+These may be dated through published biographies or archival records. Self-reported emendations cannot be verified and are excluded.
+
+## Year not known
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="75%" />
