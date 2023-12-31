@@ -52,7 +52,7 @@ These may be dated through published biographies or archival records. Self-repor
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="75%" />
 
 # Attested Place
-This aims to give enough information to locate the relevant manuscript sources. Sigla used in the best available edition of the material at the time of the creation of an entry are usually included to aid cross-reference with critical editions.
+This aims to give enough information to locate the relevant manuscript sources. Sigla used in the best available edition of the material at the time of the creation of an entry are usually included to facilitate use with critical editions.
 
 For papyri, a [Checklist](https://papyri.info/docs/checklist)-style citation is given when this is available.
 
