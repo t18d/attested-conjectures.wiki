@@ -64,7 +64,7 @@ Sources are reported selectively. In general, direct tradition takes precedence 
 
 Sigla used in the best available edition of the material at the time of the creation of an entry are included to facilitate use with critical editions. 
 
-When more than two sources are cited, only sigla are used to avoid overloading the entry. The full citation can usually be found in a nearby entry.
+When more than two sources are cited or when there is a qualification, only sigla are used to avoid overloading the entry. The full citation can usually be found in a nearby entry.
 
 # Rem.
 This can record a papyrus reading, the relevant bibliography, or anything that is noteworthy about an emendation or critic. 
