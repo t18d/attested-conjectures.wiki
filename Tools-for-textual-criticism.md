@@ -4,4 +4,4 @@ Documents not already mentioned in [Zeztel](https://t18d.github.io/attested-conj
 
 [Sigla for Euripidean Manuscripts](https://euripidesscholia.org/EurSch2023_SiglaTable.html) (Donald Mastronarde)
 
-[Thucydides MSS Used by Poppo, Arnold, Other Old Editors]() (†Karl Maurer)
+[Thucydides MSS Used by Poppo, Arnold, Other Old Editors](https://github.com/t18d/attested-conjectures/raw/main/assets/Thucydides%20MSS%20Used%20by%20Poppo%2C%20Arnold%2C%20Other%20Old%20Editors.pdf) (†Karl Maurer)
