@@ -40,7 +40,11 @@ These are names of which only the initial has been identified and for which a N&
 These are frequently given with single initial when this is enough to find them through search engines.
 
 # Year
-This aims to record the year in which an emendation was made, whether or not it was published at the time. 
+This aims to record the year in which an emendation was made, whether or not it was published at the time.
+
+A range indicates the emendation is known to have been made in a multi-volume work; help to identify which volume is much appreciated.
+
+Future editors are encouraged to be forthcoming about where they obtained their knowledge by following the best practice of disclosing a list of _recentiorum commentationes_.
 
 ## Posthumous emendations
 An attempt has been made to date these to the period during which an emendation was made, rather than the publication date. This often means [no precise date](#year-not-known) can be given.
@@ -48,7 +52,7 @@ An attempt has been made to date these to the period during which an emendation 
 ## Unpublished emendations
 These may be dated through published biographies or archival records. Self-reported emendations cannot be verified and are excluded.
 
-## Year not known
+## When no date is known
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="75%" />
 
 # Attested Place
