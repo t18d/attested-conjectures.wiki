@@ -16,7 +16,7 @@ More detailed instructions for individual authors are noted below.
 For authors that have single-letter abbreviations in LSJ, use the abbreviations in [OCD](https://oxfordre.com/classics/page/3993) instead. Thus, Soph., Eur., Aesch., Thuc., Dem., etc., are preferable to S., E., A., Th., D., etc.
 
 # Paradosis
-Whenever possible, this column aims to capture not just what other readings are available in the tradition but specifically the one that were available to the critic at the time an emendation was made. Help with improving the accuracy here is most welcome.
+Whenever possible, this column aims to capture not just what other readings are available in the tradition but specifically ones that were actually available to the critic at the time an emendation was made. Help with improving the accuracy here is most welcome.
 
 The text printed in NA<sup>28</sup> is used for NT conjectures, following upstream practice.
 
@@ -56,9 +56,11 @@ These may be dated through published biographies or archival records. Self-repor
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="75%" />
 
 # Attested Place
-This aims to give enough information to locate the relevant manuscript sources. Sigla used in the best available edition of the material at the time of the creation of an entry are usually included to facilitate use with critical editions.
+This aims to give enough information to help locate the relevant manuscript sources. Sigla used in the best available edition of the material at the time of the creation of an entry are usually included to facilitate use with critical editions.
 
-For papyri, a [Checklist](https://papyri.info/docs/checklist)-style citation is given when this is available.
+Sources available in apparatuses are reported selectively here. In general, direct tradition takes precedence over indirect tradition; unqualified sources are cited over qualified ones; when a papyrus is cited, no codex is further recorded.
+
+For papyri, a [Checklist](https://papyri.info/docs/checklist)-style citation is given when it is available.
 
 # Rem.
 This can record a papyrus reading, the relevant bibliography, or anything that is noteworthy about an emendation or critic. 
