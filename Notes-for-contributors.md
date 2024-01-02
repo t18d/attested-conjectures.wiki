@@ -44,7 +44,7 @@ This aims to record the year in which an emendation was made, whether or not it 
 
 A range indicates the emendation is known to have been made in a multi-volume work; help to identify which volume is much appreciated.
 
-Future editors are encouraged to be forthcoming about where they obtained their knowledge by following the best practice of disclosing a list of _recentiorum commentationes_.
+Future editors are urged to follow the best practice of disclosing a list of _recentiorum commentationes_.
 
 ## Posthumous emendations
 An attempt has been made to date these to the period during which an emendation was made, rather than the publication date. This often means [no precise date](#year-not-known) can be given.
