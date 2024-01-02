@@ -58,13 +58,13 @@ These may be dated through published biographies or archival records. Self-repor
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="75%" />
 
 # Attested Place
-This aims to give enough information to help locate the relevant manuscript sources.
+This aims to give just enough information to help locate the relevant source. For papyri, a [Checklist](https://papyri.info/docs/checklist)-style citation is given whenever it is available.
 
-Sources available in apparatuses are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified sources are cited over qualified ones; when a papyrus exists, no codex is further reported.
+Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified manuscripts are cited over qualified ones; when a papyrus exists, no codex is further cited.
 
-Sigla used in the best available edition of the material at the time of the creation of an entry are included to facilitate use with critical editions. When a qualified source is cited by sigla alone to save space, the full citation is usually given in a nearby entry.
+Sigla used in the best available edition of the material at the time of the creation of an entry are included to facilitate use with critical editions. 
 
-For papyri, a [Checklist](https://papyri.info/docs/checklist)-style citation is given when it is available.
+When more than two sources are cited, only sigla are used to avoid overloading the entry. The full citation can usually be found in a nearby entry.
 
 # Rem.
 This can record a papyrus reading, the relevant bibliography, or anything that is noteworthy about an emendation or critic. 
