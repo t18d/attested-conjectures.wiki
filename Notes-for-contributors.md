@@ -1,3 +1,5 @@
+Although the methodology should be self-explanatory from perusing existing entries, these notes explain the rationale behind it and are arranged under the respective rubric.
+
 # Ref.
 For Greek, follow LSJ but use [OCD’s](https://oxfordre.com/classics/page/3993) when LSJ has [single-letter abbreviations](#single-letter-abbreviations) for an author. Supplement this with [DGE](http://dge.cchs.csic.es/lst/2lst1.htm) and [RE](https://de.m.wikipedia.org/wiki/Liste_der_Abkürzungen_antiker_Autoren_und_Werktitel) when an author or work is not in LSJ.
 
@@ -56,9 +58,11 @@ These may be dated through published biographies or archival records. Self-repor
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="75%" />
 
 # Attested Place
-This aims to give enough information to help locate the relevant manuscript sources. Sigla used in the best available edition of the material at the time of the creation of an entry are usually included to facilitate use with critical editions.
+This aims to give enough information to help locate the relevant manuscript sources.
 
-Sources available in apparatuses are reported selectively here. In general, direct tradition takes precedence over indirect tradition; unqualified sources are cited over qualified ones; when a papyrus is cited, no codex is further recorded.
+Sources available in apparatuses are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified sources are cited over qualified ones; when a papyrus exists, no codex is further reported.
+
+Sigla used in the best available edition of the material at the time of the creation of an entry are included to facilitate use with critical editions. When a qualified source is cited by sigla alone to save space, the full citation is usually given in a nearby entry.
 
 For papyri, a [Checklist](https://papyri.info/docs/checklist)-style citation is given when it is available.
 
