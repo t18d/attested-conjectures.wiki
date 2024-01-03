@@ -62,6 +62,8 @@ This aims to give just enough information to help locate the relevant source. Fo
 
 Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified manuscripts are cited over qualified ones; when a papyrus exists, no codex is further cited.
 
+It is likely that some of the manuscript readings cited here are themselves be the conjectures of the scribe or scholar. Where this is generally held to the case (e.g. Livineius’s ‘p’ or Paris. gr. 2886 for Sophocles), the reading is not recorded unless it is attested in a still earlier manuscript source.
+
 Sigla used in the best available edition of the material at the time of the creation of an entry are included to facilitate use with critical editions. 
 
 When two or more sources are cited, when there is a qualification, or when a siglum represents a group of manuscripts, sigla alone are given to avoid overloading the entry. The full citation can usually be found in a nearby entry.
