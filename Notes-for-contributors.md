@@ -69,4 +69,6 @@ Sigla used in the best available edition of the material at the time of the crea
 When two or more sources are cited, when there is a qualification, or when a siglum represents a group of manuscripts, sigla alone are given to avoid overloading the entry. The full citation can usually be found in a nearby entry.
 
 # Rem.
-This can record the exact papyrus reading, a qualification concerning a source (usually when full citation is given in the previous column), the relevant bibliography, or anything that is noteworthy about an emendation or critic. 
+This can record the exact papyrus reading, a qualification concerning a source (usually when full citation is given in the previous column), the relevant bibliography, or anything that is noteworthy about an emendation or critic.
+
+When a group of emendations in the same author come from a single source, reference is usually given only at the first entry.
