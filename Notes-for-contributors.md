@@ -18,7 +18,7 @@ More detailed instructions for individual authors are noted below.
 For authors that have single-letter abbreviations in LSJ, use the abbreviations in [OCD](https://oxfordre.com/classics/page/3993) instead. Thus, Soph., Eur., Aesch., Thuc., Dem., etc., are preferable to S., E., A., Th., D., etc.
 
 # Paradosis
-Whenever possible, this column aims to capture not just what other readings are available in the tradition but specifically ones that were actually available to the critic at the time an emendation was made. Help with improving the accuracy here is most welcome.
+This column aims to capture not just what other readings are available in the tradition but specifically ones that were actually available to the critic at the time an emendation was made, whenever such information is available or can be inferred from the apparatus. Help with improving the accuracy here is most welcome.
 
 The text printed in NA<sup>28</sup> is used for NT conjectures, following upstream practice.
 
@@ -64,7 +64,7 @@ Sources are reported selectively. In general, direct tradition takes precedence 
 
 Sigla used in the best available edition of the material at the time of the creation of an entry are included to facilitate use with critical editions. 
 
-When two or more sources are cited or when there is a qualification, sigla alone are used to avoid overloading the entry. The full citation can usually be found in a nearby entry.
+When two or more sources are cited, when there is a qualification, or when a siglum represents a group of manuscripts, sigla alone are given to avoid overloading the entry. The full citation can usually be found in a nearby entry.
 
 # Rem.
-This can record a papyrus reading, the relevant bibliography, or anything that is noteworthy about an emendation or critic. 
+This can record the exact papyrus reading, a qualification concerning a source (usually when full citation is given in the previous column), the relevant bibliography, or anything that is noteworthy about an emendation or critic. 
