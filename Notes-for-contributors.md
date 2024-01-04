@@ -26,7 +26,7 @@ This column aims to capture not just what other readings are available in the tr
 The text printed in NA<sup>28</sup> is used for NT conjectures, following upstream practice.
 
 # Conjecture
-This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading found e.g. in a papyrus tends to be recorded in Rem. (unless it’s just the absence of diacritics). The practice has only been observed when this  information is readily available in the source, however, and improvements are welcome on this front.
+This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading found in manuscripts are recorded in Rem. The two readings are combined in this column, however, whenever this is unlikely to cause confusion.
 
 # Author
 This is the name of the critic. Five categories are distinguished:
