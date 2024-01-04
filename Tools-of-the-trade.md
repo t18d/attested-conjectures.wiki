@@ -4,7 +4,7 @@ Documents not already mentioned in [Zeztel](https://t18d.github.io/attested-conj
 
 [Textual problems in Ar. Thesm.](https://github.com/t18d/attested-conjectures/raw/main/assets/Textual%20problems%20in%20Ar.%20Thesm..pdf) (Colin Austin)
 
-> on Biset, Ellebodius, Casaubon, Faber, Bentley, Daubuz,
+> on Biset, Chrestien, Ellebodius, Casaubon, Faber, Bentley, Daubuz,
 Kaibel, Wilamowitz and early editions
 
 [Sigla for Euripidean Manuscripts](https://euripidesscholia.org/EurSch2023_SiglaTable.html) (Donald Mastronarde)
