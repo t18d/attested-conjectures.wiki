@@ -5,7 +5,10 @@ For Greek, follow LSJ but use [OCD’s](https://oxfordre.com/classics/page/3993)
 
 For Latin, follow TLL.
 
-More detailed instructions for individual authors are noted below.
+More detailed instructions for the works of individual authors are noted below.
+
+## Aristophanes
+Use OCD’s abbreviations.
 
 ## Isocrates 
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/a2ba4dd2-bb68-4d98-ad59-ffebf5d39208" width="75%" />
