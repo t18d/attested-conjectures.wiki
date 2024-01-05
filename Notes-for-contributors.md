@@ -8,7 +8,7 @@ For Latin, follow TLL.
 More detailed instructions are noted below.
 
 ## Fragments
-Emendations are reported under different authors depending on the nature of the source where it is attested:
+Emendations concerning fragmentary texts are reported under different authors depending on the nature of the source where it is attested:
 
 ### Direct tradition
 If the paradosis comes from an indirect tradition but the source where an emendation is attested belongs to the direct tradition, the emendation is reported under the original author.
