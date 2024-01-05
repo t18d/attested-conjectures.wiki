@@ -11,10 +11,10 @@ More detailed instructions are noted below.
 Emendations concerning fragmentary texts are reported under different authors depending on the nature of the source where it is attested:
 
 ### Direct tradition
-If the paradosis comes from an indirect tradition but the source where an emendation is attested belongs to the direct tradition, the emendation is reported under the original author.
+If the paradosis represents an indirect tradition but the source where an emendation is attested belongs to the direct tradition, the emendation is reported under the original author.
 
 ### Another indirect tradition 
-If the paradosis comes from an indirect tradition and the source another indirect tradition, the emendation is reported under the original author.
+If the paradosis represents an indirect tradition and the source another indirect tradition, the emendation is reported under the original author.
 
 ### Same indirect tradition 
 If the source belongs to the same indirect tradition as paradosis (i.e. it’s just a different manuscript), the emendation is reported under the author of the indirect tradition.
