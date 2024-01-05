@@ -5,7 +5,19 @@ For Greek, follow LSJ but use [OCD’s](https://oxfordre.com/classics/page/3993)
 
 For Latin, follow TLL.
 
-More detailed instructions for the works of individual authors are noted below.
+More detailed instructions are noted below.
+
+## Fragments
+Emendations are reported under different authors depending on the nature of the source where it is attested:
+
+### Direct tradition
+If the paradosis comes from an indirect tradition but the source where an emendation is attested belongs to the direct tradition, the emendation is reported under the original author.
+
+### Another indirect tradition 
+If the paradosis comes from an indirect tradition and the source another indirect tradition, the emendation is reported under the original author.
+
+### Same indirect tradition 
+If the source belongs to the same indirect tradition as paradosis (i.e. it’s just a different manuscript), the emendation is reported under the author of the indirect tradition.
 
 ## Aristophanes
 Use OCD’s abbreviations.
@@ -30,17 +42,23 @@ This aims to capture the exact letters and accentuation as proposed by the criti
 
 # Author
 This is the name of the critic. Five categories are distinguished:
+
 ## Famous critics
 These are well-known names in classical scholarship that need no further identification. They are represented by surname alone.
 ## Less-known critics 
+
 They are identified by the given name or multiple initials, depending on what they published under.
 ## Single initial
+
 Critics identified with a single initial are of three kinds:
+
 ### Past critics 
 #### The namesakes
 Less-known critics who have a famous name are thus identified, e.g. L. Dindorf.
+
 #### The unknown 
 These are names of which only the initial has been identified and for which a N&Q note would be welcome.
+
 ### Living critics
 These are frequently given with single initial when this is enough to find them through search engines.
 
