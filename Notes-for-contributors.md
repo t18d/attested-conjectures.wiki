@@ -65,9 +65,9 @@ These are frequently given with single initial when this is enough to find them 
 # Year
 This aims to record the year in which an emendation was made, whether or not it was published at the time.
 
-A range indicates the emendation is known to have been made in a multi-volume work; help to identify which volume is much appreciated.
+A range indicates the emendation is known to have been made in a multi-volume work or one of several works; help to date more precisely is much appreciated.
 
-Future editors are urged to follow the best practice of disclosing a list of _recentiorum commentationes_.
+Future editors are urged to follow the best practice of disclosing a list of _recentiorum commentationes_ or _index philologorum_.
 
 ## Posthumous emendations
 An attempt has been made to date these to the period during which an emendation was made, rather than the publication date. This often means [no precise date](#year-not-known) can be given.
