@@ -2,6 +2,10 @@ Documents not already mentioned in [Zeztel](https://t18d.github.io/attested-conj
 
 [Commonest Abbreviations, Signs, Etc. Used in the Apparatus to a Classical Text](https://github.com/t18d/attested-conjectures/raw/main/assets/Commonest%20Abbreviations%2C%20Signs%2C%20Etc.%20Used%20in%20the%20Apparatus%20to%20a%20Classical%20Text.pdf) (Karl Maurer/Scott Scullion)
 
+[Greek Unicode Issues](https://web.archive.org/web/20110523213507/http://www.tlg.uci.edu/~opoudjis//unicode/unicode.html)
+
+> Nick Nicholas’s wide-ranging series from his TLG years.
+
 [Textual problems in Ar. _Thesm._](https://github.com/t18d/attested-conjectures/raw/main/assets/Textual%20problems%20in%20Ar.%20Thesm..pdf) (Colin Austin)
 
 > on Biset, Chrestien, Ellebodius, Casaubon, Faber, Bentley, Daubuz,
