@@ -1,16 +1,19 @@
-This page collects terminology that editors use to indicate an attested conjectural emendation. Notable representatives are given.
+This page collects terminology that editors use to indicate an attested conjectural emendation. Notable representatives are given. Editors marked as ‘ambiguous’ use the same method to record cases of a critic supporting a known manuscript reading.
 
-**coniecerat _name_:** West, Alberti, Pfeiffer, Theodoridis
+&nbsp;  
+**coniecera(n)t _name_:** West, Alberti, Pfeiffer, Theodoridis, Conte
 
 > **(_reading_ coniecera(n)t _name_)**: an emendation that comes close to what’s later attested in manuscript, _usu_ enclosed in parentheses
 
 Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n)t _name_**, **addidera(n)t _name_**, **scripsera(n)t _name_**.
 
+**suo Marte _name_:** Conte
+
 **sicut coni. _name_:** Diggle
 
-**et _name_:** Dilts (ambiguous)
+**_sigla_ et _name_:** Dilts (ambiguous)
 
-**_reading_ _sigla_, _name_:** Lloyd-Jones-Wilson, Geymonat (ambiguous), Wilson
+**_sigla_, _name_:** Lloyd-Jones-Wilson, Geymonat (ambiguous), Wilson
 
 **iam _name_:** passim
 
