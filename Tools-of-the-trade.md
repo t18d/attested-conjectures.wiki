@@ -5,7 +5,7 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 
 [Greek Unicode Issues](https://web.archive.org/web/20110523213507/http://www.tlg.uci.edu/~opoudjis//unicode/unicode.html)
 
-> Nick Nicholas’s wide-ranging series from his TLG years.
+> Nick Nicholas’s wide-ranging series from his TLG years
 
 [Textual problems in Ar. _Thesm._](https://github.com/t18d/attested-conjectures/raw/main/assets/Textual%20problems%20in%20Ar.%20Thesm..pdf) (Colin Austin)
 
