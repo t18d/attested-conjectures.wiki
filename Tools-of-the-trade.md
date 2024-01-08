@@ -1,4 +1,4 @@
-Documents not already mentioned in [Zeztel](https://t18d.github.io/attested-conjectures/zetzel) are collected here for the convenience of budding critics.
+This page collects documents not already mentioned in [Zeztel’s bibliographical essay](https://t18d.github.io/attested-conjectures/zetzel) that are useful to the budding critic.
 
 [Commonest Abbreviations, Signs, Etc. Used in the Apparatus to a Classical Text](https://github.com/t18d/attested-conjectures/raw/main/assets/Commonest%20Abbreviations%2C%20Signs%2C%20Etc.%20Used%20in%20the%20Apparatus%20to%20a%20Classical%20Text.pdf) (Karl Maurer/Scott Scullion)
 
