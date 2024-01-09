@@ -11,6 +11,8 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **sicut coni. _name_:** Diggle
 
+**(et coni. _name_):** Fränkel
+
 **_sigla_ et _name_:** Dilts (ambiguous)
 
 **_sigla_, _name_:** Lloyd-Jones-Wilson, Geymonat (ambiguous), Wilson
