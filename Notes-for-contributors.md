@@ -87,7 +87,7 @@ It is likely that some of the manuscript readings cited here are themselves be t
 
 Sigla used in the best available edition of the material at the time of the creation of an entry are included to facilitate use with critical editions. 
 
-When two or more sources are cited, when there is a qualification, or when a siglum represents a group of manuscripts, sigla alone are given to avoid overloading the entry. The full citation can usually be found in a nearby entry.
+When two or more sources are cited, when there is a qualification, or when a siglum represents a group of manuscripts, sigla alone are given to avoid overloading the entry. The full citation can often be found in a nearby entry and is in any case available in editions.
 
 # Rem.
 This can record the exact papyrus reading, a qualification concerning a source (usually when full citation is given in the previous column), the relevant bibliography, or anything that is noteworthy about an emendation or critic.
