@@ -11,7 +11,7 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **sicut coni. _name_:** Diggle
 
-**idem coni. _name_:** Keller
+**idem coni. _name_:** Keller, Maslowski
 
 **(et coni. _name_):** Fränkel
 
