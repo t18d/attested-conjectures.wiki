@@ -13,7 +13,7 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **idem coni. _name_:** Keller, Maslowski
 
-**quod iam coni. _name_:** Sconocchia
+**ut _sigla_/quod iam coni. _name_:** Sconocchia
 
 **(et coni. _name_):** Fränkel
 
