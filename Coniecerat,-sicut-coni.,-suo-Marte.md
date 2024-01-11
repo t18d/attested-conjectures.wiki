@@ -13,7 +13,7 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **ut coni. _name_:** Westman
 
-**ut _sigla_/quod iam coni. _name_:** Sconocchia
+**quod iam coni. _name_:** Sconocchia
 
 **idem coni. _name_:** Keller, Maslowski
 
