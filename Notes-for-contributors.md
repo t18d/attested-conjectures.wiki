@@ -54,7 +54,7 @@ Critics identified with a single initial are of three kinds:
 
 ### Past critics 
 #### The namesakes
-Less-known critics who have a famous name are thus identified, e.g. L. Dindorf.
+Less-known critics who have a famous name but who can still be easily identified, e.g. L. Dindorf, P. Manutius. 
 
 #### The unknown 
 These are names of which only the initial has been identified and for which a N&Q note would be welcome.
@@ -63,7 +63,7 @@ These are names of which only the initial has been identified and for which a N&
 These are frequently given with single initial when this is enough to find them through search engines.
 
 # Year
-This aims to record the year in which an emendation was made, whether or not it was published at the time.
+This usually records the year when an emendation was first published, including posthumously. When priority may be at issue, however, an attempt has been made to indicate instead the period during which the emendation was actually made (but not published).
 
 A range indicates the emendation is known to have been made in a multi-volume work or one of several works; help to date more precisely is much appreciated.
 
