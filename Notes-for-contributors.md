@@ -63,14 +63,14 @@ These are names of which only the initial has been identified and for which a N&
 These are frequently given with single initial when this is enough to find them through search engines.
 
 # Year
-This usually records the year when an emendation was first published, including posthumously. When priority may be at issue, however, an attempt has been made to indicate instead the period during which the emendation was actually made (but not published).
-
 A range indicates the emendation is known to have been made in a multi-volume work or one of several works; help to date more precisely is much appreciated.
 
 Future editors are urged to follow the best practice of disclosing a list of _recentiorum commentationes_ or _index philologorum_.
 
 ## Posthumous emendations
-An attempt has been made to date these to the period during which an emendation was made, rather than the publication date. This often means [no precise date](#year-not-known) can be given.
+Year of posthumous publication is usually recorded.
+
+When priority may be at issue, however, an attempt has been made to date these to the period during which an emendation was actually made, rather than the publication date. This often means [no precise date](#year-not-known) can be given.
 
 ## Unpublished emendations
 These may be dated through published biographies or archival records. Self-reported emendations cannot be verified and are excluded.
