@@ -11,7 +11,7 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **sicut coni. _name_:** Diggle
 
-**ut coni. _name_:** Westman, Hermes
+**ut coni. _name_:** Hine, Westman, Hermes
 
 **quod iam coni. _name_:** Sconocchia
 
