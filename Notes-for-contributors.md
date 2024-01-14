@@ -76,19 +76,24 @@ When priority may be at issue, however, an attempt has been made to date these t
 These may be dated through published biographies or archival records. Self-reported emendations cannot be verified and are excluded.
 
 ## When no date is known
-<img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="75%" />
+<img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="50%" />
 
 # Attested Place
 This aims to give just enough information to help locate the relevant source. For papyri, a [Checklist](https://papyri.info/docs/checklist)-style citation is given whenever it is available.
 
+## Multiple sources
 Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified manuscripts are cited over qualified ones. When manuscripts from different periods are available, only the earliest tends to be cited.
 
-It is likely that some of the manuscript readings cited here are themselves be the conjectures of the scribe or scholar. Where this is generally held to the case (e.g. Livineius’s ‘p’ or Paris. gr. 2886 for Sophocles), the reading is not recorded unless it is attested in a still earlier manuscript source.
+## Conjectures in manuscript
+It is likely that some of the manuscript readings cited here are themselves be the conjectures of the scribe or scholar. Where this is generally held to the case (e.g. Livineius’s ‘p’ or Paris. gr. 2886 for Sophocles), that manuscript is not considered evidence of attestation.
 
-Sigla used in the best available edition of the material at the time of the creation of an entry are included to facilitate use with critical editions. When a manuscript is not cited in the latest edition, the siglum in an earlier edition (which should be added to the project’s bibliography) is used.
+## Sigla
+Sigla used in the best available edition of the material at the time of the creation of an entry are included to facilitate use with critical editions. When a manuscript is not cited in that edition, the siglum in an earlier edition (which should be added to the project’s bibliography) is used.
 
-When two or more sources are cited, when there is a qualification, or when a siglum represents a group of manuscripts, sigla alone are given to avoid overloading the entry. The full citation can often be found in a nearby entry and is in any case available in editions.
+## Qualifications
+When two or more sources are cited, when there is a qualification, or when a siglum represents a group of manuscripts, sigla alone are given to avoid overloading the entry. The full citation can often be found in a nearby entry, and is otherwise available in editions.
 
+### Superscripts
 HTML is kept to a minimum in the raw CSV file. Superscripts are used only when a siglum itself contains numbers.
 
 # Rem.
