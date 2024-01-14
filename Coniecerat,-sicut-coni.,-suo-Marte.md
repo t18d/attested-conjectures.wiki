@@ -9,7 +9,7 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **suo Marte _name_:** Conte
 
-**sicut coni. _name_:** Diggle
+**sicut coni. _name_:** Diggle, Clausen
 
 **ut coni. _name_:** Hine, Westman, Hermes
 
