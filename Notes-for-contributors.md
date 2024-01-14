@@ -81,7 +81,7 @@ These may be dated through published biographies or archival records. Self-repor
 # Attested Place
 This aims to give just enough information to help locate the relevant source. For papyri, a [Checklist](https://papyri.info/docs/checklist)-style citation is given whenever it is available.
 
-Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified manuscripts are cited over qualified ones; when a papyrus exists, no codex is further cited.
+Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified manuscripts are cited over qualified ones. When manuscripts from different periods are available, only the earliest tends to be cited.
 
 It is likely that some of the manuscript readings cited here are themselves be the conjectures of the scribe or scholar. Where this is generally held to the case (e.g. Livineius’s ‘p’ or Paris. gr. 2886 for Sophocles), the reading is not recorded unless it is attested in a still earlier manuscript source.
 
