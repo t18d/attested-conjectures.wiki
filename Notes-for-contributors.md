@@ -89,6 +89,8 @@ Sigla used in the best available edition of the material at the time of the crea
 
 When two or more sources are cited, when there is a qualification, or when a siglum represents a group of manuscripts, sigla alone are given to avoid overloading the entry. The full citation can often be found in a nearby entry and is in any case available in editions.
 
+HTML is kept to a minimum in the raw CSV file. Superscripts are used only when a siglum itself contains numbers.
+
 # Rem.
 This can record the exact papyrus reading, a qualification concerning a source (usually when full citation is given in the previous column), the relevant bibliography, or anything that is noteworthy about an emendation or critic.
 
