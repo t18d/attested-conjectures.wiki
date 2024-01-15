@@ -33,4 +33,4 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **so _name_:** passim
 
-
+**Eclectic:** J. Willis
