@@ -53,7 +53,7 @@ They are identified by the given name or multiple initials.
 The name a critic published under is given.
 
 ### The ancients 
-The name a critic is commonly known by today is given. The lemma on Wikipedia is used whenever an entry is available there.
+The name a critic is commonly known by today is given. The lemma on Wikipedia is used if an article is available there, except when a different spelling is usually found in classical scholarship.
 
 ## Single initial
 Critics identified with a single initial are of three kinds:
