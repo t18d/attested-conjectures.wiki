@@ -13,6 +13,8 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **ut coni. _name_:** Hine, Westman, Hermes
 
+**_sigla_, _name_ ex. coni.:** Luck
+
 **quod iam coni. _name_:** Sconocchia
 
 **idem coni. _name_:** Keller, Maslowski
