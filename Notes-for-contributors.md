@@ -35,21 +35,27 @@ For authors that have single-letter abbreviations in LSJ, use the abbreviations 
 # Paradosis
 This column aims to capture not just what other readings are available in the tradition but specifically ones that were actually available to the critic at the time an emendation was made, whenever such information is available or can be inferred from the apparatus. Help with improving the accuracy here is most welcome.
 
-The text printed in NA<sup>28</sup> is used for NT conjectures, following upstream practice.
+The text printed in NA<sup>28</sup> is used for NT conjectures, following upstream.
 
 # Conjecture
 This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading found in manuscripts are recorded in Rem. The two readings are combined in this column, however, whenever this is unlikely to cause confusion.
 
 # Author
-This is the name of the critic. Five categories are distinguished:
+This is the name of the critic. Five categories can be distinguished:
 
 ## Famous critics
 These are well-known names in classical scholarship that need no further identification. They are represented by surname alone.
+
 ## Less-known critics 
+They are identified by the given name or multiple initials.  
 
-They are identified by the given name or multiple initials, depending on what they published under.
+### The moderns
+The name a critic published under is given.
+
+### The ancients 
+The name a critic is commonly known by today is given. The lemma on Wikipedia is used whenever an entry is available there.
+
 ## Single initial
-
 Critics identified with a single initial are of three kinds:
 
 ### Past critics 
