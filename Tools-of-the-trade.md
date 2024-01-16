@@ -18,4 +18,8 @@ Kaibel, Wilamowitz and early editions
 
 > also includes more detailed description of each manuscript 
 
+[Markland's notes on Juvenal](https://www.cambridge.org/core/journals/antichthon/article/abs/marklands-notes-on-juvenal/64A8479228ADD4EC01EFB8100B29B290) (James Willis)
+
+> ed. pr. of the marginalia 
+
 [Thucydides MSS Used by Poppo, Arnold, Other Old Editors](https://github.com/t18d/attested-conjectures/raw/main/assets/Thucydides%20MSS%20Used%20by%20Poppo%2C%20Arnold%2C%20Other%20Old%20Editors.pdf) (Karl Maurer)
