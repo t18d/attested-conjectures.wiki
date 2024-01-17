@@ -96,7 +96,7 @@ Sources are reported selectively. In general, direct tradition takes precedence 
 It is likely that some of the manuscript readings cited here are themselves be the conjectures of the scribe or scholar. Where this is generally held to the case (e.g. Livineius’s ‘p’ or Paris. gr. 2886 for Sophocles), that manuscript is not considered evidence of attestation.
 
 ## Sigla
-Sigla used in the best available edition of the material at the time of the creation of an entry are included to facilitate use with critical editions. When a manuscript is not cited in that edition, the siglum in an earlier edition (which should be added to the project’s bibliography) is used.
+Sigla used in the best available edition of the material at the time of the creation of an entry are included. When this is not the case, the edition used is found in the project bibliography.
 
 ## Qualifications
 When two or more sources are cited, when there is a qualification, or when a siglum represents a group of manuscripts, sigla alone are given to avoid overloading the entry. The full citation can often be found in a nearby entry, and is otherwise available in editions.
