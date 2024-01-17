@@ -90,7 +90,7 @@ These may be dated through published biographies or archival records. Self-repor
 This aims to give just enough information to help locate the relevant source. For papyri, a [Checklist](https://papyri.info/docs/checklist)-style citation is given whenever it is available.
 
 ## Multiple sources
-Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified manuscripts are cited over qualified ones. When manuscripts from different periods are available, only the earliest tends to be cited.
+Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified sources are cited over qualified ones. When manuscripts from different periods are available, only the earliest tends to be cited.
 
 ## Conjectures in manuscript
 It is likely that some of the manuscript readings cited here are themselves be the conjectures of the scribe or scholar. Where this is generally held to the case (e.g. Livineius’s ‘p’ or Paris. gr. 2886 for Sophocles), that manuscript is not considered evidence of attestation.
