@@ -33,9 +33,9 @@ Use OCD’s abbreviations.
 For authors that have single-letter abbreviations in LSJ, use the abbreviations in [OCD](https://oxfordre.com/classics/page/3993) instead. Thus, Soph., Eur., Aesch., Thuc., Dem., etc., are preferable to S., E., A., Th., D., etc.
 
 # Paradosis
-This column aims to capture not what other readings are available in the tradition but specifically the one(s) that was actually available to the critic at the time an emendation was made, whenever such information is available or can be inferred from the apparatus. A example is Markland in Willis (1996), where his working text was a variorum rather than the vulgate MSS.
+This column aims to capture not what other readings are available in the tradition but specifically the one(s) that was actually available to the critic at the time an emendation was made, whenever such information is available or can be inferred from the apparatus. An example is Markland in Willis (1996), where his working text was a variorum rather than the vulgate MSS. Help with improving the accuracy here is most welcome.
 
-Help with improving the accuracy here is most welcome.
+Neighbouring words are given when they offer clues to how the corruption may have occurred.
 
 The text printed in NA<sup>28</sup> is used for NT conjectures, following upstream.
 
