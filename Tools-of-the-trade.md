@@ -23,3 +23,7 @@ Kaibel, Wilamowitz and early editions
 > ed. pr. of the marginalia 
 
 [Thucydides MSS Used by Poppo, Arnold, Other Old Editors](https://github.com/t18d/attested-conjectures/raw/main/assets/Thucydides%20MSS%20Used%20by%20Poppo%2C%20Arnold%2C%20Other%20Old%20Editors.pdf) (Karl Maurer)
+
+[M. L. West and the British Philological Method](https://github.com/t18d/attested-conjectures/raw/main/assets/M_L_West_and_the_British_Philological_Me.pdf) (Alexander Nikolaev)
+
+> from the horse’s mouth 
