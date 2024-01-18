@@ -49,13 +49,7 @@ This is the name of the critic. Five categories can be distinguished:
 These are well-known names in classical scholarship that need no further identification. They are represented by surname alone.
 
 ## Less-known critics 
-They are identified by the given name or multiple initials.  
-
-### The moderns
-The name a critic published under is given.
-
-### The ancients 
-The name a critic is commonly known by today is given. The lemma on Wikipedia is used if an article is available there, except when a different spelling is usually found in classical scholarship.
+They are identified by the form of name a critic is commonly known by today. This is usually the lemma on Wikipedia if an article exists, except when another form is more commonly used in classical scholarship.
 
 ## Single initial
 Critics identified with a single initial are of three kinds:
