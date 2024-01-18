@@ -5,7 +5,7 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 
 [Greek Unicode Issues](https://web.archive.org/web/20110523213507/http://www.tlg.uci.edu/~opoudjis//unicode/unicode.html) (Nick Nicholas)
 
-> Nicholas’s wide-ranging series from his TLG years
+> a wide-ranging series from his TLG years
 
 [The Manuscript Tradition of Aeschines' Orations](https://www.jstor.org/stable/23061133) (Aubrey Diller)
 
@@ -16,11 +16,15 @@ Kaibel, Wilamowitz and early editions
 
 [Sigla for Euripidean Manuscripts](https://euripidesscholia.org/EurSch2023_SiglaTable.html) (Donald Mastronarde)
 
-> also includes more detailed description of each manuscript 
+> also has detailed description of each manuscript 
 
 [Markland's notes on Juvenal](https://www.cambridge.org/core/journals/antichthon/article/abs/marklands-notes-on-juvenal/64A8479228ADD4EC01EFB8100B29B290) (James Willis)
 
 > ed. pr.
+
+[In Defence of the Leiden Tactius](http://www.rhm.uni-koeln.de/110/Wellesley.pdf) (Kenneth Wellesley)
+
+> This juxtaposition of nonsense and of something a good deal better than common sense is our best guarantee that the good readings in L are not the product of an eccentric and gifted emendator, but reflect a tradition independent of, and in some ways superior to, that of the Second Medicean
 
 [Thucydides MSS Used by Poppo, Arnold, Other Old Editors](https://github.com/t18d/attested-conjectures/raw/main/assets/Thucydides%20MSS%20Used%20by%20Poppo%2C%20Arnold%2C%20Other%20Old%20Editors.pdf) (Karl Maurer)
 
