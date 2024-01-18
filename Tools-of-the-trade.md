@@ -28,7 +28,11 @@ Kaibel, Wilamowitz and early editions
 
 [Annotationum in C. Tacitum specimen primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en) (P. Petersen)
 
-> Gymn.-Programm ~Coblenz~ Kreuznach (1829–35) in Wellesley
+> Gymn.-Programm Kreuznach ~/Coblenz~ (1829–35) in Wellesley
+
+[Emendationes historiarum Taciti](https://www.google.com/books/edition/Emendationes_historiarum_Taciti/6CwUAAAAQAAJ?hl=en) (Carl Nipperdey)
+
+> Diss. Jena (1855) in Wellesley
 
 [Thucydides MSS Used by Poppo, Arnold, Other Old Editors](https://github.com/t18d/attested-conjectures/raw/main/assets/Thucydides%20MSS%20Used%20by%20Poppo%2C%20Arnold%2C%20Other%20Old%20Editors.pdf) (Karl Maurer)
 
