@@ -43,25 +43,30 @@ The text printed in NA<sup>28</sup> is used for NT conjectures, following upstre
 This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading found in manuscripts are recorded in Rem. The two readings are combined in this column, however, whenever this is unlikely to cause confusion.
 
 # Author
-This is the name of the critic. Five categories can be distinguished:
+This is the name of the critic. 
 
-## Famous critics
+## Spelling
+The spelling usually follows the lemma on Wikipedia if an article is available there, except when it differs from the one commonly used in classical scholarship.
+
+### German names
+The choice between _c_ and _k_ follows the critic’s own practice.
+
+## Styling
+A single given name is written out; otherwise, initials are used. Note the following exceptions:
+
+### Famous critics
 These are well-known names in classical scholarship that need no further identification. They are represented by surname alone.
 
-## Less-known critics 
-They are identified by the form of name a critic is commonly known by today. This is usually the lemma on Wikipedia if an article exists, except when another form is more commonly used in classical scholarship.
-
-## Single initial
+### Single initial
 Critics identified with a single initial are of three kinds:
 
-### Past critics 
 #### The namesakes
 Less-known critics who have a famous name but who can still be easily identified, e.g. L. Dindorf, P. Manutius. 
 
 #### The unknown 
 These are names of which only the initial has been identified and for which a N&Q note would be welcome.
 
-### Living critics
+#### Living critics
 These are frequently given with single initial when this is enough to find them through search engines.
 
 # Year
