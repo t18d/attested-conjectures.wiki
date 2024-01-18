@@ -1,4 +1,4 @@
-Although the methodology should be self-explanatory from perusing existing entries, these notes provide more detailed guidelines and are arranged by column.
+Although the methodology should be self-explanatory from perusing existing entries, these notes provide more detailed guidelines, arranged by column.
 
 # Ref.
 For Greek, follow LSJ but use [OCD’s](https://oxfordre.com/classics/page/3993) when LSJ has [single-letter abbreviations](#single-letter-abbreviations) for an author. Supplement this with [DGE](http://dge.cchs.csic.es/lst/2lst1.htm) and [RE](https://de.m.wikipedia.org/wiki/Liste_der_Abkürzungen_antiker_Autoren_und_Werktitel) when an author or work is not in LSJ.
