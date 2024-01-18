@@ -26,6 +26,10 @@ Kaibel, Wilamowitz and early editions
 
 > This juxtaposition of nonsense and of something a good deal better than common sense is our best guarantee that the good readings in L are not the product of an eccentric and gifted emendator, but reflect a tradition independent of, and in some ways superior to, that of the Second Medicean
 
+[Annotationum in C. Tacitum specimen primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en) (P. Petersen)
+
+> Gymn.-Programm ~Coblenz~ Kreuznach (1829–35) in Wellesley
+
 [Thucydides MSS Used by Poppo, Arnold, Other Old Editors](https://github.com/t18d/attested-conjectures/raw/main/assets/Thucydides%20MSS%20Used%20by%20Poppo%2C%20Arnold%2C%20Other%20Old%20Editors.pdf) (Karl Maurer)
 
 [M. L. West and the British Philological Method](https://github.com/t18d/attested-conjectures/raw/main/assets/M_L_West_and_the_British_Philological_Me.pdf) (Alexander Nikolaev)
