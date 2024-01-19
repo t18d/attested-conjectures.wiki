@@ -32,6 +32,10 @@ Kaibel, Wilamowitz and early editions
 
 > _Gymn.-Programm ~Coblenz~ Kreuznach 1835_ in Wellesley
 
+[Observationes ad Taciti annales criticae: particula altera](https://www.google.com/books/edition/Einladungsschrift_zu_den_öffentlichen_P/qqBAAAAAcAAJ?hl=en) (Friedrich Jacob)
+
+> _Gymn.-Programm Lübeck 1842_ in Wellesley
+
 [Emendationes historiarum Taciti](https://www.google.com/books/edition/Emendationes_historiarum_Taciti/6CwUAAAAQAAJ?hl=en) (Carl Nipperdey)
 
 > _Diss. Jena 1855_ in Wellesley
