@@ -27,7 +27,9 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **_sigla_ (coni. _name_):** Tarrant
 
-**_sigla_ (_name_):** Wellesley (_opp_ def. _name_)
+**_sigla_ (_name_):** Wellesley
+
+> _opp_ **(quod def. _name_)** 
 
 **_sigla_, _name_:** Lloyd-Jones-Wilson, Geymonat (ambiguous), Wilson
 
