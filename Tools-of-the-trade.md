@@ -7,6 +7,8 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 
 > a wide-ranging series from his TLG years
 
+[Kritische Beiträge zur Erklärung der Griechischen Tragiker](https://hdl.handle.net/2027/coo.31924026460356)(Andreas Weidner)
+
 [The Manuscript Tradition of Aeschines' Orations](https://www.jstor.org/stable/23061133) (Aubrey Diller)
 
 [Textual problems in Ar. _Thesm._](https://github.com/t18d/attested-conjectures/raw/main/assets/Textual%20problems%20in%20Ar.%20Thesm..pdf) (Colin Austin)
