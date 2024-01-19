@@ -7,7 +7,7 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 
 > a wide-ranging series from his TLG years
 
-[Kritische Beiträge zur Erklärung der Griechischen Tragiker](https://hdl.handle.net/2027/coo.31924026460356)(Andreas Weidner)
+[Kritische Beiträge zur Erklärung der Griechischen Tragiker](https://hdl.handle.net/2027/coo.31924026460356) (Andreas Weidner)
 
 [The Manuscript Tradition of Aeschines' Orations](https://www.jstor.org/stable/23061133) (Aubrey Diller)
 
