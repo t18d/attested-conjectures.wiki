@@ -28,11 +28,15 @@ Kaibel, Wilamowitz and early editions
 
 [Annotationum in C. Tacitum specimen primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en) (P. Petersen)
 
-> Gymn.-Programm Kreuznach ~/Coblenz~ (1829–35) in Wellesley
+> _Gymn.-Programm ~Coblenz~ Kreuznach 1835_ in Wellesley
 
 [Emendationes historiarum Taciti](https://www.google.com/books/edition/Emendationes_historiarum_Taciti/6CwUAAAAQAAJ?hl=en) (Carl Nipperdey)
 
-> Diss. Jena (1855) in Wellesley
+> _Diss. Jena 1855_ in Wellesley
+
+[Joannis Classeni symbolarum criticarum: particula altera](https://hdl.handle.net/2027/uiuo.ark:/13960/t6zw33k7g) (Johannes Classen)
+
+> _Gymn.-Programm Frankfurt/Main 1863_ in Wellesley
 
 [Thucydides MSS Used by Poppo, Arnold, Other Old Editors](https://github.com/t18d/attested-conjectures/raw/main/assets/Thucydides%20MSS%20Used%20by%20Poppo%2C%20Arnold%2C%20Other%20Old%20Editors.pdf) (Karl Maurer)
 
