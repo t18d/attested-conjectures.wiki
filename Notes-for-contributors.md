@@ -40,9 +40,9 @@ Neighbouring words are given when they offer clues to how the corruption may hav
 The text printed in NA<sup>28</sup> is used for NT conjectures, following upstream.
 
 # Conjecture
-This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading as found in manuscripts are recorded in Rem. if different. The two readings are combined in this column, however, whenever this is unlikely to cause confusion.
+This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading as found in manuscripts are recorded in Rem. if it is different. The two readings are combined in this column, however, whenever this is unlikely to cause confusion.
 
-Sources from which one or more emendations are taken are entered into the project bibliography. The original publication containing an emendation is only checked when the reporting of a secondary source is deemed ambiguous. When an original publication is checked and considered hard to find, a link is to be added to [Tools of the trade].
+Sources from which emendations are taken are entered into project bibliography. The original publication containing an emendation is only checked when the reporting of a secondary source is deemed ambiguous. If an original publication is checked and considered hard to find, a link is to be added to [Tools of the trade](https://github.com/t18d/attested-conjectures/wiki/Tools-of-the-trade).
 
 # Author
 This is the name of the critic. 
