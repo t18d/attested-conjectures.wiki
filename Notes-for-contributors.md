@@ -54,7 +54,7 @@ The spelling usually follows the lemma on Wikipedia if an article is available t
 The choice between _c_ and _k_ follows the critic’s own practice.
 
 ## Styling
-A single given name is written out; otherwise, initials are used. Note the following exceptions:
+A single given name is written out; otherwise, initials are used. A combination of given name and initials may be used to reflect a critic’s own preference. Note the following exceptions:
 
 ### Famous critics
 These are well-known names in classical scholarship that need no further identification. They are represented by surname alone.
