@@ -33,7 +33,7 @@ Use OCD’s abbreviations.
 For authors that have single-letter abbreviations in LSJ, use the abbreviations in [OCD](https://oxfordre.com/classics/page/3993) instead. Thus, Soph., Eur., Aesch., Thuc., Dem., etc., are preferable to S., E., A., Th., D., etc.
 
 # Paradosis
-This column aims to capture not what other readings are available in the tradition but specifically the one(s) that was actually available to the critic at the time an emendation was made, whenever such information is available or can be inferred from the apparatus. An example is Markland in Willis (1996), where his working text was a variorum rather than the vulgate MSS. Help with improving the accuracy here is most welcome.
+This column aims to capture not what other readings are available in the tradition but specifically the one(s) that was actually available to the critic at the time an emendation was made, whenever such information is available or can be inferred from the apparatus. This can be difficult to do when an editor was not forthcoming about the identity of the vulgate or manuscripts they had used. Help with improving the accuracy here is most welcome.
 
 Neighbouring words are given when they offer clues to how the corruption may have occurred.
 
@@ -42,7 +42,7 @@ The text printed in NA<sup>28</sup> is used for NT conjectures, following upstre
 # Conjecture
 This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading as found in manuscripts are recorded in Rem. if it is different. The two readings are combined in this column, however, whenever this is unlikely to cause confusion.
 
-Sources from which emendations are taken are entered into project bibliography. The original publication containing an emendation is only checked when the reporting of a secondary source is deemed ambiguous. If an original publication is checked and considered hard to find, a link is to be added to [Tools of the trade](https://github.com/t18d/attested-conjectures/wiki/Tools-of-the-trade).
+Sources from which emendations are taken are entered into project bibliography. The original publication containing an emendation is only checked when the reporting of a secondary source is deemed ambiguous. If an original publication is checked and considered hard to find, a link should be added to [Tools of the trade](https://github.com/t18d/attested-conjectures/wiki/Tools-of-the-trade).
 
 # Author
 This is the name of the critic. 
