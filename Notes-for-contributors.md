@@ -42,7 +42,7 @@ The text printed in NA<sup>28</sup> is used for NT conjectures, following upstre
 # Conjecture
 This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading as found in manuscripts are recorded in Rem. if it is different. The two readings are combined in this column, however, whenever this is unlikely to cause confusion.
 
-Sources from which emendations are taken are entered into project bibliography. The original publication containing an emendation is only checked when the reporting of a secondary source is deemed ambiguous. If an original publication is checked and considered hard to find, a link should be added to [Tools of the trade](https://github.com/t18d/attested-conjectures/wiki/Tools-of-the-trade).
+Sources from which emendations are taken are entered into project bibliography. The original publication containing an emendation is only checked when the reporting of a secondary source is deemed ambiguous. If an original publication is checked and considered hard to find, a link should be added to [[Tools of the trade|Tools-of-the-trade]].
 
 # Author
 This is the name of the critic. 
@@ -88,7 +88,7 @@ These may be dated through published biographies or archival records. Self-repor
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="50%" />
 
 # Attested Place
-This aims to give just enough information to help locate the relevant source. For papyri, a [Checklist](https://papyri.info/docs/checklist)-style citation is given whenever it is available.
+This aims to give just enough information to help locate the relevant source. For papyri, a [Checklist-style citation](https://papyri.info/docs/checklist) is given whenever it is available.
 
 ## Multiple sources
 Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified sources are cited over qualified ones. When manuscripts from different periods are available, only the earliest tends to be cited.
@@ -108,4 +108,6 @@ HTML is kept to a minimum in the raw CSV file. Superscripts are used only when a
 # Rem.
 This can record the exact papyrus reading, a qualification concerning a source (usually when full citation is given in the previous column), the relevant bibliography, or anything that is noteworthy about an emendation or critic.
 
-When a group of emendations in the same author come from a single source, reference is usually given only at the first entry.
+When a group of emendations on the same text come from a single source, reference is often given at the first entry only.
+
+If a page number is given alone, this means the full reference is available in the edition used but cites the wrong page. 
