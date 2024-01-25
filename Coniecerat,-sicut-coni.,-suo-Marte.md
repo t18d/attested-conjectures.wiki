@@ -11,6 +11,8 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **sicut coni. _name_:** Diggle, Clausen
 
+**sicut coniecerat _name_:** Housman
+
 **ut coni. _name_:** Hine, Westman, Hermes
 
 **_sigla_, _name_ ex coni.:** Luck (_opp_ ex cod.)
