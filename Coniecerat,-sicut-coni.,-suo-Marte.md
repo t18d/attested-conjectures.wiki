@@ -25,6 +25,8 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **(et coni. _name_):** Fränkel
 
+**_sigla_ (et _name_):** Fedeli
+
 **_sigla_ et _name_:** Dilts (ambiguous), Vian
 
 **_sigla_ (coni. _name_):** Tarrant
@@ -41,4 +43,4 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **so _name_:** passim
 
-**Random:** J. Willis
+**Random:** Willis
