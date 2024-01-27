@@ -44,6 +44,10 @@ Kaibel, Wilamowitz and early editions
 
 > _Gymn.-Programm Frankfurt/Main 1863_ in Wellesley
 
+[De codicibus Mediceis Annalium Taciti](https://archive.org/details/decodicibusmedic00andruoft/) (Georg Andresen)
+
+> _Gymn.-Programm Berlin 1892_ in Wellesley
+
 [Thucydides MSS Used by Poppo, Arnold, Other Old Editors](https://github.com/t18d/attested-conjectures/raw/main/assets/Thucydides%20MSS%20Used%20by%20Poppo%2C%20Arnold%2C%20Other%20Old%20Editors.pdf) (Karl Maurer)
 
 [M. L. West and the British Philological Method](https://github.com/t18d/attested-conjectures/raw/main/assets/M_L_West_and_the_British_Philological_Me.pdf) (Alexander Nikolaev)
