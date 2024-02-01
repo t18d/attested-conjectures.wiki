@@ -16,6 +16,10 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 > on Biset, Chrestien, Ellebodius, Casaubon, Faber, Bentley, Daubuz,
 Kaibel, Wilamowitz and early editions
 
+[Epistola critica](https://books.google.com/books?id=oEVEAAAAcAAJ&pg=PA664#v=onepage&q&f=false) (Madvig)
+
+> re Cic. Rab. Post.
+
 [Sigla for Euripidean Manuscripts](https://euripidesscholia.org/EurSch2023_SiglaTable.html) (Donald Mastronarde)
 
 > also has detailed description of each manuscript 
