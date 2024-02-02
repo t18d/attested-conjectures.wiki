@@ -15,7 +15,7 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **ut coni. _name_:** Hine, Westman, Hermes
 
-**ut voluit _name_:** Clark (1901/18 tantum)
+**ut voluit _name_:** Clark (1901 tantum)
 
 **_sigla_, _name_ ex coni.:** Luck (_opp_ ex cod.)
 
