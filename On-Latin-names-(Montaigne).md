@@ -1,0 +1,2 @@
+I'ay souhaité souuent que ceux qui escriuent les histoires en Latin nous laissassent nos noms tous tels qu'ils sont: car, en faisant de Vaudemont, Vallemontanus, et les metamorphosant pour les garber à la Grecque ou à la Romaine, nous ne sçauons où nous en sommes et en perdons la connoissance.
+<p align="right">— Essais I, xʟᴠɪ</p>
