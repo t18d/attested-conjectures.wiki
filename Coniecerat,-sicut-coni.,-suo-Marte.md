@@ -13,7 +13,7 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **sicut coniecerat _name_:** Housman
 
-**ut coni. _name_:** Hine, Westman, Hermes
+**ut coni. _name_:** Hermes, Peterson (1907), Westman, Hine, 
 
 **ut voluit _name_:** Clark (1901)
 
