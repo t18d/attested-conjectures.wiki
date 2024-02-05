@@ -33,7 +33,7 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 **_sigla_ (coni. _name_):** Mayhoff, Tarrant
 
-**_sigla_ (_name_):** Wellesley (ambiguous)
+**_sigla_ (_name_):** Giusta (ambiguous), Wellesley (ambiguous)
 
 > _opp_ **(quod def. _name_)** 
 
