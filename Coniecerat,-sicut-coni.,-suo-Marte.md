@@ -37,7 +37,7 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 
 > _opp_ **(quod def. _name_)** 
 
-**_sigla_, _name_:** Lloyd-Jones-Wilson, Geymonat (ambiguous), Wilson
+**_sigla_, _name_:** Lloyd-Jones-Wilson, Geymonat (ambiguous), Wilson, Sjörgen (ambiguous)
 
 **iam _name_:** passim
 
