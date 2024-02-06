@@ -7,27 +7,39 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 
 > a wide-ranging series from his TLG years
 
+[M. L. West and the British Philological Method](https://github.com/t18d/attested-conjectures/raw/main/assets/M_L_West_and_the_British_Philological_Me.pdf) (Alexander Nikolaev)
+
+> from the horse’s mouth 
+
 [Kritische Beiträge zur Erklärung der Griechischen Tragiker](https://hdl.handle.net/2027/coo.31924026460356) (Andreas Weidner)
 
+## Aeschin.
 [The Manuscript Tradition of Aeschines' Orations](https://www.jstor.org/stable/23061133) (Aubrey Diller)
 
+## Ar.
 [Textual problems in Ar. _Thesm._](https://github.com/t18d/attested-conjectures/raw/main/assets/Textual%20problems%20in%20Ar.%20Thesm..pdf) (Colin Austin)
 
 > on Biset, Chrestien, Ellebodius, Casaubon, Faber, Bentley, Daubuz,
 Kaibel, Wilamowitz and early editions
 
+## Cic.
 [Epistola critica ad. C. Halmium](https://books.google.com/books?id=oEVEAAAAcAAJ&pg=PA664#v=onepage&q&f=false) (Madvig)
 
-> re Cic. Rab. Post.
+> re Rab. Post. a. 1855
 
+[The Fictitious MSS. of Bosius](https://www.jstor.org/stable/693279) (A. C. Clark)
+
+## Eur.
 [Sigla for Euripidean Manuscripts](https://euripidesscholia.org/EurSch2023_SiglaTable.html) (Donald Mastronarde)
 
 > also has detailed description of each manuscript 
 
+## Iuv.
 [Markland's notes on Juvenal](https://www.cambridge.org/core/journals/antichthon/article/abs/marklands-notes-on-juvenal/64A8479228ADD4EC01EFB8100B29B290) (James Willis)
 
 > ed. pr.
 
+## Tac.
 [In Defence of the Leiden Tacitus](http://www.rhm.uni-koeln.de/110/Wellesley.pdf) (Kenneth Wellesley)
 
 > This juxtaposition of nonsense and of something a good deal better than common sense is our best guarantee that the good readings in L are not the product of an eccentric and gifted emendator, but reflect a tradition independent of, and in some ways superior to, that of the Second Medicean
@@ -52,8 +64,5 @@ Kaibel, Wilamowitz and early editions
 
 > _Gymn.-Programm Berlin 1892_ in Wellesley
 
+## Thuc.
 [Thucydides MSS Used by Poppo, Arnold, Other Old Editors](https://github.com/t18d/attested-conjectures/raw/main/assets/Thucydides%20MSS%20Used%20by%20Poppo%2C%20Arnold%2C%20Other%20Old%20Editors.pdf) (Karl Maurer)
-
-[M. L. West and the British Philological Method](https://github.com/t18d/attested-conjectures/raw/main/assets/M_L_West_and_the_British_Philological_Me.pdf) (Alexander Nikolaev)
-
-> from the horse’s mouth 
