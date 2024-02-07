@@ -23,6 +23,10 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 Kaibel, Wilamowitz and early editions
 
 ## Cic.
+[Symbolarum criticarum ad Ciceronem specimen octavum](https://books.google.com/books?id=7vBNAAAAcAAJ) (G. H. Moser)
+
+> _Progr. Ulm. a. 1851_ in Sjörgen
+
 [Epistola critica ad. C. Halmium](https://books.google.com/books?id=oEVEAAAAcAAJ&pg=PA664#v=onepage&q&f=false) (Madvig)
 
 > re Rab. Post. a. 1855
