@@ -3,8 +3,6 @@ This page collects terminology that editors use to indicate an attested conjectu
 &nbsp;  
 **coniecera(n)t _name_:** West, Alberti, Pfeiffer, Theodoridis, Conte, Hense, Chantraine
 
-> **(_reading_ coniecera(n)t _name_)**: an emendation that comes close to what’s later attested in manuscript, _usu_ enclosed in parentheses
-
 Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n)t _name_**, **addidera(n)t _name_**, **scripsera(n)t _name_**.
 
 **suo Marte _name_:** Conte
@@ -40,8 +38,6 @@ Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n
 **_sigla_, _name_:** Lloyd-Jones-Wilson, Geymonat (ambiguous), Wilson, Sjörgen (ambiguous)
 
 **iam _name_:** passim
-
-> **(_reading_ iam _name_)**: an emendation that comes close to what’s later attested in manuscript, _usu_ enclosed in parentheses
 
 **so _name_:** passim
 
