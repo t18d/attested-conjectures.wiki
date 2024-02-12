@@ -1,7 +1,7 @@
 This page collects terminology that editors use to indicate an attested conjectural emendation. Representatives are given. Editors marked as ‘ambiguous’ are those who use the same method to record cases of a critic merely supporting a manuscript reading or quotation.
 
 &nbsp;  
-**coniecera(n)t _name_:** West, Alberti, Pfeiffer, Theodoridis, Conte, Hense, Chantraine
+**coniecera(n)t _name_:** West, Alberti, Pfeiffer, Theodoridis, Conte, Hense, Chantraine, Dodds
 
 > Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n)t _name_**, **addidera(n)t _name_**, **scripsera(n)t _name_**.
 
