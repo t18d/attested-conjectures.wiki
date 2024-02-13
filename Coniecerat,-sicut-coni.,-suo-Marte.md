@@ -35,7 +35,7 @@ This page collects terminology that editors use to indicate an attested conjectu
 
 > _opp_ **(quod def. _name_)** 
 
-**_sigla_, _name_:** Lloyd-Jones-Wilson, Geymonat (ambiguous), Wilson, Sjögren (ambiguous)
+**_sigla_, _name_:** Lloyd-Jones-Wilson, Geymonat (ambiguous), Wilson, Sjögren (ambiguous), Hall (ambiguous)
 
 **iam _name_:** passim
 
