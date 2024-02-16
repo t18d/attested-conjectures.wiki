@@ -111,6 +111,6 @@ HTML is kept to a minimum in the raw CSV file. Superscripts are used only when a
 # Rem.
 This can record the exact papyrus reading, a qualification concerning a source (usually when full citation is given in the previous column), the relevant bibliography, or anything that is noteworthy about an emendation or critic.
 
-When a group of emendations on the same text come from a single source, reference is often given at the first entry only.
+When a conjecture is not made in the text, apparatus or running commentary, it would be helpful to record the page where it is found.
 
-If a page number is given alone, this means the full reference is available in the edition used but cites the wrong page. 
+When a group of emendations on the same text come from a single source, reference may be given at the first entry.
