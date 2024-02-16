@@ -33,6 +33,11 @@ Kaibel, Wilamowitz and early editions
 
 [The Fictitious MSS. of Bosius](https://www.jstor.org/stable/693279) (A. C. Clark)
 
+## Claud.
+[Baehrens on Jeep](https://zs.thulb.uni-jena.de/receive/jportal_jparticle_00146715)
+
+> plus more conjectures 
+
 ## Eur.
 [Sigla for Euripidean Manuscripts](https://euripidesscholia.org/EurSch2023_SiglaTable.html) (Donald Mastronarde)
 
