@@ -35,6 +35,8 @@ For authors that have single-letter abbreviations in LSJ, use the abbreviations 
 # Paradosis
 This column aims to capture not what other readings are available in the tradition but specifically the one(s) that was actually available to the critic at the time an emendation was made, whenever such information is available or can be inferred from the apparatus. This becomes difficult when an editor did not disclose the identity of his base text. Help with improving the accuracy on this front is most welcome.
 
+Of the readings that have been thus identified, record only those that may be considered to have contributed to the conjecture in question.
+
 Neighbouring words are given when they offer clues to how the corruption may have occurred.
 
 The text printed in NA<sup>28</sup> is used for NT conjectures, following upstream.
@@ -89,6 +91,9 @@ These may be dated through published biographies or archival records. Self-repor
 
 # Attested Place
 This aims to give just enough information to help locate the relevant source. For papyri, a [Checklist-style citation](https://papyri.info/docs/checklist) is given whenever it is available.
+
+## Too good to be true
+When a critic made conjectures that coincide with the same source more than once or twice, it is usually evidence that he had seen that source. Delete relevant entries and record the critic and source in the commit message.
 
 ## Multiple sources
 Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified sources are cited over qualified ones. When manuscripts from different periods are available, only the earliest tends to be cited.
