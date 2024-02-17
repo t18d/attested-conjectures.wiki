@@ -3,6 +3,10 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 &nbsp;  
 [Commonest Abbreviations, Signs, Etc. Used in the Apparatus to a Classical Text](https://github.com/t18d/attested-conjectures/raw/main/assets/Commonest%20Abbreviations%2C%20Signs%2C%20Etc.%20Used%20in%20the%20Apparatus%20to%20a%20Classical%20Text.pdf) (Karl Maurer/Scott Scullion)
 
+[The Latinizations of the Modern Surname](https://github.com/t18d/attested-conjectures/raw/main/assets/The Latinizations of the modern surname.pdf) (Bywater)
+
+> Doesn’t cover full names, which is a different matter. 
+
 [Greek Unicode Issues](https://web.archive.org/web/20110523213507/http://www.tlg.uci.edu/~opoudjis//unicode/unicode.html) (Nick Nicholas)
 
 > a wide-ranging series from his TLG years
