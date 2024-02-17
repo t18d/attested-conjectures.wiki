@@ -38,6 +38,10 @@ Kaibel, Wilamowitz and early editions
 
 > plus more conjectures 
 
+[Prolegomena to Claudian](https://www.jstor.org/stable/43768184) (J. B. Hall)
+
+> the real preface of the Teubner text
+
 ## Eur.
 [Sigla for Euripidean Manuscripts](https://euripidesscholia.org/EurSch2023_SiglaTable.html) (Donald Mastronarde)
 
