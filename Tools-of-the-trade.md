@@ -38,7 +38,9 @@ Kaibel, Wilamowitz and early editions
 [The Fictitious MSS. of Bosius](https://www.jstor.org/stable/693279) (A. C. Clark)
 
 ## Claud.
-[Conjectaneorum epicorum fasc. I](https://books.google.com/books?id=W7m0AAAAMAAJ&pg=RA3-PA1#v=onepage&q&f=false) (Köchly)
+[Conjectaneorum epicorum fasc. I](https://books.google.com/books?id=W7m0AAAAMAAJ&pg=RA3-PA1#v=onepage&q&f=false) (Köchly 1851)
+
+[Zur Kritik späterer lateinischer Dichter](https://archive.org/details/sitzungsbericht43klasgoog/page/39/) (K. Schenkl 1863)
 
 [Baehrens on Jeep](https://zs.thulb.uni-jena.de/receive/jportal_jparticle_00146715)
 
