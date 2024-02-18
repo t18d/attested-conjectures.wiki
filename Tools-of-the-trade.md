@@ -38,6 +38,8 @@ Kaibel, Wilamowitz and early editions
 [The Fictitious MSS. of Bosius](https://www.jstor.org/stable/693279) (A. C. Clark)
 
 ## Claud.
+[Conjectaneorum epicorum fasc. I](https://books.google.com/books?id=W7m0AAAAMAAJ&pg=RA3-PA1#v=onepage&q&f=false) (Köchly)
+
 [Baehrens on Jeep](https://zs.thulb.uni-jena.de/receive/jportal_jparticle_00146715)
 
 > plus more conjectures 
