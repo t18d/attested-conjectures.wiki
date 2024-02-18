@@ -42,7 +42,7 @@ Kaibel, Wilamowitz and early editions
 
 [Zur Kritik späterer lateinischer Dichter](https://archive.org/details/sitzungsbericht43klasgoog/page/39/) (K. Schenkl 1863)
 
-[Baehrens on Jeep](https://zs.thulb.uni-jena.de/receive/jportal_jparticle_00146715)
+[Baehrens on Jeep](https://zs.thulb.uni-jena.de/receive/jportal_jparticle_00146715) (1875)
 
 > plus more conjectures 
 
