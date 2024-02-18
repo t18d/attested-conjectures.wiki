@@ -1,46 +1,50 @@
 This page collects terminology that editors use to indicate an attested conjectural emendation. Representatives are given. Editors marked as ‘ambiguous’ are those who use the same method to record cases of a critic merely supporting a manuscript reading or quotation.
 
 &nbsp;  
-**coniecera(n)t _name_:** West (also **et coni.**, **ut coni.**), Alberti, Pfeiffer, Theodoridis, Conte, Hense, Chantraine, Dodds
+**coniecera(n)t _critic_:** Hense, Dodds, Pfeiffer, Chantraine, Alberti, West (Hom. only; also **et ci.**, **ut ci.**), Theodoridis, Conte
 
-> Less commonly, **emendavera(n)t _name_**, **correxera(n)t _name_**, **delevera(n)t _name_**, **addidera(n)t _name_**, **scripsera(n)t _name_**.
+> less commonly, **emendavera(n)t**, **correxera(n)t**, **delevera(n)t**, **addidera(n)t**, **scripsera(n)t**
 
-**suo Marte _name_:** Conte
+**suo Marte _critic_:** Conte
 
-**sicut coni. _name_:** Housman, Diggle (also **coni.**), Clausen
+**sicut coni. _critic_:** Housman, Diggle (also **coni.**), Clausen
 
-**sicut coniecerat _name_:** Housman
+**sicut coniecerat _critic_:** Housman
 
-**ut coni. _name_:** Hermes, Peterson (1907), A. Klotz, Westman, Hine, West
+**ut coni. _critic_:** Hermes, Peterson (1907), A. Klotz, Westman, Hine
 
-**ut voluit _name_:** Clark (1901)
+> **ut ci. _critic_:** West (Hom.)
 
-**_sigla_, _name_ ex coni.:** Luck (_opp_ ex cod.)
+**ut voluit _critic_:** Clark (1901)
 
-**quod iam coni. _name_:** Sconocchia
+**_sigla_, _critic_ ex coni.:** Luck (_opp_ ex cod.)
 
-**idem coni. _name_:** Keller, Maslowski
+**quod iam coni. _critic_:** Sconocchia
 
-**_sigla_, ita coni. _name_:** Giomini
+**idem coni. _critic_:** Keller, Maslowski
 
-**(et coni. _name_):** Fränkel, West
+**_sigla_, ita coni. _critic_:** Giomini
 
-**_sigla_ (et _name_):** Fedeli
+**(et coni. _critic_):** Fränkel
 
-**_sigla_ et _name_:** Dilts (ambiguous), Vian
+> **_sigla_, et ci. _critic_:** West (Hom.)
 
-**_sigla_ (coni. _name_):** Mayhoff, Tarrant
+**_sigla_ (et _critic_):** Fedeli
 
-**_sigla_, coni. _name_:** Diggle (ambiguous)
+**_sigla_ et _critic_:** Vian, Dilts (ambiguous)
 
-**_sigla_ (_name_):** Giusta (ambiguous), Wellesley (ambiguous)
+**_sigla_ (coni. _critic_):** Mayhoff, Tarrant
 
-> _opp_ **(quod def. _name_)** 
+**_sigla_, coni. _critic_:** Diggle (ambiguous)
 
-**_sigla_, _name_:** Lloyd-Jones-Wilson, Geymonat (ambiguous), Wilson, Sjögren (ambiguous), Hall (ambiguous)
+**_sigla_ (_critic_):** Giusta (ambiguous), Wellesley (ambiguous)
 
-**iam _name_:** passim
+> _opp_ **(quod def. _critic_)** 
 
-**so _name_:** passim
+**_sigla_, _critic_:** Sjögren (ambiguous), Geymonat (ambiguous), Hall (ambiguous), Lloyd-Jones-Wilson, Wilson
 
-**Random:** Willis
+**iam _critic_:** passim
+
+**so _critic_:** passim
+
+**randomly:** Willis
