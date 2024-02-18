@@ -7,6 +7,10 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 
 > Doesn’t cover full names, which is a different matter. 
 
+[Ancient Greek keyboard](https://www.lexilogos.com/keyboard/greek_ancient.htm) (Xavier Nègre)
+
+> actively maintained mobile keyboard
+
 [Greek Unicode Issues](https://web.archive.org/web/20110523213507/http://www.tlg.uci.edu/~opoudjis//unicode/unicode.html) (Nick Nicholas)
 
 > a wide-ranging series from his TLG years
