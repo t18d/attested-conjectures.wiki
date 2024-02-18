@@ -46,7 +46,7 @@ Kaibel, Wilamowitz and early editions
 
 > plus more conjectures 
 
-[Prolegomena to Claudian](https://www.jstor.org/stable/43768184) (J. B. Hall)
+[Prolegomena to Claudian](https://www.jstor.org/stable/43768184) (Hall 1986)
 
 > the real preface of the Teubner text
 
@@ -54,6 +54,8 @@ Kaibel, Wilamowitz and early editions
 [Sigla for Euripidean Manuscripts](https://euripidesscholia.org/EurSch2023_SiglaTable.html) (Donald Mastronarde)
 
 > also has detailed description of each manuscript 
+
+[Die Editio Princeps Aldina des Euripides und ihre Vorlagen](http://www.rhm.uni-koeln.de/118/Sicherl.pdf) (Sicherl 1975)
 
 ## Iuv.
 [Markland's notes on Juvenal](https://www.cambridge.org/core/journals/antichthon/article/abs/marklands-notes-on-juvenal/64A8479228ADD4EC01EFB8100B29B290) (James Willis)
