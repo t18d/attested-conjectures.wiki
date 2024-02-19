@@ -62,7 +62,7 @@ Kaibel, Wilamowitz and early editions
 [Die Editio Princeps Aldina des Euripides und ihre Vorlagen](http://www.rhm.uni-koeln.de/118/Sicherl.pdf) (Martin Sicherl)
 
 ## Hom.
-[Bentley’s Notes on the Odyssey](https://hdl.handle.net/2027/mdp.39015039331114?urlappend=%3Bseq=36%3Bownerid=9007199255361549-38)
+[Bentley’s notes on the Odyssey](https://hdl.handle.net/2027/mdp.39015039331114?urlappend=%3Bseq=36%3Bownerid=9007199255361549-38)
 
 ## Iuv.
 [Markland's notes on Juvenal](https://www.cambridge.org/core/journals/antichthon/article/abs/marklands-notes-on-juvenal/64A8479228ADD4EC01EFB8100B29B290) (James Willis)
