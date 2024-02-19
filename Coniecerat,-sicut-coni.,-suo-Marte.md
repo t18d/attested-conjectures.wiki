@@ -29,7 +29,7 @@ This page collects terminology that editors use to indicate an attested conjectu
 
 **(et coni. _critic_):** Fränkel
 
-> **_sigla_, et ci. _critic_:** West (Hom.)
+**et ci. _critic_:** West (Hom.)
 
 **_sigla_ (et _critic_):** Fedeli
 
