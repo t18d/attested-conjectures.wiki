@@ -11,7 +11,7 @@ This page collects terminology that editors use to indicate an attested conjectu
 
 **sicut coniecerat _critic_:** Housman
 
-**ut coni. _critic_:** Hermes, Peterson (1907), A. Klotz, Westman, Hine
+**ut coni. _critic_:** Hermes, Peterson (1907), A. Klotz, Leaf (also **quod coni.**), Westman, Hine
 
 > **ut ci. _critic_:** West (Hom.)
 
@@ -37,7 +37,7 @@ This page collects terminology that editors use to indicate an attested conjectu
 
 **_sigla_ (coni. _critic_):** Mayhoff, Tarrant
 
-**_sigla_, coni. _critic_:** Diggle (ambiguous)
+**_sigla_, coni. _critic_:** Leaf, Diggle (ambiguous)
 
 **_sigla_ (_critic_):** Giusta (ambiguous), Wellesley (ambiguous)
 
