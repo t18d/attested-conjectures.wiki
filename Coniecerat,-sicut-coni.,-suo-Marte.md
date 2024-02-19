@@ -37,13 +37,13 @@ This page collects terminology that editors use to indicate an attested conjectu
 
 **_sigla_ (coni. _critic_):** Mayhoff, Tarrant
 
-**_sigla_, coni. _critic_:** Allen, Diggle (ambiguous)
+**_sigla_, coni. _critic_:** Allen, Diggle (ambiguous), Lloyd-Jones/Wilson
 
 **_sigla_ (_critic_):** Giusta (ambiguous), Wellesley (ambiguous)
 
 > _opp_ **(quod def. _critic_)** 
 
-**_sigla_, _critic_:** Sjögren (ambiguous), Geymonat (ambiguous), Hall (ambiguous), Lloyd-Jones-Wilson, Wilson
+**_sigla_, _critic_:** Sjögren (ambiguous), Geymonat (ambiguous), Hall (ambiguous), Lloyd-Jones/Wilson, Wilson
 
 **iam _critic_:** passim
 
