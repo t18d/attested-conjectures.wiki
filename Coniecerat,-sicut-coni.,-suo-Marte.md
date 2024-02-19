@@ -11,7 +11,7 @@ This page collects terminology that editors use to indicate an attested conjectu
 
 **sicut coniecerat _critic_:** Housman
 
-**ut coni. _critic_:** Hermes, Peterson (1907), A. Klotz, Leaf (also **quod coni.**), Westman, Hine
+**ut coni. _critic_:** Hermes, Peterson (1907), A. Klotz, Leaf (also **quod coni.**, **coni.**), Westman, Hine
 
 > **ut ci. _critic_:** West (Hom.)
 
