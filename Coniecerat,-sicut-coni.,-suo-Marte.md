@@ -21,6 +21,8 @@ This page collects terminology that editors use to indicate an attested conjectu
 
 **quod iam coni. _critic_:** Sconocchia
 
+**quod coni. _critic_:** Allen
+
 **idem coni. _critic_:** Keller, Maslowski
 
 **_sigla_, ita coni. _critic_:** Giomini
