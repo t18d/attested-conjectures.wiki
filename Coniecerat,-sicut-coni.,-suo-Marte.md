@@ -17,7 +17,7 @@ This page collects terminology that editors use to indicate an attested conjectu
 
 **ut voluit _critic_:** Clark (1901)
 
-**_sigla_, _critic_ ex coni.:** Luck (_opp_ ex cod.)
+**_sigla_, _critic_ ex coni.:** Luck (_opp_ **ex cod.**)
 
 **quod iam coni. _critic_:** Sconocchia
 
