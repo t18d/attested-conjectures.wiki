@@ -11,7 +11,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **sicut coniecerat _critic_:** Housman
 
-**ut coni. _critic_:** Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Westman, Hine
+**ut coni. _critic_:** Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Westman, Delz (1987), Hine
 
 > **ut ci. _critic_:** West (Hom.)
 
@@ -39,7 +39,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_sigla_, coni. _critic_:** Allen, Diggle (ambiguous), Lloyd-Jones/Wilson
 
-**_sigla_ (_critic_):** Giusta (ambiguous), Wellesley (ambiguous)
+**_sigla_ (_critic_):** Giusta (ambiguous), Wellesley (ambiguous), von Ungern-Sternberg
 
 > _opp_ **(quod def. _critic_)** 
 
