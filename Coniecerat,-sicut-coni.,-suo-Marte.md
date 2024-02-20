@@ -1,4 +1,4 @@
-This page collects terminology that editors use to indicate an attested conjectural emendation. Representatives are given. Editors marked as ‘ambiguous’ are those who use the same method to record cases of a critic merely supporting a manuscript reading or quotation.
+This page collects the terminology that editors use to indicate an attested conjecture. Those marked as ‘ambiguous’ employ the same method to record the fact that a critic supported a transmitted reading.
 
 &nbsp;  
 **coniecera(n)t _critic_:** Hense, Dodds, Pfeiffer, Chantraine, Alberti, West (Hom. only; also **et ci.**, **ut ci.**), Theodoridis, Conte
