@@ -23,7 +23,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **quod coni. _critic_:** Allen
 
-**idem coni. _critic_:** Keller, Maslowski
+**idem coni. _critic_:** Keller, Maslowski (95, 03)
 
 **_sigla_, ita coni. _critic_:** Giomini
 
