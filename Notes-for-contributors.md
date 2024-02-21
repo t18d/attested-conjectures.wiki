@@ -39,7 +39,11 @@ Of the readings that have been thus identified, record only those that may be co
 
 Neighbouring words are given when they offer clues to how the corruption may have occurred.
 
+## NT
 The text printed in NA<sup>28</sup> is used for NT conjectures, following upstream.
+
+## Superscript 
+Unicode superscript is preferable because it preserves the readability of raw CSV. When this is unavailable, enclose the letter with \<sup\>\</sup\> tags.
 
 # Conjecture
 This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading as found in manuscripts are recorded in Rem. if it is different. The two readings are combined in this column, however, whenever this is unlikely to cause confusion.
@@ -110,8 +114,8 @@ Sigla used in the best available edition of the material at the time of the crea
 ## Qualifications
 When two or more sources are cited, when there is a qualification, or when a siglum represents a group of manuscripts, sigla alone are given to avoid overloading the entry. The full citation can often be found in a nearby entry, and is otherwise available in editions.
 
-### Superscripts
-HTML is kept to a minimum in the raw CSV file. Superscripts are used only when a siglum itself contains numbers.
+### Superscript
+Superscript is only necessary when the sigla of an author contain Arabic numerals. Use Unicode superscripts rather than HTML tags.
 
 # Rem.
 This can record the exact papyrus reading, a qualification concerning a source (usually when full citation is given in the previous column), the relevant bibliography, or anything that is noteworthy about an emendation or critic.
