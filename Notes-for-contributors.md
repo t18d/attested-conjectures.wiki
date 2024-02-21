@@ -78,20 +78,29 @@ These are names of which only the initial has been identified and for which a N&
 These are frequently given with single initial when this is enough to find them through search engines.
 
 # Year
-A range indicates the emendation is known to have been made in a multi-volume work or one of several works; help to date more precisely is much appreciated.
 
-Future editors are urged to follow the best practice of disclosing a list of _recentiorum commentationes_ or _index philologorum_.
+## Ad editores
+Editors are urged to follow the best practice of disclosing a list of _recentiorum commentationes_ or _index philologorum_ and using superscripts after a name in the apparatus when the same critic has made conjectures in different publications.
 
-## Posthumous emendations
-Year of posthumous publication is usually recorded.
+## Posthumous conjectures 
+Record the year or range of years during which a conjecture was actually made if this information is available in biographical materials.
 
-When priority may be at issue, however, an attempt has been made to date these to the period during which an emendation was actually made, rather than the publication date. This often means [no precise date](#year-not-known) can be given.
+Otherwise, record the year of posthumous publication. When priority may be at issue, however, indicate instead the period (see [below](#undatable-conjectures)) during which a conjecture was made.
 
-## Unpublished emendations
-These may be dated through published biographies or archival records. Self-reported emendations cannot be verified and are excluded.
+## Conjectures to be dated
+Give the range of years when a conjecture is known to be made in a multi-volume work or one of several works but you haven’t yet found out which.
 
-## When no date is known
+Leave the column blank when you believe a conjecture can be dated but haven’t been able to do it.
+
+## Undatable conjectures
+Enter ‘n.d.’ when a conjecture is considered undatable.
+
+For obscure critics, it would be helpful to indicate the period in which they flourished:
+
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/9c2261b1-1680-4726-a196-96c336063ef7" width="50%" />
+
+## Self-reported conjectures 
+Self-reported conjectures cannot be verified and are therefore excluded from this database.
 
 # Attested Place
 This aims to give just enough information to help locate the relevant source. For papyri, a [Checklist-style citation](https://papyri.info/docs/checklist) is given whenever it is available.
