@@ -37,7 +37,11 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_sigla_ (coni. _critic_):** Mayhoff, Tarrant
 
+**_sigla_ (ci. _critic_):** O’Sullivan
+
 **_sigla_, coni. _critic_:** Allen, Diggle (ambiguous), Lloyd-Jones/Wilson
+
+**_sigla_, ci. _critic_:** O’Sullivan
 
 **_sigla_ (_critic_):** Giusta (ambiguous), Wellesley (ambiguous), von Ungern-Sternberg
 
