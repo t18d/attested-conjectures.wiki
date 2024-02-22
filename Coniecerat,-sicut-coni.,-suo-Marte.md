@@ -49,6 +49,8 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_sigla_, _critic_:** Sjögren (ambiguous), Geymonat (ambiguous), Hall (ambiguous), Lloyd-Jones/Wilson, Wilson
 
+**_sigla_ _critic_:** Mandilaras
+
 **iam _critic_:** passim
 
 **so _critic_:** passim
