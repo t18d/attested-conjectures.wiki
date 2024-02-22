@@ -22,9 +22,6 @@ If the source belongs to the same indirect tradition as paradosis (i.e. it’s j
 ## Aristophanes
 Use OCD’s abbreviations.
 
-## Isocrates 
-<img src="https://github.com/t18d/attested-conjectures/assets/130416721/a2ba4dd2-bb68-4d98-ad59-ffebf5d39208" width="50%" />
-
 ## Philo
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/00bd0375-06f1-4cae-b0f6-64188379966e" width="50%" />
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/72d71c5b-6d24-412f-8aa6-4dd9f9d927b3" width="50%" />
