@@ -53,4 +53,4 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **so _critic_:** passim
 
-**randomly:** Willis
+**_randomly_:** Willis
