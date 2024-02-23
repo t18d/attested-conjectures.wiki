@@ -128,6 +128,6 @@ This can record the exact papyrus reading, a qualification concerning a source (
 
 When a conjecture is not made in the text, apparatus or running commentary, it would be helpful to record the page where it is found.
 
-So as to encourage a basic familiarity with the history of scholarship, full citation should be given sparingly. Commentaries and adversaria are meant to be identified through author and year alone. Examples of the latter include Gronovius (1639, 1662) and Caspar von Barth (1624).
+So as to encourage a basic familiarity with the history of scholarship, full citation should be given sparingly. Commentaries and adversaria are meant to be identified through author and year alone. Examples of the latter include Madvig (1871, 1873, 1884), Gronovius (1639, 1662) and Caspar von Barth (1624).
 
 When a group of emendations on the same text come from a single source, reference may be given at the first entry.
