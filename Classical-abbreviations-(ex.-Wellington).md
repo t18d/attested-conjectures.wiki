@@ -3,4 +3,6 @@ This page expands bibliographical abbreviations not found in the dictionary (200
 &nbsp;  
 **Acta philol. Monac.** — Acta philologorum Monacensium
 
+**H** _in app. apud Riese_ — Haupt, Opuscula I 271&thinsp;ff.
+
 **Miscell. Obs. Nov.** — Miscellaneae observationes criticae novae
