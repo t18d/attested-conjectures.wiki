@@ -9,6 +9,8 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 
 > Doesn’t cover full names, which is a different matter. 
 
+[Distinguishing æ and œ](https://www.pgdp.net/wiki/Æ_and_œ_ligatures#Distinguishing_the_ligatures)
+
 [Ancient Greek keyboard](https://www.lexilogos.com/keyboard/greek_ancient.htm) (Xavier Nègre)
 
 > actively maintained mobile keyboard
