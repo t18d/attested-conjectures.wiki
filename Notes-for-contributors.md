@@ -103,7 +103,7 @@ Self-reported conjectures cannot be verified and are therefore excluded from thi
 This aims to give just enough information to help locate the relevant source. For papyri, a [Checklist-style citation](https://papyri.info/docs/checklist) is given whenever it is available.
 
 ## Too good to be true
-When a critic made conjectures that coincide with the same source more than once or twice, it is usually evidence that he had seen that source. Delete relevant entries and record the critic and source in the commit message.
+When a critic made conjectures that coincide with the same source more than twice and disproportionately so, it is usually a sign that he had seen that copy or a similar one. Delete the relevant entries and record the critic and the source in the commit message.
 
 ## Multiple sources
 Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified sources are cited over qualified ones. When manuscripts from different periods are available, only the earliest tends to be cited.
