@@ -100,3 +100,8 @@ Kaibel, Wilamowitz and early editions
 
 ## Thuc.
 [Thucydides MSS Used by Poppo, Arnold, Other Old Editors](https://github.com/t18d/attested-conjectures/raw/main/assets/Thucydides%20MSS%20Used%20by%20Poppo%2C%20Arnold%2C%20Other%20Old%20Editors.pdf) (Karl Maurer)
+
+## Varro
+[Satires Ménippées. 12. Sexagessis -Testamentum](https://www.persee.fr/doc/efr_0000-0000_1998_edc_9_12) (Jean-Pierre Cèbe)
+
+> all 13 volumes open-access 
