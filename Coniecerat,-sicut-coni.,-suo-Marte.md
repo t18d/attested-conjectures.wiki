@@ -26,6 +26,8 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **idem coni. _critic_:** Keller, Maslowski (95, 03)
 
+**postea coni. _critic_:** Giardina
+
 **_sigla_, ita coni. _critic_:** Giomini
 
 **(et coni. _critic_):** Fränkel
@@ -51,6 +53,8 @@ This page collects the terminology that editors use to indicate an attested conj
 **_sigla_, _critic_:** Sjögren (ambiguous), Galletier (ambiguous), Geymonat (ambiguous), Hall (ambiguous), Lloyd-Jones/Wilson, Wilson
 
 **_sigla_ _critic_:** Mandilaras
+
+**iam cod(d). _sigla_:** Billerbeck-Somazzi
 
 **iam _critic_:** passim
 
