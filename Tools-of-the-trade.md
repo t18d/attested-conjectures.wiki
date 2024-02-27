@@ -35,6 +35,8 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 Kaibel, Wilamowitz and early editions
 
 ## Ascon.
+[Jordan on Halm](https://books.google.com/books?id=mwxyRZkzdxcC&lpg=PA121&ots=6_ErpQEir2&dq=%22jordan%22%20%22c.%20Cethego%22%C2%A0&pg=PA120#v=onepage&q&f=false) (1851)
+
 [The Manuscripts of Asconius and Pseudo-Asconius](https://www.jstor.org/stable/10.7834/phoenix.71.3-4.0321) (Welsh)
 
 ## Cic.
