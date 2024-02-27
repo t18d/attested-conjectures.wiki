@@ -6,3 +6,5 @@ This page expands bibliographical abbreviations not found in the dictionary (200
 **H** _in app. apud Riese_ — Haupt, Opuscula I 271&thinsp;ff.
 
 **Miscell. Obs. Nov.** — Miscellaneae observationes criticae novae
+
+_Ravii_ **Varr. Lectt.** — Variarum lectionum liber ad Ciceronis orationes pertinens
