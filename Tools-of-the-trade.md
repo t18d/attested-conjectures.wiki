@@ -35,6 +35,8 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 Kaibel, Wilamowitz and early editions
 
 ## Cic.
+[Variarum lectionum liber ad Ciceronis orationes pertinens](https://catalog.hathitrust.org/Record/009786878) (S. J. E. Rau)
+
 [Symbolarum criticarum ad Ciceronem specimen octavum](https://books.google.com/books?id=7vBNAAAAcAAJ) (G. H. Moser)
 
 > _Progr. Ulm. a. 1851_ in Sjörgen
