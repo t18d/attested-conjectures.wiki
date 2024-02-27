@@ -25,6 +25,9 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 
 [Kritische Beiträge zur Erklärung der Griechischen Tragiker](https://hdl.handle.net/2027/coo.31924026460356) (Weidner)
 
+## Aesch.
+[The Source of the Aldine Edition of Aeschylus’ _Supplices_](https://www.jstor.org/stable/43646869) (McCall)
+
 ## Aeschin.
 [The Manuscript Tradition of Aeschines' Orations](https://www.jstor.org/stable/23061133) (Diller)
 
