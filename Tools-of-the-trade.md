@@ -11,33 +11,36 @@ This page collects documents not already mentioned in [Zeztel’s bibliographica
 
 [Distinguishing æ and œ](https://www.pgdp.net/wiki/Æ_and_œ_ligatures#Distinguishing_the_ligatures)
 
-[Ancient Greek keyboard](https://www.lexilogos.com/keyboard/greek_ancient.htm) (Xavier Nègre)
+[Ancient Greek keyboard](https://www.lexilogos.com/keyboard/greek_ancient.htm) (Nègre)
 
 > actively maintained mobile keyboard
 
-[Greek Unicode Issues](https://web.archive.org/web/20110523213507/http://www.tlg.uci.edu/~opoudjis//unicode/unicode.html) (Nick Nicholas)
+[Greek Unicode Issues](https://web.archive.org/web/20110523213507/http://www.tlg.uci.edu/~opoudjis//unicode/unicode.html) (Nicholas)
 
 > a wide-ranging series from his TLG years
 
-[M. L. West and the British Philological Method](https://github.com/t18d/attested-conjectures/raw/main/assets/M_L_West_and_the_British_Philological_Me.pdf) (Alexander Nikolaev)
+[M. L. West and the British Philological Method](https://github.com/t18d/attested-conjectures/raw/main/assets/M_L_West_and_the_British_Philological_Me.pdf) (Nikolaev)
 
 > from the horse’s mouth 
 
-[Kritische Beiträge zur Erklärung der Griechischen Tragiker](https://hdl.handle.net/2027/coo.31924026460356) (Andreas Weidner)
+[Kritische Beiträge zur Erklärung der Griechischen Tragiker](https://hdl.handle.net/2027/coo.31924026460356) (Weidner)
 
 ## Aeschin.
-[The Manuscript Tradition of Aeschines' Orations](https://www.jstor.org/stable/23061133) (Aubrey Diller)
+[The Manuscript Tradition of Aeschines' Orations](https://www.jstor.org/stable/23061133) (Diller)
 
 ## Ar.
-[Textual problems in Ar. _Thesm._](https://github.com/t18d/attested-conjectures/raw/main/assets/Textual%20problems%20in%20Ar.%20Thesm..pdf) (Colin Austin)
+[Textual problems in Ar. _Thesm._](https://github.com/t18d/attested-conjectures/raw/main/assets/Textual%20problems%20in%20Ar.%20Thesm..pdf) (Austin)
 
 > on Biset, Chrestien, Ellebodius, Casaubon, Faber, Bentley, Daubuz,
 Kaibel, Wilamowitz and early editions
 
-## Cic.
-[Variarum lectionum liber ad Ciceronis orationes pertinens](https://catalog.hathitrust.org/Record/009786878) (S. J. E. Rau)
+## Ascon.
+[The Manuscripts of Asconius and Pseudo-Asconius](https://www.jstor.org/stable/10.7834/phoenix.71.3-4.0321) (Welsh)
 
-[Symbolarum criticarum ad Ciceronem specimen octavum](https://books.google.com/books?id=7vBNAAAAcAAJ) (G. H. Moser)
+## Cic.
+[Variarum lectionum liber ad Ciceronis orationes pertinens](https://catalog.hathitrust.org/Record/009786878) (Rau)
+
+[Symbolarum criticarum ad Ciceronem specimen octavum](https://books.google.com/books?id=7vBNAAAAcAAJ) (Moser)
 
 > _Progr. Ulm. a. 1851_ in Sjörgen
 
@@ -50,7 +53,7 @@ Kaibel, Wilamowitz and early editions
 ## Claud.
 [Conjectaneorum epicorum fasc. I](https://books.google.com/books?id=W7m0AAAAMAAJ&pg=RA3-PA1#v=onepage&q&f=false) (Köchly 1851)
 
-[Zur Kritik späterer lateinischer Dichter](https://archive.org/details/sitzungsbericht43klasgoog/page/39/) (K. Schenkl 1863)
+[Zur Kritik späterer lateinischer Dichter](https://archive.org/details/sitzungsbericht43klasgoog/page/39/) (Schenkl 1863)
 
 [Baehrens on Jeep](https://zs.thulb.uni-jena.de/receive/jportal_jparticle_00146715) (1875)
 
@@ -65,7 +68,7 @@ Kaibel, Wilamowitz and early editions
 
 > also has detailed description of each manuscript 
 
-[Die Editio Princeps Aldina des Euripides und ihre Vorlagen](http://www.rhm.uni-koeln.de/118/Sicherl.pdf) (Martin Sicherl)
+[Die Editio Princeps Aldina des Euripides und ihre Vorlagen](http://www.rhm.uni-koeln.de/118/Sicherl.pdf) (Sicherl)
 
 ## Hom.
 [Bentley’s notes on the Odyssey](https://hdl.handle.net/2027/mdp.39015039331114?urlappend=%3Bseq=36%3Bownerid=9007199255361549-38)
@@ -80,11 +83,11 @@ Kaibel, Wilamowitz and early editions
 
 > This juxtaposition of nonsense and of something a good deal better than common sense is our best guarantee that the good readings in L are not the product of an eccentric and gifted emendator, but reflect a tradition independent of, and in some ways superior to, that of the Second Medicean
 
-[Annotationum in C. Tacitum specimen primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en) (P. Petersen)
+[Annotationum in C. Tacitum specimen primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en) (Petersen)
 
 > _Gymn.-Programm ~Coblenz~ Kreuznach 1835_ in Wellesley
 
-[Observationes ad Taciti annales criticae: particula altera](https://www.google.com/books/edition/Einladungsschrift_zu_den_öffentlichen_P/qqBAAAAAcAAJ?hl=en) (Friedrich Jacob)
+[Observationes ad Taciti annales criticae: particula altera](https://www.google.com/books/edition/Einladungsschrift_zu_den_öffentlichen_P/qqBAAAAAcAAJ?hl=en) (Jacob)
 
 > _Gymn.-Programm Lübeck 1842_ in Wellesley
 
@@ -92,18 +95,18 @@ Kaibel, Wilamowitz and early editions
 
 > _Diss. Jena 1855_ in Wellesley
 
-[Joannis Classeni symbolarum criticarum: particula altera](https://hdl.handle.net/2027/uiuo.ark:/13960/t6zw33k7g) (Johannes Classen)
+[Joannis Classeni symbolarum criticarum: particula altera](https://hdl.handle.net/2027/uiuo.ark:/13960/t6zw33k7g) (Classen)
 
 > _Gymn.-Programm Frankfurt/Main 1863_ in Wellesley
 
-[De codicibus Mediceis Annalium Taciti](https://archive.org/details/decodicibusmedic00andruoft/) (Georg Andresen)
+[De codicibus Mediceis Annalium Taciti](https://archive.org/details/decodicibusmedic00andruoft/) (Andresen)
 
 > _Gymn.-Programm Berlin 1892_ in Wellesley
 
 ## Thuc.
-[Thucydides MSS Used by Poppo, Arnold, Other Old Editors](https://github.com/t18d/attested-conjectures/raw/main/assets/Thucydides%20MSS%20Used%20by%20Poppo%2C%20Arnold%2C%20Other%20Old%20Editors.pdf) (Karl Maurer)
+[Thucydides MSS Used by Poppo, Arnold, Other Old Editors](https://github.com/t18d/attested-conjectures/raw/main/assets/Thucydides%20MSS%20Used%20by%20Poppo%2C%20Arnold%2C%20Other%20Old%20Editors.pdf) (Maurer)
 
 ## Varro
-[Satires Ménippées. 12. Sexagessis -Testamentum](https://www.persee.fr/doc/efr_0000-0000_1998_edc_9_12) (Jean-Pierre Cèbe)
+[Satires Ménippées. 12. Sexagessis -Testamentum](https://www.persee.fr/doc/efr_0000-0000_1998_edc_9_12) (Cèbe)
 
 > all 13 volumes open-access 
