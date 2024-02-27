@@ -1,7 +1,7 @@
 This page collects documents not already mentioned in [Zeztel’s bibliographical essay](https://t18d.github.io/attested-conjectures/zetzel).
 
 &nbsp;  
-[Commonest Abbreviations, Signs, Etc. Used in the Apparatus to a Classical Text](https://github.com/t18d/attested-conjectures/raw/main/assets/Commonest%20Abbreviations%2C%20Signs%2C%20Etc.%20Used%20in%20the%20Apparatus%20to%20a%20Classical%20Text.pdf) (Karl Maurer/Scott Scullion)
+[Commonest Abbreviations, Signs, Etc. Used in the Apparatus to a Classical Text](https://github.com/t18d/attested-conjectures/raw/main/assets/Commonest%20Abbreviations%2C%20Signs%2C%20Etc.%20Used%20in%20the%20Apparatus%20to%20a%20Classical%20Text.pdf) (Maurer/Scullion)
 
 [History of Classical Scholarship: A Biographical Dictionary](https://archive.org/details/isbn_9789004245938)
 
@@ -45,7 +45,7 @@ Kaibel, Wilamowitz and early editions
 
 > re Rab. Post. a. 1855
 
-[The Fictitious MSS. of Bosius](https://www.jstor.org/stable/693279) (A. C. Clark)
+[The Fictitious MSS. of Bosius](https://www.jstor.org/stable/693279) (Clark)
 
 ## Claud.
 [Conjectaneorum epicorum fasc. I](https://books.google.com/books?id=W7m0AAAAMAAJ&pg=RA3-PA1#v=onepage&q&f=false) (Köchly 1851)
@@ -61,7 +61,7 @@ Kaibel, Wilamowitz and early editions
 > the real preface of the Teubner text
 
 ## Eur.
-[Sigla for Euripidean Manuscripts](https://euripidesscholia.org/EurSch2023_SiglaTable.html) (Donald Mastronarde)
+[Sigla for Euripidean Manuscripts](https://euripidesscholia.org/EurSch2023_SiglaTable.html) (Mastronarde)
 
 > also has detailed description of each manuscript 
 
@@ -71,12 +71,12 @@ Kaibel, Wilamowitz and early editions
 [Bentley’s notes on the Odyssey](https://hdl.handle.net/2027/mdp.39015039331114?urlappend=%3Bseq=36%3Bownerid=9007199255361549-38)
 
 ## Iuv.
-[Markland's notes on Juvenal](https://www.cambridge.org/core/journals/antichthon/article/abs/marklands-notes-on-juvenal/64A8479228ADD4EC01EFB8100B29B290) (James Willis)
+[Markland's notes on Juvenal](https://www.cambridge.org/core/journals/antichthon/article/abs/marklands-notes-on-juvenal/64A8479228ADD4EC01EFB8100B29B290) (Willis)
 
 > ed. pr.
 
 ## Tac.
-[In Defence of the Leiden Tacitus](http://www.rhm.uni-koeln.de/110/Wellesley.pdf) (Kenneth Wellesley)
+[In Defence of the Leiden Tacitus](http://www.rhm.uni-koeln.de/110/Wellesley.pdf) (Wellesley)
 
 > This juxtaposition of nonsense and of something a good deal better than common sense is our best guarantee that the good readings in L are not the product of an eccentric and gifted emendator, but reflect a tradition independent of, and in some ways superior to, that of the Second Medicean
 
@@ -88,7 +88,7 @@ Kaibel, Wilamowitz and early editions
 
 > _Gymn.-Programm Lübeck 1842_ in Wellesley
 
-[Emendationes historiarum Taciti](https://www.google.com/books/edition/Emendationes_historiarum_Taciti/6CwUAAAAQAAJ?hl=en) (Carl Nipperdey)
+[Emendationes historiarum Taciti](https://www.google.com/books/edition/Emendationes_historiarum_Taciti/6CwUAAAAQAAJ?hl=en) (Nipperdey)
 
 > _Diss. Jena 1855_ in Wellesley
 
