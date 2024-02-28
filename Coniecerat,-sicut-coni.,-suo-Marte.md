@@ -38,7 +38,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_sigla_ et _critic_:** Vian, Dilts (ambiguous)
 
-**_sigla_ (coni. _critic_):** Mayhoff, Tarrant
+**_sigla_ (coni. _critic_):** Seel, Mayhoff, Tarrant
 
 **_sigla_ (ci. _critic_):** O’Sullivan
 
