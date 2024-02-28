@@ -9,7 +9,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **sicut coni. _critic_:** Housman, Diggle (also **coni.**), Clausen
 
-**sicut coniecerat _critic_:** Housman
+> **sicut coniecerat _critic_:** Housman
 
 **ut coni. _critic_:** Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Westman, Delz (1987), Hine
 
@@ -26,7 +26,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **quod coniecer. _critic_:** Guaglianone  
 
-**id _critic_ coniecer.:** Guaglianone
+> **id _critic_ coniecer.:** Guaglianone
 
 **idem coni. _critic_:** Keller, Maslowski (95, 03)
 
@@ -36,21 +36,21 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_sigla_ (ita coniecer. _critic_):** Guaglianone  
 
-**(et coni. _critic_):** Fränkel
-
 **et ci. _critic_:** Conomis, West (Hom.)
 
-**_sigla_ (et _critic_):** Fedeli
+> **(et coni. _critic_):** Fränkel
 
 **_sigla_ et _critic_:** Vian, Dilts (ambiguous)
 
+> **_sigla_ (et _critic_):** Fedeli
+
 **_sigla_ (coni. _critic_):** Seel, Mayhoff, Tarrant
 
-**_sigla_ (ci. _critic_):** O’Sullivan
+> **_sigla_ (ci. _critic_):** O’Sullivan
 
 **_sigla_, coni. _critic_:** Allen, Diggle (ambiguous), Lloyd-Jones/Wilson
 
-**_sigla_, ci. _critic_:** O’Sullivan
+> **_sigla_, ci. _critic_:** O’Sullivan
 
 **_sigla_ (_critic_):** Giusta (ambiguous), Wellesley (ambiguous), von Ungern-Sternberg
 
@@ -58,12 +58,14 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_sigla_, _critic_:** Sjögren (ambiguous), Galletier (ambiguous), Geymonat (ambiguous), Hall (ambiguous), Lloyd-Jones/Wilson, Wilson
 
-**_sigla_ _critic_:** Mandilaras
-
-**iam cod(d). _sigla_:** Billerbeck-Somazzi
+**_sigla_ _critic_:** Mandilaras, passim (ambiguous)
 
 **iam _critic_:** passim
 
+> **iam cod(d). _sigla_:** Billerbeck-Somazzi
+
 **so _critic_:** passim
+
+> **sic coniecer. _critic_:** Guaglianone  
 
 **_randomly_:** Willis
