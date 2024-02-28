@@ -24,11 +24,17 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **quod coni. _critic_:** Allen
 
+**quod coniecer. _critic_:** Guaglianone  
+
+**id _critic_ coniecer.:** Guaglianone
+
 **idem coni. _critic_:** Keller, Maslowski (95, 03)
 
 **postea coni. _critic_:** Giardina
 
 **_sigla_, ita coni. _critic_:** Giomini
+
+**_sigla_ (ita coniecer. _critic_):** Guaglianone  
 
 **(et coni. _critic_):** Fränkel
 
