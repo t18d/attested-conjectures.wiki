@@ -69,3 +69,9 @@ This page collects the terminology that editors use to indicate an attested conj
 > **sic coniecer. _critic_:** Guaglianone  
 
 **_randomly_:** Willis
+
+\***
+
+**conieceram:** Lindsay, DRS Bailey
+
+**_sigla_ _critic1_ _critic2_ _critic3_:** editors who count critics
