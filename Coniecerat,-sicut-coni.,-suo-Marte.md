@@ -62,7 +62,8 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **iam _critic_:** passim
 
-> **iam cod(d). _sigla_:** Billerbeck-Somazzi
+> **iam _sigla_:** Rodgers  
+**iam cod(d). _sigla_:** Billerbeck-Somazzi
 
 **so _critic_:** passim
 
