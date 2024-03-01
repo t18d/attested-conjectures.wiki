@@ -13,7 +13,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **ut coni. _critic_:** Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Westman, Delz (1987), Hine
 
-**ut coniecit _critic_:** Conway/Walters, Courtney
+**ut coniecit _critic_:** Walters/Conway, Courtney
 
 > **ut ci. _critic_:** West (Hom.)  
 
