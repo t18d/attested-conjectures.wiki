@@ -55,6 +55,8 @@ Kaibel, Wilamowitz and early editions
 
 > re Rab. Post. a. 1855
 
+[Bemerkungen und Verbesserungen zu einigen Reden des Cicero](https://books.google.com/books?id=05ZBAAAAYAAJ&pg=PA1#v=onepage&q=confirmatam&f=false) (Richter 1861)
+
 [The Fictitious MSS. of Bosius](https://www.jstor.org/stable/693279) (Clark)
 
 ## Claud.
