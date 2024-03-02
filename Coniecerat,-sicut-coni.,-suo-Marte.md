@@ -70,7 +70,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 > **sic coniecer. _critic_:** Guaglianone  
 
-**_randomly_:** Marshall, Willis
+**_randomly_:** Marshall (Nep. only), Willis
 
 \***
 
