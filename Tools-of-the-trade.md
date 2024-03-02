@@ -85,6 +85,9 @@ Kaibel, Wilamowitz and early editions
 
 > ed. pr.
 
+## Liv.
+[Heerwagen on Alschefski](https://books.google.com/books?id=u4oFAAAAQAAJ&vq=36&pg=RA1-PA35#v=onepage&q&f=false)
+
 ## Tac.
 [In Defence of the Leiden Tacitus](http://www.rhm.uni-koeln.de/110/Wellesley.pdf) (Wellesley)
 
