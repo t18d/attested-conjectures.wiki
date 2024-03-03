@@ -91,10 +91,6 @@ Kaibel, Wilamowitz and early editions
 [Heerwagen on Alschefski](https://books.google.com/books?id=u4oFAAAAQAAJ&vq=36&pg=RA1-PA35#v=onepage&q&f=false)
 
 ## Tac.
-[In Defence of the Leiden Tacitus](http://www.rhm.uni-koeln.de/110/Wellesley.pdf) (Wellesley)
-
-> This juxtaposition of nonsense and of something a good deal better than common sense is our best guarantee that the good readings in L are not the product of an eccentric and gifted emendator, but reflect a tradition independent of, and in some ways superior to, that of the Second Medicean
-
 [Annotationum in C. Tacitum specimen primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en) (Petersen)
 
 > _Gymn.-Programm ~Coblenz~ Kreuznach 1835_ in Wellesley
