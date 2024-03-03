@@ -90,6 +90,9 @@ Kaibel, Wilamowitz and early editions
 ## Liv.
 [Heerwagen on Alschefski](https://books.google.com/books?id=u4oFAAAAQAAJ&vq=36&pg=RA1-PA35#v=onepage&q&f=false)
 
+## Ov.
+[Emendationum Ovidianarum specimen](https://digital.ub.uni-duesseldorf.de/ulbdsp/periodical/pageview/6622515) (Rothmaler)
+
 ## Tac.
 [Annotationum in C. Tacitum specimen primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en) (Petersen)
 
