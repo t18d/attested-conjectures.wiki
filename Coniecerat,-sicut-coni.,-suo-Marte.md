@@ -57,7 +57,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 > _opp_ **(quod def. _critic_)** 
 
-**_sigla_, _critic_:** Sjögren (ambiguous), Galletier (ambiguous), Geymonat (ambiguous), Hall (ambiguous), H. J. Williams, Lloyd-Jones/Wilson, Wilson
+**_sigla_, _critic_:** Sjögren (ambiguous), Galletier (ambiguous), Geymonat (ambiguous), Hall (ambiguous), H. J. Williams, Richmond (ambiguous), Lloyd-Jones/Wilson, Wilson
 
 **_sigla_ _critic_:** Mandilaras, passim (ambiguous)
 
