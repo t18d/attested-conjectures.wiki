@@ -1,5 +1,7 @@
 Although the methodology should be self-explanatory from perusing existing entries, these notes provide more detailed guidelines, arranged by column.
 
+In the **description** field of a pull request, record the secondary sources which report the conjectures in question. Time permitting, always check the original publication containing a conjecture and document which ones have been checked. If an original publication is found but is considered hard to find, please add a link to it.
+
 # Ref.
 For Greek, follow LSJ but use [OCD’s](https://oxfordre.com/classics/page/3993) when LSJ has [single-letter abbreviations](#single-letter-abbreviations) for an author. Supplement this with [DGE](http://dge.cchs.csic.es/lst/2lst1.htm) and [RE](https://de.m.wikipedia.org/wiki/Liste_der_Abkürzungen_antiker_Autoren_und_Werktitel) when an author or work is not in LSJ.
 
@@ -43,9 +45,7 @@ The text printed in NA<sup>28</sup> is used for NT conjectures, following upstre
 Unicode superscript is preferable because it preserves the readability of raw CSV. When this is unavailable, enclose the letter with \<sup\>\</sup\> tags.
 
 # Conjecture
-This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading as found in manuscripts are recorded in Rem. if it is different. The two readings are combined in this column, however, whenever this is unlikely to cause confusion.
-
-Sources from which emendations are taken are entered into project bibliography. The original publication containing an emendation is only checked when the reporting of a secondary source is deemed ambiguous. If an original publication is checked and considered hard to find, a link should be added to [[Tools of the trade|Tools-of-the-trade]].
+This aims to capture the exact letters and accentuation as proposed by the critic, whilst the actual reading as found in manuscripts are recorded in Rem. if it is different. The two readings may be combined in this column, however, if this is unlikely to cause confusion.
 
 # Author
 This is the name of the critic. 
@@ -115,13 +115,16 @@ a single source is being cited and there is no qualification as to which hand wr
 ### Give abbreviated citation if …
 two or more sources are cited, or a source requires qualification.
 
-Superscripts indicating which hand are only necessary when the sigla themselves contain Arabic numerals. Use Unicode superscripts.
+Superscripts indicating a hand are only necessary when the sigla themselves contain Arabic numerals. Use Unicode superscripts.
 
 ## Too good to be true
 When a critic made conjectures that coincide with the same manuscript source more than twice and in a disproportionate way, it is usually a sign that he had seen that copy or a similar one. Delete the relevant entries and record the critic and the source in the commit message.
 
 ## Multiple sources
 Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified sources are cited over qualified ones. When manuscripts from different periods are available, report the earliest.
+
+## Conflicted reports
+When the relevant manuscript reading is only reported in one recent edition, use abbreviated citation and append the name of that editor _in uncis_. If a different reading is reported or implied in the other recent editions, add the word _teste_ in front of that name.
 
 ## Correlatives
 Two conjectures that form a pair of correlatives must appear in the same manuscript to be considered attested. 
