@@ -93,6 +93,13 @@ Kaibel, Wilamowitz and early editions
 ## Ov.
 [Emendationum Ovidianarum specimen](https://digital.ub.uni-duesseldorf.de/ulbdsp/periodical/pageview/6622515) (Rothmaler)
 
+## Paneg.
+[Lectiones panegyricae](https://catalog.hathitrust.org/Record/011601054) (Eyssenhardt 1867)
+
+[Panegyricorum Latinorum editionis novae praefatio maior](https://archive.org/details/panegyricorumlat00plin/) (Baehrens 1910)
+
+> diss. Gron.
+
 ## Tac.
 [Annotationum in C. Tacitum specimen primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en) (Petersen)
 
