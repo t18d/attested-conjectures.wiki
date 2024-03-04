@@ -102,26 +102,32 @@ Self-reported conjectures cannot be verified and are therefore excluded from thi
 # Attested Place
 This aims to give just enough information to help locate the relevant source. For papyri, a [Checklist-style citation](https://papyri.info/docs/checklist) is given whenever it is available.
 
+## Two forms of citation 
+A **full citation** is the shelfmark of a manuscript in the case of direct tradition, and the relevant author and passage in the case of indirect tradition.
+
+Whenever possible, append the siglum adopted in the best available edition of the material at the time of the creation of an entry and enclose it _in uncis_, whilst qualifications should go in the Rem. column.
+
+An **abbreviated citation** consists of sigla and their qualifications.
+
+### Give full citation if …
+a single source is being cited and there is no qualification as to which hand wrote the reading in question or where it’s written.
+
+### Give abbreviated citation if …
+two or more sources are cited, or a source requires qualification.
+
+Superscripts indicating which hand are only necessary when the sigla themselves contain Arabic numerals. Use Unicode superscripts.
+
 ## Too good to be true
 When a critic made conjectures that coincide with the same manuscript source more than twice and in a disproportionate way, it is usually a sign that he had seen that copy or a similar one. Delete the relevant entries and record the critic and the source in the commit message.
 
 ## Multiple sources
-Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified sources are cited over qualified ones. When manuscripts from different periods are available, only the earliest tends to be cited.
+Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified sources are cited over qualified ones. When manuscripts from different periods are available, report the earliest.
 
 ## Correlatives
 Two conjectures that form a pair of correlatives must appear in the same manuscript to be considered attested. 
 
 ## Conjectures in manuscript
 It is likely that some of the manuscript readings cited here are themselves be the conjectures of the scribe or scholar. Where this is generally held to the case (e.g. Livineius’s ‘p’ or Paris. gr. 2886 for Sophocles), that manuscript is not considered evidence of attestation.
-
-## Sigla
-Sigla used in the best available edition of the material at the time of the creation of an entry are included. When this is not the case, the edition used is found in the project bibliography.
-
-## Qualifications
-When two or more sources are cited, when there is a qualification, or when a siglum represents a group of manuscripts, sigla alone are given to avoid overloading the entry. The full citation can often be found in a nearby entry, and is otherwise available in editions.
-
-### Superscript
-Superscript is only necessary when the sigla of an author contain Arabic numerals. Use Unicode superscripts rather than HTML tags.
 
 # Rem.
 This can record the exact papyrus reading, a qualification concerning a source (usually when full citation is given in the previous column), the relevant bibliography, or anything that is noteworthy about an emendation or critic.
