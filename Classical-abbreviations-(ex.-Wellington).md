@@ -3,20 +3,22 @@ This page fills the yawning gap from the invention of printing until the profess
 &nbsp;  
 **Acta philol. Monac.** — Acta philologorum Monacensium
 
-**al.** _in marg._ — alius/alii
+**al.** — alius/alii
 
 > a designation that might apply to almost any source whatsoever, including the very manuscripts cited elsewhere by name (W. Richardson)
 
-**f.** _in marg._ — fortasse
+**f.** — fortasse
 
 **H** _in app. apud Riese_ — Haupt, Opuscula I 271&thinsp;ff.
 
 **Miscell. Obs. Nov.** — Miscellaneae observationes criticae novae
 
-**q.c.** _in marg._ — quidam codex
+**q.c.** — quidam codex
 
 _Ravii_ **Varr. Lectt.** — Variarum lectionum liber ad Ciceronis orationes pertinens
 
-**v.** _in marg._ — vetus
+**Vet.** — vetus
 
-**v.c.** _in marg._ — vetus codex
+**v.** — vetus
+
+**v.c.** — vetus codex
