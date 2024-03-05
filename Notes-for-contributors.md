@@ -123,7 +123,7 @@ When a critic made conjectures that coincide with the same manuscript source mor
 ## Multiple sources
 Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified sources are cited over qualified ones. When manuscripts from different periods are available, report the earliest.
 
-## Conflicted reports
+## Conflicting reports
 When the relevant manuscript reading is only reported in one recent edition, use abbreviated citation and append the name of that editor _in uncis_. If a different reading is reported or implied in the other recent editions, add the word _teste_ in front of that name.
 
 ## Correlatives
