@@ -1,7 +1,7 @@
 This page collects the terminology that editors use to indicate an attested conjecture. Those marked as ‘ambiguous’ employ the same method to record the fact that a critic supported a transmitted reading.
 
 &nbsp;  
-**coniecera(n)t _critic_:** Hense, Dodds, Pfeiffer, Chantraine, Legrand, Malcovati, Alberti, van den Hout, West (Hom. only; also **et ci.**, **ut ci.**), Theodoridis, Conte
+**coniecera(n)t _critic_:** Bücheler, Hense, Dodds, Pfeiffer, Chantraine, Legrand, Malcovati, Alberti, van den Hout, West (Hom. only; also **et ci.**, **ut ci.**), Theodoridis, Conte
 
 > less commonly, **emendavera(n)t**, **correxera(n)t**, **delevera(n)t**, **addidera(n)t**, **scripsera(n)t**
 
