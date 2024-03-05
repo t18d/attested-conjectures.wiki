@@ -5,6 +5,8 @@ This page fills the yawning gap from the invention of printing until the profess
 
 **al.** _in marg._ — alius/alii
 
+> a designation that might apply to almost any source whatsoever, including the very manuscripts cited elsewhere by name (W. Richardson)
+
 **f.** _in marg._ — fortasse
 
 **H** _in app. apud Riese_ — Haupt, Opuscula I 271&thinsp;ff.
