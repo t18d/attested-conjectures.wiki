@@ -3,7 +3,7 @@ This page expands bibliographical abbreviations not found in the dictionary (200
 &nbsp;  
 **Acta philol. Monac.** — Acta philologorum Monacensium
 
-**al.** _in marg._ — alii
+**al.** _in marg._ — alius/alii
 
 **f.** _in marg._ — fortasse
 
