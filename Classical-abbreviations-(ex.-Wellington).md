@@ -1,4 +1,4 @@
-This page expands bibliographical abbreviations not found in the dictionary (2003) of J. S. Wellington, classical librarian at Cincinnati.
+This page fills the yawning gap from the invention of printing until the professionalisation of scholarship – i.e., the period between those covered by the books of Lindsay-Bains and Cappelli on the one side and that of J. S. Wellington, classical librarian at Cincinnati, on the other.
 
 &nbsp;  
 **Acta philol. Monac.** — Acta philologorum Monacensium
@@ -11,4 +11,10 @@ This page expands bibliographical abbreviations not found in the dictionary (200
 
 **Miscell. Obs. Nov.** — Miscellaneae observationes criticae novae
 
+**q.c.** _in marg._ — quidam codex
+
 _Ravii_ **Varr. Lectt.** — Variarum lectionum liber ad Ciceronis orationes pertinens
+
+**v.** _in marg._ — vetus
+
+**v.c.** _in marg._ — vetus codex
