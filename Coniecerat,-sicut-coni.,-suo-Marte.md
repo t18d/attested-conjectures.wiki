@@ -1,4 +1,4 @@
-This page collects the terminology that editors use to indicate an attested conjecture. Those marked as ‘ambiguous’ employ the same method to record the fact that a critic supported a transmitted reading.
+This page collects the terminology that editors use to indicate an attested conjecture. Those marked as ‘ambiguous’ employ the same method to record the fact that a critic supports a transmitted reading.
 
 &nbsp;  
 **coniecera(n)t _critic_:** Bücheler, Hense, Dodds, Pfeiffer, Chantraine, Legrand, Malcovati, Alberti, van den Hout, West (Hom. only; also **et ci.**, **ut ci.**), Theodoridis, Conte
@@ -11,7 +11,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 > **sicut coniecerat _critic_:** Housman
 
-**ut coni. _critic_:** Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Westman, Delz (1987), Hine
+**ut coni. _critic_:** Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Westman, Winterbottom, Delz (1987), Hine
 
 **ut coniecit _critic_:** Walters/Conway, Courtney
 
@@ -52,6 +52,8 @@ This page collects the terminology that editors use to indicate an attested conj
 **_sigla_, coni. _critic_:** Allen, Diggle (ambiguous), Ireland, Lloyd-Jones/Wilson
 
 > **_sigla_, ci. _critic_:** O’Sullivan
+
+**_critic_ (conf. _siglum_):** Winterbottom
 
 **_sigla_ (_critic_):** Giusta (ambiguous), Wellesley (ambiguous), von Ungern-Sternberg
 
