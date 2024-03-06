@@ -7,6 +7,8 @@ This page fills the yawning gap from the invention of printing until the profess
 
 > a designation that might apply to almost any source whatsoever, including the very manuscripts cited elsewhere by name (W. Richardson)
 
+**al.** _apud Aerodium_ — alia lectio coniecturâ superaddita
+
 **f.** — fortasse
 
 **H** _in app. apud Riese_ — Haupt, Opuscula I 271&thinsp;ff.
@@ -20,5 +22,7 @@ _Ravii_ **Varr. Lectt.** — Variarum lectionum liber ad Ciceronis orationes per
 **Vet.** — vetus
 
 **v.** — vetus
+
+**v.** _apud Aerodium_ — vetus lectio quae omnino ferri non potuit, in marginem reiecta
 
 **v.c.** — vetus codex
