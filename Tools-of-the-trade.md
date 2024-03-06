@@ -105,6 +105,9 @@ Kaibel, Wilamowitz and early editions
 
 > cites the Fröhlich Nachlass
 
+## Quint.
+[Jurisconsultus Perfectus: The Lawyer as Renaissance Man](https://edisciplinas.usp.br/mod/resource/view.php?id=1080758) (Kelley)
+
 ## Tac.
 [Annotationum in C. Tacitum specimen primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en) (Petersen)
 
