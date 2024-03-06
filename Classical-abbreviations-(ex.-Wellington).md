@@ -3,6 +3,8 @@ This page fills the yawning gap from the invention of printing until the profess
 &nbsp;  
 **Acta philol. Monac.** — Acta philologorum Monacensium
 
+**a.l.** — alia lectio
+
 **al.** — alius/alii
 
 > a designation that might apply to almost any source whatsoever, including the very manuscripts cited elsewhere by name (W. Richardson)
