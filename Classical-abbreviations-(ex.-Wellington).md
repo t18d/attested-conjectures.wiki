@@ -1,4 +1,4 @@
-This page fills the yawning gap from the invention of printing until the professionalisation of scholarship – i.e., the period between those covered by Lindsay-Bains and Cappelli on the one side and J. S. Wellington, classical librarian at Cincinnati, on the other.
+This page is an attempt to fill the yawning gap from the invention of printing until the professionalisation of scholarship – i.e., the period between those covered by Lindsay-Bains and Cappelli on the one side and J. S. Wellington, classical librarian at Cincinnati, on the other.
 
 &nbsp;  
 **Acta philol. Monac.** — Acta philologorum Monacensium
