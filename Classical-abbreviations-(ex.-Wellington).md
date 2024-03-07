@@ -3,21 +3,21 @@ This page fills the yawning gap from the invention of printing until the profess
 &nbsp;  
 **Acta philol. Monac.** — Acta philologorum Monacensium
 
+**Aliàs** _apud Latinium_ — alia lectio
+
 **a.l.** — alia lectio
 
 **al.** — alia lectio
 
 **al.** — alius/alii
 
-**Aliàs** _apud Latinium_ — alia lectio
-
 > a designation that might apply to almost any source whatsoever, including the very manuscripts cited elsewhere by name (W. Richardson)
 
 **al.** _apud Aerodium_ — alia lectio coniecturâ superaddita
 
-**F.** _apud Latinium_ — fortè
+**F.** — fort(ass)e
 
-**f.** — fortasse
+**f.** — fort(ass)e
 
 **H** _in app. apud Riese_ — Haupt, Opuscula I 271&thinsp;ff.
 
