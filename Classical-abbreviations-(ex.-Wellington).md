@@ -9,9 +9,13 @@ This page fills the yawning gap from the invention of printing until the profess
 
 **al.** — alius/alii
 
+**Aliàs** _apud Latinium_ — alia lectio
+
 > a designation that might apply to almost any source whatsoever, including the very manuscripts cited elsewhere by name (W. Richardson)
 
 **al.** _apud Aerodium_ — alia lectio coniecturâ superaddita
+
+**F.** _apud Latinium_ — fortè
 
 **f.** — fortasse
 
@@ -28,5 +32,7 @@ _Ravii_ **Varr. Lectt.** — Variarum lectionum liber ad Ciceronis orationes per
 **v.** — vetus
 
 **v.** _apud Aerodium_ — vetus lectio quae omnino ferri non potuit, in marginem reiecta
+
+**v.** _apud Latinium_ — addendum
 
 **v.c.** — vetus codex
