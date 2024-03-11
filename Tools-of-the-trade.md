@@ -111,7 +111,7 @@ Kaibel, Wilamowitz and early editions
 ## Stat.
 [The Statius of Gronovius and Lond. BL Royal 15.C.X and 15.A.XXI](https://www.cambridge.org/core/journals/classical-quarterly/article/abs/statius-of-gronovius-amsterdam-1653-and-the-manuscripts-london-bl-royal-15cx-and-15axxi1/5108FE6CC94AF8978B2E77DD6BDF5C94) (Berlincourt)
 
-> Gronovius used C, F (or F2), g, H, O, P, R, U3 and U4.
+> Gronovius used F (or F2), g, H, O, P, R, U3 and U4.
 
 ## Tac.
 [Annotationum in C. Tacitum specimen primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en) (Petersen)
