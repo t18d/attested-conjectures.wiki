@@ -109,7 +109,9 @@ Kaibel, Wilamowitz and early editions
 [Jurisconsultus Perfectus: The Lawyer as Renaissance Man](https://edisciplinas.usp.br/mod/resource/view.php?id=1080758) (Kelley)
 
 ## Stat.
-[The Statius of Gronovius and Lond. BL Royal 15.C.X and 15.A.XXI](https://www.cambridge.org/core/journals/classical-quarterly/article/abs/statius-of-gronovius-amsterdam-1653-and-the-manuscripts-london-bl-royal-15cx-and-15axxi1/5108FE6CC94AF8978B2E77DD6BDF5C94) (Berlincourt)
+[Emericus Cruceus' Conjectures on the "Thebaid" and the "Achilleid" (1620)](https://www.jstor.org/stable/23054371) (Berlincourt 2011)
+
+[The Statius of Gronovius and Lond. BL Royal 15.C.X and 15.A.XXI](https://www.cambridge.org/core/journals/classical-quarterly/article/abs/statius-of-gronovius-amsterdam-1653-and-the-manuscripts-london-bl-royal-15cx-and-15axxi1/5108FE6CC94AF8978B2E77DD6BDF5C94) (Berlincourt 2016)
 
 > Gronovius used F (or F2), g, H, O, P, R, U3 and U4.
 
