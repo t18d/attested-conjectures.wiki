@@ -1,6 +1,6 @@
 Although the methodology should be self-explanatory from perusing existing entries, these notes provide more detailed guidelines, arranged by column.
 
-In the **description** field of a pull request, record the secondary sources which report the conjectures in question. Time permitting, always check the original publication containing a conjecture and document which ones have been checked. If an original publication is found but is considered hard to find, please add a link to it.
+In the **description** field of pull request, record the secondary sources which report the conjectures in question. Time permitting, always check the original publication containing a conjecture and document which ones have been checked. If an original publication is found but is considered hard to find, please add a link to it.
 
 # Ref.
 For Greek, follow LSJ but use [OCD’s](https://oxfordre.com/classics/page/3993) when LSJ has [single-letter abbreviations](#single-letter-abbreviations) for an author. Supplement this with [DGE](http://dge.cchs.csic.es/lst/2lst1.htm) and [RE](https://de.m.wikipedia.org/wiki/Liste_der_Abkürzungen_antiker_Autoren_und_Werktitel) when an author or work is not in LSJ.
@@ -51,10 +51,14 @@ This aims to capture the exact letters and accentuation as proposed by the criti
 This is the name of the critic. 
 
 ## Spelling
-The spelling usually follows the lemma on Wikipedia if an article is available there, except when it differs from the one commonly used in classical scholarship.
+If the critic already has entries in the database, follow the spelling of existing entries. (And open an issue in case there’s inconsistency.)
+
+For new names, use the spelling that is going to turn up most information in the search engine. Vernacular spelling is particularly appropriate when a critic made waves outside scholarship.
+
+The lemma on Wikipedia is usually a good choice if an article is available there, except when it differs from the one commonly used in classical scholarship or is ill-formed (e.g. Turnèbe).
 
 ### German names
-The choice between _c_ and _k_ follows the critic’s own practice.
+The choice between _c_ and _k_ follows the critic’s own practice when signing _in German_.
 
 ## Styling
 A single given name is written out; otherwise, initials are used. A combination of given name and initials may be used to reflect a critic’s own preference. Note the following exceptions:
