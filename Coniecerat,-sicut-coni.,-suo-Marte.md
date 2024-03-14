@@ -37,7 +37,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_sigla_ (ita coniecer. _critic_):** Guaglianone  
 
-**et coni. _critic_:** Fränkel, Håkanson
+**et coni. _critic_:** Fränkel, Woodman (Vell. only), Håkanson
 
 **et ci. _critic_:** Conomis, West (Hom.)
 
