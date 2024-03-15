@@ -21,6 +21,8 @@ This page is an attempt to fill the yawning gap from the invention of printing u
 
 **H** _in app. apud Riese_ — Haupt, Opuscula I 271&thinsp;ff.
 
+**JLZ** — Jenaer Literaturzeitung
+
 **Miscell. Obs. Nov.** — Miscellaneae observationes criticae novae
 
 **q.c.** — quidam codex
