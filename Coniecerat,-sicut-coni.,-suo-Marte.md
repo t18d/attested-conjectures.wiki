@@ -52,6 +52,7 @@ This page collects the terminology that editors use to indicate an attested conj
 **_sigla_, coni. _critic_:** Allen, Diggle (ambiguous), Ireland, Lloyd-Jones/Wilson
 
 > **_sigla_, ci. _critic_:** O’Sullivan
+> **_sigla_ con. _critic_:** Moreschini (Apul. only)
 
 **_critic_ (conf. _siglum_):** Winterbottom
 
