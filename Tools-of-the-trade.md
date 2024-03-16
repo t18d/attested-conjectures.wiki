@@ -100,6 +100,9 @@ Kaibel, Wilamowitz and early editions
 
 > diss. Gron.
 
+## Pl.
+[Schleiermacher as Plato Scholar](https://www.jstor.org/stable/1206234) (Lamm)
+
 ## Publil.
 [Ein Nachtrag zu den Ausgaben des Publilius](https://books.google.com/books?id=5UfpYRE5E4wC&lpg=PA13&ots=1DxMxBCYtF&dq=fr%C3%B6hlich%20%22esse%20oportet%20aut%20supplicem%22&pg=PA1#v=onepage&q&f=false) (Meyer 1872)
 
