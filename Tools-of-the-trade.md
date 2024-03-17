@@ -146,3 +146,9 @@ Kaibel, Wilamowitz and early editions
 [Satires Ménippées. 12. Sexagessis -Testamentum](https://www.persee.fr/doc/efr_0000-0000_1998_edc_9_12) (Cèbe)
 
 > all 13 volumes open-access 
+
+## Vitr. 
+[The Emendation of Vitruvius](https://www.jstor.org/stable/264905) (Granger)
+
+> _Krohn has attributed to later German scholars emendations due to_
+_Schneider, Voss, and Turnebus. The work of tracing emendations to their authors is far from complete in my edition, although I have carried the work of Schneider, Rose, and Krohn a step farther_
