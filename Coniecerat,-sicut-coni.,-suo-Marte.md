@@ -43,7 +43,8 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_sigla_ et _critic_:** Vian, Dilts (ambiguous)
 
-> **_sigla_ (et _critic_):** Fedeli
+> **_sigla_ (et _critic_):** Fedeli  
+> **_sigla_, et ci. _critic_:** Tarán 
 
 **_sigla_ (coni. _critic_):** Seel, Hohl, Mayhoff, Tarrant
 
@@ -51,7 +52,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_sigla_, coni. _critic_:** Allen, Diggle (ambiguous), Ireland, Lloyd-Jones/Wilson
 
-> **_sigla_, ci. _critic_:** O’Sullivan  
+> **_sigla_, ci. _critic_:** O’Sullivan, Tarán  
 > **_sigla_ coni. _critic_:** Moreschini (Budé)  
 > **_sigla_ con. _critic_:** Moreschini (Apul.)
 
