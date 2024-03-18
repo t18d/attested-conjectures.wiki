@@ -11,7 +11,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 > **sicut coniecerat _critic_:** Housman
 
-**ut coni. _critic_:** Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Beltrami, Westman, Winterbottom (Quint. Tac. only), Delz (1987), Hine
+**ut coni. _critic_:** Wachsmuth, Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Beltrami, Westman, Winterbottom (Quint. Tac. only), Delz (1987), Hine
 
 **ut coniecit _critic_:** Walters/Conway, Beltrami, Courtney
 
