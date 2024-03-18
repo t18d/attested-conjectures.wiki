@@ -118,6 +118,11 @@ Kaibel, Wilamowitz and early editions
 
 > Gronovius used F (or F2), g, H, O, P, R, U3 and U4.
 
+## Stob.
+[Annotatio locorum aliquot](https://www.digitale-sammlungen.de/de/view/bsb11088512?page=382) (Wolf 1563)
+
+> ad Epict. Fr.
+
 ## Tac.
 [Annotationum in C. Tacitum specimen primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en) (Petersen)
 
