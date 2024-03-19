@@ -10,7 +10,7 @@ This page collects the terminology that editors use to indicate an attested conj
 **sicut coni. _critic_:** Housman, Diggle (also **coni.**), Clausen
 
 > **sicut coniecerat _critic_:** Housman  
-> **sicut coniecit _critic_:** Hense
+> **sicut/sic ut coniecit _critic_:** Hense
 
 **ut coni. _critic_:** Wachsmuth, Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Beltrami, Westman, Winterbottom (Quint. Tac. only), Delz (1987), Hine
 
