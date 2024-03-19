@@ -1,6 +1,10 @@
-Although the methodology should be self-explanatory from perusing existing entries, these notes provide more detailed guidelines, arranged by column.
+If you are going to concentrate on a particular author, first have a look at open [issues](https://github.com/t18d/attested-conjectures/issues) to see if someone is already working on it.
 
-In the **description** field of pull request, record the secondary sources which report the conjectures in question. Time permitting, always check the original publication containing a conjecture and document which ones have been checked. If an original publication is found but is considered hard to find, please add a link to it.
+After editing a CSV file in your fork, open a pull request. In the **description** field, record the secondary sources where you first learnt about the conjectures you’ve edited. 
+
+Time permitting, check and record the original publication containing a conjecture. Add a link if it’s difficult to find.
+
+Although the methodology adopted should be self-explanatory from perusing existing entries, the following notes provide more in-depth guidelines, arranged by column.
 
 # Ref.
 For Greek, follow LSJ but use [OCD’s](https://oxfordre.com/classics/page/3993) when LSJ has [single-letter abbreviations](#single-letter-abbreviations) for an author. Supplement this with [DGE](http://dge.cchs.csic.es/lst/2lst1.htm) and [RE](https://de.m.wikipedia.org/wiki/Liste_der_Abkürzungen_antiker_Autoren_und_Werktitel) when an author or work is not in LSJ.
