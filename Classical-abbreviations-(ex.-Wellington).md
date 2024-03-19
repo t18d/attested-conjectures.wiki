@@ -25,9 +25,13 @@ This page is an attempt to fill the yawning gap from the invention of printing u
 
 **Miscell. Obs. Nov.** — Miscellaneae observationes criticae novae
 
+**Orio anth.** – Antholognomici
+
 **q.** — quaere
 
 **q.c.** — quidam codex
+
+_Iacobsii_ **Sokr.** — Elementarbuch der griechischen Sprache für Anfänger und Geübtere, Dritter Theil
 
 _Ravii_ **Varr. Lectt.** — Variarum lectionum liber ad Ciceronis orationes pertinens
 
