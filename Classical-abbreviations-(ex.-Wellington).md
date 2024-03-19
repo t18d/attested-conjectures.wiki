@@ -25,7 +25,7 @@ This page is an attempt to fill the yawning gap from the invention of printing u
 
 **Miscell. Obs. Nov.** — Miscellaneae observationes criticae novae
 
-**Orio anth.** – Antholognomici
+**Orio anth.** — Antholognomici
 
 **q.** — quaere
 
