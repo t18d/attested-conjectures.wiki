@@ -111,6 +111,11 @@ Kaibel, Wilamowitz and early editions
 ## Quint.
 [Jurisconsultus Perfectus: The Lawyer as Renaissance Man](https://edisciplinas.usp.br/mod/resource/view.php?id=1080758) (Kelley)
 
+## Sen.
+[In L. Annaei Senecae scripta philosophica](https://www.google.com/books/edition/Index_lectionum_quae_auspiciis_Regis_Aug/VolPAAAAcAAJ?hl=en&gl=US) (Haupt 1866)
+
+[Emendationes ad Senecae epistulas morales LXXXVIII priores](https://books.google.com/books?id=kTdRAAAAYAAJ&pg=PA30#v=onepage&q&f=false) (Wolters 1881)
+
 ## Stat.
 [Emericus Cruceus' Conjectures on the "Thebaid" and the "Achilleid" (1620)](https://www.jstor.org/stable/23054371) (Berlincourt 2011)
 
