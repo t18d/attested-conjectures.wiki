@@ -31,7 +31,7 @@ This page is an attempt to fill the yawning gap from the invention of printing u
 
 **pr.** — prior, prius
 
-**pr.** _apud Keller_ — ante corr.
+**pr.** _apud Keller_ — ante correct.
 
 **q.** — quaere
 
