@@ -29,6 +29,10 @@ This page is an attempt to fill the yawning gap from the invention of printing u
 
 **Orio anth.** — Antholognomici
 
+**pr.** — prior, prius
+
+**pr.** _apud Keller_ — ante corr.
+
 **q.** — quaere
 
 **q.c.** — quidam codex
