@@ -114,6 +114,8 @@ Kaibel, Wilamowitz and early editions
 ## Sen.
 [In L. Annaei Senecae scripta philosophica](https://www.google.com/books/edition/Index_lectionum_quae_auspiciis_Regis_Aug/VolPAAAAcAAJ?hl=en&gl=US) (Haupt 1866)
 
+[Zu Senecas Briefen](https://books.google.com/books?id=xE4QQT7IfF4C&pg=PA715#v=onepage&q&f=false) (Koch 1875)
+
 [Emendationes ad Senecae epistulas morales LXXXVIII priores](https://books.google.com/books?id=kTdRAAAAYAAJ&pg=PA30#v=onepage&q&f=false) (Wolters 1881)
 
 ## Stat.
