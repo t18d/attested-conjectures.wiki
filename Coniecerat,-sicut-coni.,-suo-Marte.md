@@ -80,6 +80,6 @@ This page collects the terminology that editors use to indicate an attested conj
 
 \***
 
-**conieceram:** Lindsay, Cohn, DRS Bailey
+**conieceram:** Lindsay, DRS Bailey
 
 **_sigla_ _critic1_ _critic2_ _critic3_:** editors who count critics
