@@ -47,7 +47,7 @@ This page collects the terminology that editors use to indicate an attested conj
 > **_sigla_ (et _critic_):** Fedeli  
 > **_sigla_, et ci. _critic_:** Tarán 
 
-**_sigla_ (coni. _critic_):** Cohn, Seel, Hohl, Mayhoff, Tarrant
+**_sigla_ (coni. _critic_):** Cohn, Wendland, Seel, Hohl, Mayhoff, Tarrant
 
 > **_sigla_ (ci. _critic_):** O’Sullivan
 
@@ -80,6 +80,6 @@ This page collects the terminology that editors use to indicate an attested conj
 
 \***
 
-**conieceram:** Lindsay, DRS Bailey
+**conieceram:** Lindsay, Cohn, DRS Bailey
 
 **_sigla_ _critic1_ _critic2_ _critic3_:** editors who count critics
