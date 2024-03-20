@@ -15,6 +15,8 @@ This page is an attempt to fill the yawning gap from the invention of printing u
 
 **al.** _apud Aerodium_ — alia lectio coniecturâ superaddita
 
+**cons.** — consentit, consentiunt, consentiente, consentientibus
+
 **F.** — fort(ass)e
 
 **f.** — fort(ass)e
