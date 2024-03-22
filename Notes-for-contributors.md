@@ -1,23 +1,21 @@
 If you are going to concentrate on a particular author, first have a look at open [issues](https://github.com/t18d/attested-conjectures/issues) to see if someone is already working on it.
 
-After editing a CSV file in your fork, open a pull request. In the **description** field, record the secondary sources where you first learnt about the conjectures you’ve edited. 
-
-Time permitting, check and record the original publication containing a conjecture. Add a link if it’s difficult to find.
+After editing a CSV file in your fork, open a pull request. In the **description** field, record the secondary sources where you first learnt about the conjectures you’ve edited. Time permitting, check and record the original publication containing a conjecture. Add a link if it’s difficult to find.
 
 Although the methodology adopted should be self-explanatory from perusing existing entries, the following notes provide more in-depth guidelines, arranged by column.
 
 # Ref.
-For Greek, follow LSJ but use [OCD’s](https://oxfordre.com/classics/page/3993) when LSJ has [single-letter abbreviations](#single-letter-abbreviations) for an author. Supplement this with [DGE](http://dge.cchs.csic.es/lst/2lst1.htm) and [RE](https://de.m.wikipedia.org/wiki/Liste_der_Abkürzungen_antiker_Autoren_und_Werktitel) when an author or work is not in LSJ.
+For Greek, follow LSJ’s abbreviations and [DGE’s](http://dge.cchs.csic.es/lst/2lst1.htm) numberings. When LSJ uses [single-letter abbreviation](#single-letter-abbreviations) for an author, switch to [OCD’s](https://oxfordre.com/classics/page/3993). When an author or work is absent from both LSJ and DGE, try [RE](https://de.m.wikipedia.org/wiki/Liste_der_Abkürzungen_antiker_Autoren_und_Werktitel).
 
-For Latin, follow TLL.
+For Latin, follow [TLL](https://thesaurus.badw.de/tll-digital/index/a.html).
 
-More detailed instructions are noted below.
+Instructions for specific works follow:
 
 ## Fragments
 Record conjectures on fragmentary texts under the author a critic was actually emending.
 
 ## Aristophanes
-Use OCD’s abbreviations.
+Follow OCD’s abbreviations.
 
 ## Philo
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/00bd0375-06f1-4cae-b0f6-64188379966e" width="50%" />
