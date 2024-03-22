@@ -1,6 +1,6 @@
 If you are going to concentrate on a particular author, first have a look at open [issues](https://github.com/t18d/attested-conjectures/issues) to see if someone is already working on it.
 
-After editing a CSV file in your fork, open a pull request. In the **description** field, record the secondary sources where you first learnt about the conjectures you’ve edited. Time permitting, check and record the original publication containing a conjecture. Add a link if it’s difficult to find.
+After editing a CSV file in your fork, open a pull request. In the **description** field, record the secondary source(s) where you _first_ learnt about the conjectures you are editing. Time permitting, check and record the original publication containing a conjecture. Add a link if it’s difficult to find.
 
 Although the methodology adopted should be self-explanatory from perusing existing entries, the following notes provide more in-depth guidelines, arranged by column.
 
