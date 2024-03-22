@@ -7,6 +7,8 @@ This page is an attempt to fill the yawning gap from the invention of printing u
 
 **a.l.** — alia lectio
 
+**agn.** — agnoscit
+
 **al.** — alia lectio
 
 **al.** — alius/alii
