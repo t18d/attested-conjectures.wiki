@@ -47,7 +47,7 @@ This page collects the terminology that editors use to indicate an attested conj
 > **_sigla_ (et _critic_):** Fedeli  
 > **_sigla_, et ci. _critic_:** Tarán 
 
-**_sigla_ (coni. _critic_):** Cohn, Wendland, Seel, Hohl, Mayhoff, Tarrant
+**_sigla_ (coni. _critic_):** Cohn, Wendland, Seel, Hohl, Mayhoff, Tarrant, Dorandi
 
 > **_sigla_ (ci. _critic_):** O’Sullivan
 
@@ -76,7 +76,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 > **sic coniecer. _critic_:** Guaglianone  
 
-**_randomly_:** Marshall (Nep. only), Willis
+**_randomly_:** Marcovich, Marshall (Nep. only), Willis
 
 \***
 
