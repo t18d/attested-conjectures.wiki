@@ -45,6 +45,8 @@ _Ravii_ **Varr. Lectt.** — Variarum lectionum liber ad Ciceronis orationes per
 
 **Vet.** — vetus
 
+**Vi** _apud Patillon_ — ~~Victorinus~~ Victorius
+
 **v.** — vetus
 
 **v.** _apud Aerodium_ — vetus lectio quae omnino ferri non potuit, in marginem reiecta
