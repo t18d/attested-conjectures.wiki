@@ -22,7 +22,7 @@ Follow OCD’s abbreviations.
 <img src="https://github.com/t18d/attested-conjectures/assets/130416721/72d71c5b-6d24-412f-8aa6-4dd9f9d927b3" width="50%" />
 
 ## Single-letter abbreviations
-For authors that have single-letter abbreviations in LSJ, use the abbreviations in [OCD](https://oxfordre.com/classics/page/3993) instead. Thus, Soph., Eur., Aesch., Thuc., Dem., etc., are preferable to S., E., A., Th., D., etc.
+For authors with single-letter (grapheme) abbreviations in LSJ, use the abbreviations in [OCD](https://oxfordre.com/classics/page/3993) instead. Thus, **Soph.**, **Eur.**, **Aesch.**, **Thuc.**, **Dem.**, are preferable to **S.**, **E.**, **A.**, **Th.**, **D.**.
 
 # Paradosis
 This column aims to capture not what other readings are available in the tradition but specifically the one(s) that was actually available to the critic at the time an emendation was made, whenever such information is available or can be inferred from the apparatus. This becomes difficult when an editor did not disclose the identity of his base text. Help with improving the accuracy on this front is most welcome.
