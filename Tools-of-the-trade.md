@@ -1,7 +1,7 @@
 This page collects documents not already mentioned in [Zeztel’s bibliographical essay](https://t18d.github.io/attested-conjectures/zetzel).
 
 &nbsp;  
-[Commonest Abbreviations, Signs, etc. Used in the Apparatus to a Classical Text](https://github.com/t18d/attested-conjectures/raw/main/assets/Commonest%20Abbreviations%2C%20Signs%2C%20etc.%20Used%20in%20the%20Apparatus%20to%20a%20Classical%20Text.pdf) (Maurer/Scullion)
+[Commonest Abbreviations, Signs, etc. Used in the Apparatus to a Classical Text](https://github.com/t18d/attested-conjectures/raw/main/assets/Commonest%20Abbreviations%2C%20Signs%2C%20etc.%20Used%20in%20the%20Apparatus%20to%20a%20Classical%20Text.pdf) (Maurer-Scullion)
 
 [The Nomenclature of Manuscripts](https://archive.org/details/companiontoclass00halluoft/page/286/mode/1up) (Hall)
 
