@@ -67,7 +67,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_sigla_ _critic_:** Mandilaras, passim (ambiguous)
 
-**iam _critic_:** passim
+**iam _critic_:** Patillon, passim
 
 > **iam _sigla_:** Rodgers  
 **iam cod(d). _sigla_:** Billerbeck-Somazzi
