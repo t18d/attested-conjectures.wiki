@@ -72,6 +72,9 @@ Kaibel, Wilamowitz and early editions
 
 > the real preface of the Teubner text
 
+## D.L.
+[Emendationes Epicureae](https://catalog.hathitrust.org/Record/009467706) (Arndt)
+
 ## Eur.
 [Sigla for Euripidean Manuscripts](https://euripidesscholia.org/EurSch2023_SiglaTable.html) (Mastronarde)
 
