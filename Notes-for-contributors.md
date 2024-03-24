@@ -5,7 +5,7 @@ After editing a CSV file in your fork, open a pull request. In the **description
 Although the methodology adopted should be self-explanatory from perusing existing entries, the following notes provide more in-depth guidelines, arranged by column.
 
 # Ref.
-For Greek, follow LSJ’s abbreviations and [DGE’s](http://dge.cchs.csic.es/lst/2lst1.htm) numberings. When LSJ uses [single-letter abbreviation](#single-letter-abbreviations) for an author, switch to [OCD’s](https://oxfordre.com/classics/page/3993). When an author or work is absent from both LSJ and DGE, try [RE](https://de.m.wikipedia.org/wiki/Liste_der_Abkürzungen_antiker_Autoren_und_Werktitel).
+For Greek, use LSJ’s abbreviations and [DGE’s](http://dge.cchs.csic.es/lst/2lst1.htm) numberings. When LSJ uses [single-letter abbreviation](#single-letter-abbreviations) for an author, switch to [OCD’s](https://oxfordre.com/classics/page/3993). When an author or work is absent from both LSJ and DGE, try [RE](https://de.m.wikipedia.org/wiki/Liste_der_Abkürzungen_antiker_Autoren_und_Werktitel). For Byzantine works, see [LBG](https://stephanus.tlg.uci.edu/lbg/lbg_abbreviations.html).
 
 For Latin, follow [TLL](https://thesaurus.badw.de/tll-digital/index/a.html).
 
