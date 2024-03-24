@@ -1,4 +1,4 @@
-The only works that are outside the scope of this database are Christian and other sectarian writings. The two testaments are included, however, on account of their interest for textual criticism.
+The only works that lie outside the scope of this database are Christian and other sectarian writings. The two testaments are included, however, on account of their interest for textual criticism.
 
 If you are going to concentrate on a particular author, first have a look at open [issues](https://github.com/t18d/attested-conjectures/issues) to see if someone is already working on it.
 
