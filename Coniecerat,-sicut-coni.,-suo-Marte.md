@@ -55,7 +55,8 @@ This page collects the terminology that editors use to indicate an attested conj
 
 > **_sigla_, ci. _critic_:** O’Sullivan, Tarán  
 > **_sigla_ coni. _critic_:** Moreschini (Budé)  
-> **_sigla_ con. _critic_:** Moreschini (Apul.)
+> **_sigla_ con. _critic_:** Moreschini (Apul.)  
+> **_sigla_ coniec. _critic_:** R. Weil  
 
 **_critic_ (conf. _siglum_):** Winterbottom
 
