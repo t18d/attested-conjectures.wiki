@@ -1,7 +1,7 @@
 This page collects the terminology that editors use to indicate an attested conjecture. Those marked as ‘ambiguous’ employ the same method to record the fact that a critic supports a transmitted reading.
 
 &nbsp;  
-**coniecera(n)t _critic_:** Bücheler, Boissevain, Burnet, Hense (also **coniecit**), P. Thomas, Diès, Dodds, Pfeiffer, Chantraine, Legrand, Malcovati, Alberti, van den Hout, West (Hom. only; also **et ci.**, **ut ci.**), Theodoridis, Conte
+**coniecera(n)t _critic_:** Bücheler, Boissevain (also **ut coni.**), Burnet, Hense (also **ut coniecit**), P. Thomas, Diès, Dodds, Pfeiffer, Chantraine, Legrand, Malcovati, Alberti, van den Hout, West (Hom. only; also **et ci.**, **ut ci.**), Theodoridis, Conte
 
 > less commonly, **emendavera(n)t**, **correxera(n)t**, **delevera(n)t**, **addidera(n)t**, **scripsera(n)t**
 
@@ -12,7 +12,7 @@ This page collects the terminology that editors use to indicate an attested conj
 > **sicut coniecerat _critic_:** Housman  
 > **sicut/sic ut coniecit _critic_:** Hense
 
-**ut coni. _critic_:** Wachsmuth, Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Beltrami, Westman, Winterbottom (Quint. Tac. only), Delz (1987), Hine
+**ut coni. _critic_:** Wachsmuth, Boissevain, Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Beltrami, Westman, Winterbottom (Quint. Tac. only), Delz (1987), Hine
 
 **ut coniecit _critic_:** Hense, Walters/Conway, Beltrami, Courtney
 
