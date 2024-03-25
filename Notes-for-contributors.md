@@ -14,7 +14,7 @@ For Latin, follow [TLL](https://thesaurus.badw.de/tll-digital/index/a.html).
 Instructions for specific works follow:
 
 ## Fragments
-Record conjectures on fragmentary texts under the author a critic was actually emending.
+Record conjectures on a fragmentary text under the tradition the critic was actually emending.
 
 ## Aristophanes
 Follow OCD’s abbreviations.
