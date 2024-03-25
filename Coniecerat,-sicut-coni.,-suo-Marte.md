@@ -16,7 +16,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **ut coniecit _critic_:** Hense, Walters/Conway, Beltrami, Courtney
 
-> **ut ci. _critic_:** West (Hom.)  
+> **ut ci. _critic_:** Usener, West (Hom.)  
 
 **ut voluit _critic_:** Clark (1901)
 
