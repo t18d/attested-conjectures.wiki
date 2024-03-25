@@ -14,7 +14,11 @@ For Latin, follow [TLL](https://thesaurus.badw.de/tll-digital/index/a.html).
 Instructions for specific works follow:
 
 ## Fragments
-Record conjectures on a fragmentary text under the tradition the critic was actually emending.
+### Same tradition 
+If the conjecture on a fragmentary text is attested in sources belonging to the same tradition as the paradosis, record it under that tradition.
+
+### Multiple traditions 
+If it is attested in a different tradition, record it under the original author of the fragment.
 
 ## Aristophanes
 Follow OCD’s abbreviations.
