@@ -66,7 +66,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_sigla_, _critic_:** Sjögren (ambiguous), Galletier (ambiguous), Geymonat (ambiguous), Hall (ambiguous), H. J. Williams, Richmond (ambiguous), Lloyd-Jones/Wilson, Wilson
 
-**_sigla_ _critic_:** Jacoby, Mandilaras
+**_sigla_ _critic_:** Jacoby (ambiguous), Mandilaras
 
 **iam _critic_:** Patillon, passim
 
