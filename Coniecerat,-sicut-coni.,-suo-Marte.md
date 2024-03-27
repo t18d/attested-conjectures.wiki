@@ -3,6 +3,7 @@ This page collects the terminology that editors use to indicate an attested conj
 &nbsp;  
 **coniecera(n)t _critic_:** Bücheler, Boissevain (also **ut coni.**), Burnet, Hense (also **ut coniecit**), P. Thomas, Diès, Dodds, Pfeiffer, Chantraine, Legrand, Malcovati, Alberti, van den Hout, West (Hom. only; also **et ci.**, **ut ci.**), Theodoridis, Conte
 
+> **coniecerunt _critics_:** Radt  
 > less commonly, **emendavera(n)t**, **correxera(n)t**, **delevera(n)t**, **addidera(n)t**, **scripsera(n)t**
 
 **suo Marte _critic_:** Conte
