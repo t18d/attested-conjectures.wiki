@@ -121,7 +121,7 @@ two or more sources are cited, or a source requires qualification.
 Superscripts indicating a hand are only necessary when the sigla themselves contain Arabic numerals. Use Unicode superscripts.
 
 ## Too good to be true
-When a critic made conjectures that coincide with the same manuscript source more than twice and in a disproportionate way, it is usually a sign that he had seen that copy or a similar one. Delete the relevant entries and record the critic and the source in the commit message.
+If a critic’s conjectures coincide with readings of the same manuscript in a disproportionate way, it can be a sign that he had actually seen that copy or a similar one. Unless it is determined that the critic didn’t have access to such an additional source, delete the relevant entries and document the case in the commit message.
 
 ## Multiple sources
 Sources are reported selectively. In general, direct tradition takes precedence over indirect tradition; unqualified sources are cited over qualified ones. When manuscripts from different periods are available, report the earliest.
