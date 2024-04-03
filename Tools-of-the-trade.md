@@ -1,4 +1,4 @@
-This page collects documents not already mentioned in [Zeztel’s bibliographical essay](https://t18d.github.io/attested-conjectures/zetzel).
+This page collects digital resources not already mentioned in [Zeztel’s bibliographical essay](https://t18d.github.io/attested-conjectures/zetzel).
 
 &nbsp;  
 [Commonest Abbreviations, Signs, etc. Used in the Apparatus to a Classical Text](https://github.com/t18d/attested-conjectures/raw/main/assets/Commonest%20Abbreviations%2C%20Signs%2C%20etc.%20Used%20in%20the%20Apparatus%20to%20a%20Classical%20Text.pdf) (Maurer-Scullion)
@@ -43,6 +43,9 @@ Kaibel, Wilamowitz and early editions
 [Jordan on Halm](https://books.google.com/books?id=mwxyRZkzdxcC&lpg=PA121&ots=6_ErpQEir2&dq=%22jordan%22%20%22c.%20Cethego%22%C2%A0&pg=PA120#v=onepage&q&f=false) (1851)
 
 [The Manuscripts of Asconius and Pseudo-Asconius](https://www.jstor.org/stable/10.7834/phoenix.71.3-4.0321) (Welsh)
+
+## Ath.
+[Casaubon-Kaibel synoptic Athenaeus](https://www.digitalathenaeus.org/tools/Casaubon-Kaibel_converter/)
 
 ## Cic.
 [Variarum lectionum liber ad Ciceronis orationes pertinens](https://catalog.hathitrust.org/Record/009786878) (Rau)
