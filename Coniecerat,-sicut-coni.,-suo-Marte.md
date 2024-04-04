@@ -10,7 +10,7 @@ This page collects the terminology that editors use to indicate an attested conj
 **sicut coni. _critic_:** Housman, Diggle (also **coni.**), Clausen
 
 > **sicut coniecerat _critic_:** Housman  
-> **sicut/sic ut coniecit _critic_:** Hense
+**sicut/sic ut coniecit _critic_:** Hense
 
 **ut coni. _critic_:** Wachsmuth, Boissevain, Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Beltrami, Westman, Winterbottom (Quint. Tac. only), Delz (1987), Hine
 
@@ -27,8 +27,8 @@ This page collects the terminology that editors use to indicate an attested conj
 **quod coni. _critic_:** Allen
 
 > **quod coniecit _critic_:** Hense  
-> **quod coniecer. _critic_:** Guaglianone  
-> **id _critic_ coniecer.:** Guaglianone
+**quod coniecer. _critic_:** Guaglianone  
+**id _critic_ coniecer.:** Guaglianone
 
 **idem coni. _critic_:** Keller, Maslowski (95, 03)
 
@@ -45,20 +45,20 @@ This page collects the terminology that editors use to indicate an attested conj
 **_sigla_ et _critic_:** Vian, Dilts (ambiguous)
 
 > **_sigla_ (et _critic_):** Fedeli  
-> **_sigla_, et ci. _critic_:** Tarán 
+**_sigla_, et ci. _critic_:** Tarán 
 
 **_sigla_ (coni. _critic_):** Cohn, Wendland, Seel, Hohl, Mayhoff, Tarrant, Dorandi
 
 > **_sigla_ (ci. _critic_):** O’Sullivan  
-> **_sigla_ (coniecit _critic_):** Radt  
-> **_sigla_ (coniecerunt _critics_):** Radt  
+**_sigla_ (coniecit _critic_):** Radt  
+**_sigla_ (coniecerunt _critics_):** Radt  
 
 **_sigla_, coni. _critic_:** Allen, Diggle (ambiguous), Ireland, Lloyd-Jones/Wilson
 
 > **_sigla_, ci. _critic_:** O’Sullivan, Tarán  
-> **_sigla_ coni. _critic_:** Moreschini (Budé)  
-> **_sigla_ con. _critic_:** Moreschini (Apul.)  
-> **_sigla_ coniec. _critic_:** R. Weil  
+**_sigla_ coni. _critic_:** Moreschini (Budé)  
+**_sigla_ con. _critic_:** Moreschini (Apul.)  
+**_sigla_ coniec. _critic_:** R. Weil  
 
 **_critic_ (conf. _siglum_):** Winterbottom
 
@@ -70,12 +70,13 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_sigla_ _critic_:** Jacoby (ambiguous), Mandilaras
 
-**iam _critic_:** Patillon, passim
+**iam _critic_:** Patillon, P.Oxy.
 
-> **iam _sigla_:** Rodgers  
+> **iam coni. _critic_:** Brunschwig  
+**iam _sigla_:** Rodgers  
 **iam cod(d). _sigla_:** Billerbeck-Somazzi
 
-**so _critic_:** passim
+**so _critic_:** P.Oxy.
 
 > **sic coniecer. _critic_:** Guaglianone  
 
