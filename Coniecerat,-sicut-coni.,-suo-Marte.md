@@ -80,6 +80,8 @@ This page collects the terminology that editors use to indicate an attested conj
 
 > **sic coniecer. _critic_:** Guaglianone  
 
+**corr. _sigla_ _critic_:** Hubert
+
 **_randomly_:** Marshall (Nep. only), Willis
 
 \***
