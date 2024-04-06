@@ -62,7 +62,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_critic_ (conf. _siglum_):** Winterbottom
 
-**_sigla_ (_critic_):** Giusta (ambiguous), Wellesley (ambiguous), von Ungern-Sternberg
+**_sigla_ (_critic_):** Pohlenz (ambiguous), Giusta (ambiguous), Wellesley (ambiguous), von Ungern-Sternberg
 
 > _opp_ **(quod def. _critic_)** 
 
