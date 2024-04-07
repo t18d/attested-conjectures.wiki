@@ -9,7 +9,7 @@ This page collects digital resources not already mentioned in Zeztel’s [biblio
 
 [The Latinizations of the Modern Surname](https://github.com/t18d/attested-conjectures/raw/main/assets/The%20Latinizations%20of%20the%20modern%20surname.pdf) (Bywater)
 
-> Doesn’t cover full names, which is a different matter. 
+> Doesn’t cover full names, which is a different matter
 
 [Distinguishing æ and œ](https://www.pgdp.net/wiki/Æ_and_œ_ligatures#Distinguishing_the_ligatures)
 
