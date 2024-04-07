@@ -1,4 +1,4 @@
-This page collects digital resources not already mentioned in [Zeztel’s bibliographical essay](https://t18d.github.io/attested-conjectures/zetzel).
+This page collects digital resources not already mentioned in Zeztel’s [bibliographical essay](https://t18d.github.io/attested-conjectures/zetzel).
 
 &nbsp;  
 [Commonest Abbreviations, Signs, etc. Used in the Apparatus to a Classical Text](https://github.com/t18d/attested-conjectures/raw/main/assets/Commonest%20Abbreviations%2C%20Signs%2C%20etc.%20Used%20in%20the%20Apparatus%20to%20a%20Classical%20Text.pdf) (Maurer-Scullion)
@@ -108,6 +108,9 @@ Kaibel, Wilamowitz and early editions
 
 ## Pl.
 [Schleiermacher as Plato Scholar](https://www.jstor.org/stable/1206234) (Lamm)
+
+## Plu.
+[Jacques Amyot: traducteur des Vies parallèles de Plutarque](https://www.google.com/books/edition/Jacques_Amyot_traducteur_des_Vies_parall/1JsKPFdikPIC?hl=en) (Sturel)
 
 ## Publil.
 [Ein Nachtrag zu den Ausgaben des Publilius](https://books.google.com/books?id=5UfpYRE5E4wC&lpg=PA13&ots=1DxMxBCYtF&dq=fr%C3%B6hlich%20%22esse%20oportet%20aut%20supplicem%22&pg=PA1#v=onepage&q&f=false) (Meyer 1872)
