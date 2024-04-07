@@ -62,9 +62,9 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_critic_ (conf. _siglum_):** Winterbottom
 
-**_sigla_ (_critic_):** Pohlenz (ambiguous), Ziegler (ambiguous), Giusta (ambiguous), Wellesley (ambiguous), von Ungern-Sternberg
+**_sigla_ cum _critic_:** Ekker (ambiguous)
 
-> _opp_ **(quod def. _critic_)** 
+**_sigla_ (_critic_):** Pohlenz (ambiguous), Ziegler (ambiguous), Giusta (ambiguous), Wellesley (ambiguous), von Ungern-Sternberg
 
 **_sigla_, _critic_:** Sjögren (ambiguous), Galletier (ambiguous), Geymonat (ambiguous), Hall (ambiguous), H. J. Williams, Richmond (ambiguous), Lloyd-Jones/Wilson, Wilson
 
