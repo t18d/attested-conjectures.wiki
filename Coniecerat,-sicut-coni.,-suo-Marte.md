@@ -45,7 +45,8 @@ This page collects the terminology that editors use to indicate an attested conj
 **_sigla_ et _critic_:** Vian, Dilts (ambiguous)
 
 > **_sigla_ (et _critic_):** Fedeli  
-**_sigla_, et ci. _critic_:** Tarán 
+**_sigla_, et ci. _critic_:** Tarán  
+**_sigla_ and _critic_:** De Lacy-Einarson
 
 **_sigla_ (coni. _critic_):** Cohn, Wendland, Seel, Hohl, Mayhoff, Tarrant, Dorandi
 
