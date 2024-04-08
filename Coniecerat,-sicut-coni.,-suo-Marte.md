@@ -61,6 +61,8 @@ This page collects the terminology that editors use to indicate an attested conj
 **_sigla_ con. _critic_:** Moreschini (Apul.)  
 **_sigla_ coniec. _critic_:** R. Weil  
 
+**_critic_, confirmed by _siglum_:** Helmbold
+
 **_critic_ (conf. _siglum_):** Winterbottom
 
 **_sigla_ cum _critic_:** Ekker (ambiguous)
