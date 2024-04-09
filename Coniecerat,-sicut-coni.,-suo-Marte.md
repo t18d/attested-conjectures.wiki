@@ -14,19 +14,17 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **ut coni. _critic_:** Wachsmuth, Boissevain, Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Beltrami, Westman, Winterbottom (Quint. Tac. only), Delz (1987), Hine
 
-**ut coniecit _critic_:** Hense, Walters/Conway, Beltrami, Courtney
-
 > **ut ci. _critic_:** Usener, West (Hom.)  
-
-**ut voluit _critic_:** Clark (1901)
-
 **_sigla_, _critic_ ex coni.:** Luck (_opp_ **ex cod.**)
 
-**quod iam coni. _critic_:** Sconocchia
+**ut coniecit _critic_:** Hense, Walters/Conway, Beltrami, Courtney
+
+> **ut voluit _critic_:** Clark (1901)
 
 **quod coni. _critic_:** Allen
 
-> **quod coniecit _critic_:** Hense  
+> **quod iam coni. _critic_:** Sconocchia  
+**quod coniecit _critic_:** Hense  
 **quod coniecer. _critic_:** Guaglianone  
 **id _critic_ coniecer.:** Guaglianone
 
@@ -36,11 +34,12 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_sigla_, ita coni. _critic_:** Giomini
 
-**_sigla_ (ita coniecer. _critic_):** Guaglianone  
+> **_sigla_ (ita coniecer. _critic_):** Guaglianone  
+**sic coniecer. _critic_:** Guaglianone  
 
 **et coni. _critic_:** Fränkel, Marcovich, Woodman (Vell. only), Håkanson
 
-**et ci. _critic_:** Conomis, West (Hom.)
+> **et ci. _critic_:** Conomis, West (Hom.)
 
 **_sigla_ et _critic_:** Vian, Dilts (ambiguous)
 
@@ -80,8 +79,6 @@ This page collects the terminology that editors use to indicate an attested conj
 **iam cod(d). _sigla_:** Billerbeck-Somazzi
 
 **so _critic_:** P.Oxy.
-
-> **sic coniecer. _critic_:** Guaglianone  
 
 **corr. _sigla_ _critic_:** Hubert
 
