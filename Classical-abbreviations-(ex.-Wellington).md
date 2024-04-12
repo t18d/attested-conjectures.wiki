@@ -5,6 +5,14 @@ Of abbreviations seen in the critical apparatus, only those not already covered 
 &nbsp;  
 **\*** _in app. apud Bernardakis_ — scripsi
 
+**Μ.** _apud H. Stephanum_ — Μήποτε γραπτέον
+
+**Π.** _apud H. Stephanum_ — πότερον γραπτέον
+
+**δ.τ.** _apud H. Stephanum_ — διορθοῦσι τινές
+
+**πρ. γρ.** _apud H. Stephanum_ — προτέρα γραφή
+
 **Acta philol. Monac.** — Acta philologorum Monacensium
 
 **Aliàs** _apud Latinium_ — alia lectio
