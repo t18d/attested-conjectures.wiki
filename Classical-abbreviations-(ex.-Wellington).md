@@ -29,6 +29,8 @@ Of abbreviations seen in the critical apparatus, only those not already covered 
 
 **al.** _apud Aerodium_ — alia lectio coniecturâ superaddita
 
+**antep.** — linea antepenultima
+
 **cons.** — consentit, consentiunt, consentiente, consentientibus
 
 **F.** — fort(ass)e
@@ -45,6 +47,8 @@ Of abbreviations seen in the critical apparatus, only those not already covered 
 
 **Orio anth.** — Antholognomici
 
+**pen.** — linea penultima
+
 **pr.** — prior, prius
 
 **pr.** _apud Keller_ — ante correct.
@@ -54,6 +58,8 @@ Of abbreviations seen in the critical apparatus, only those not already covered 
 **q.c.** — quidam codex
 
 _Iacobsii_ **Sokr.** — Elementarbuch der griechischen Sprache für Anfänger und Geübtere, Dritter Theil
+
+**ult.** — linea ultima
 
 _Ravii_ **Varr. Lectt.** — Variarum lectionum liber ad Ciceronis orationes pertinens
 
