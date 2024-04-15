@@ -35,6 +35,9 @@ This page collects digital resources not already mentioned in Zeztel’s [biblio
 ## Aeschin.
 [The Manuscript Tradition of Aeschines' Orations](https://www.jstor.org/stable/23061133) (Diller)
 
+## Alciphr.
+[Reiskii coniecturae ineditae ad Alciphronem Bergleri](https://books.google.com/books?id=Xq5g8N7QEp0C&pg=PA55#v=onepage&q&f=false) (Jacobs)
+
 ## Ar.
 [Textual problems in Ar. _Thesm._](https://github.com/t18d/attested-conjectures/raw/main/assets/Textual%20problems%20in%20Ar.%20Thesm..pdf) (Austin)
 
