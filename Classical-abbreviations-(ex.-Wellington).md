@@ -13,6 +13,8 @@ Of abbreviations seen in the critical apparatus, only those not already covered 
 
 **πρ. γρ.** _apud H. Stephanum_ — προτέρα γραφή
 
+_Klotzii_ **Act. lit.** — Acta litteraria
+
 **Acta philol. Monac.** — Acta philologorum Monacensium
 
 **Aliàs** _apud Latinium_ — alia lectio
@@ -33,9 +35,7 @@ Of abbreviations seen in the critical apparatus, only those not already covered 
 
 **cons.** — consentit, consentiunt, consentiente, consentientibus
 
-**F.** — fort(ass)e
-
-**f.** — fort(ass)e
+**F./f.** — fort(ass)e
 
 **H** _in app. apud Riese_ — Haupt, Opuscula I 271&thinsp;ff.
 
