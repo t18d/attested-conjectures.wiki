@@ -15,7 +15,6 @@ This page collects the terminology that editors use to indicate an attested conj
 **ut coni. _critic_:** Wachsmuth, Boissevain, Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Beltrami, Westman, Winterbottom (Quint. Tac. only), Delz (1987), Hine
 
 > **ut ci. _critic_:** Usener, West (Hom.)  
-**_sigla_, _critic_ ex coni.:** Luck (_opp_ **ex cod.**)
 
 **ut coniecit _critic_:** Hense, Walters/Conway, Beltrami, Courtney
 
@@ -45,6 +44,7 @@ This page collects the terminology that editors use to indicate an attested conj
 
 > **_sigla_ (et _critic_):** Fedeli  
 **_sigla_, et ci. _critic_:** Tarán  
+**_sigla_ et _critic_ de/ex coniectura:** Viereck  
 **_sigla_ and _critic_:** De Lacy-Einarson
 
 **_sigla_ (coni. _critic_):** Cohn, Wendland, Seel, Hohl, Mayhoff, Tarrant, Dorandi
@@ -56,6 +56,7 @@ This page collects the terminology that editors use to indicate an attested conj
 **_sigla_, coni. _critic_:** Allen, Diggle (ambiguous), Ireland, Lloyd-Jones/Wilson
 
 > **_sigla_, ci. _critic_:** O’Sullivan, Tarán  
+**_sigla_, _critic_ ex coni.:** Luck (_opp_ **ex cod.**)  
 **_sigla_ coni. _critic_:** Moreschini (Budé)  
 **_sigla_ con. _critic_:** Moreschini (Apul.)  
 **_sigla_ coniec. _critic_:** R. Weil  
