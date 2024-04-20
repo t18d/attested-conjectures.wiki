@@ -62,7 +62,8 @@ This page collects the terminology that editors use to indicate an attested conj
 
 **_critic_, confirmed by _siglum_:** Babbitt, Helmbold
 
-> **_critic_ (conf. _siglum_):** Winterbottom
+> **_critic_ confirm. _siglum_:** Schepers (1901)  
+**_critic_ (conf. _siglum_):** Winterbottom
 
 **_sigla_ cum _critic_:** Ekker (ambiguous)
 
