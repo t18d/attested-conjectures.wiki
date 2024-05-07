@@ -44,6 +44,9 @@ This page collects digital resources not already mentioned in Zeztel’s [biblio
 > on Biset, Chrestien, Ellebodius, Casaubon, Faber, Bentley, Daubuz,
 Kaibel, Wilamowitz and early editions
 
+## Arr.
+[Über die Diadochengeschichte des Arrian](https://digilib.bbaw.de/digilib/digilib.html?fn=/silo10/Bibliothek.tiff/10-sitz/1890-2/tif&pn=8) (Köhler)
+
 ## Ascon.
 [Jordan on Halm](https://books.google.com/books?id=mwxyRZkzdxcC&lpg=PA121&ots=6_ErpQEir2&dq=%22jordan%22%20%22c.%20Cethego%22%C2%A0&pg=PA120#v=onepage&q&f=false) (1851)
 
