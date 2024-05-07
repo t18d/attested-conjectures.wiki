@@ -20,7 +20,7 @@ This page keeps track of the terminology that editors use to indicate an atteste
 
 > **ut voluit _critic_:** Clark (1901)
 
-**quod coni. _critic_:** Allen
+**quod coni. _critic_:** Allen, Roos (Arr.)
 
 > **quod iam coni. _critic_:** Sconocchia  
 **quod coniecit _critic_:** Hense  
