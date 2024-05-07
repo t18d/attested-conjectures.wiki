@@ -31,6 +31,8 @@ _Klotzii_ **Act. lit.** — Acta litteraria
 
 **al.** _apud Aerodium_ — alia lectio coniecturâ superaddita
 
+**al.** _in app._ — manu altera
+
 **antep.** — linea antepenultima
 
 **cons.** — consentit, consentiunt, consentiente, consentientibus
@@ -49,7 +51,7 @@ _Klotzii_ **Act. lit.** — Acta litteraria
 
 **pen.** — linea penultima
 
-**pr.** — prior, prius
+**pr.** — prior, prius, manu priore
 
 **pr.** _apud Keller_ — ante correct.
 
