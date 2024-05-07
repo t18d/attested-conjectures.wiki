@@ -57,7 +57,7 @@ This page keeps track of the terminology that editors use to indicate an atteste
 
 > **_sigla_, ci. _critic_:** O’Sullivan, Tarán  
 **_sigla_, _critic_ ex coni.:** Luck (_opp_ **ex cod.**)  
-**_sigla_ coni. _critic_:** Moreschini (Budé), Kidd
+**_sigla_ coni. _critic_:** Moreschini (Budé), Kidd  
 **_sigla_ con. _critic_:** Moreschini (Apul.)  
 **_sigla_ coniec. _critic_:** R. Weil  
 
