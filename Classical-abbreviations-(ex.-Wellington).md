@@ -31,7 +31,7 @@ _Klotzii_ **Act. lit.** — Acta litteraria
 
 **al.** _apud Aerodium_ — alia lectio coniecturâ superaddita
 
-**al.** _in app._ — manu altera
+**al.** _in app._ — manus altera
 
 **antep.** — linea antepenultima
 
@@ -51,7 +51,7 @@ _Klotzii_ **Act. lit.** — Acta litteraria
 
 **pen.** — linea penultima
 
-**pr.** — prior, prius, manu priore
+**pr.** _in app._ — manus prima
 
 **pr.** _apud Keller_ — ante correct.
 
