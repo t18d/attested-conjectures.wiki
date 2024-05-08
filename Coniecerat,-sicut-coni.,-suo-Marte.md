@@ -1,7 +1,7 @@
 This page keeps track of the terminology that editors use to indicate an attested conjecture. Those marked as ‘ambiguous’ employ the same method to record the fact that a critic supports a transmitted reading.
 
 &nbsp;  
-**coniecera(n)t _critic_:** Bücheler, Boissevain (also **ut coni.**), Burnet, Hense (also **ut coniecit**), P. Thomas, Diès, Dodds, Pfeiffer, Chantraine, Legrand, Malcovati, Alberti, van den Hout, West (Hom. only; also **et ci.**, **ut ci.**), Theodoridis, Conte
+**coniecera(n)t _critic_:** Bücheler, Boissevain (also **ut coni.**), Burnet, Hense (also **ut coniecit**), P. Thomas, Diès, Dodds, Pfeiffer, Chantraine, Legrand, Malcovati, Alberti, van den Hout, West (Hom.), Theodoridis, Conte
 
 > less commonly, **emendavera(n)t**, **correxera(n)t**, **delevera(n)t**, **addidera(n)t**, **scripsera(n)t**
 
@@ -49,7 +49,7 @@ This page keeps track of the terminology that editors use to indicate an atteste
 
 **_sigla_ (coni. _critic_):** Cohn, Wendland, Seel, Hohl, Mayhoff, Tarrant, Dorandi
 
-> **_sigla_ (ci. _critic_):** Blass, O’Sullivan  
+> **_sigla_ (ci. _critic_):** Blass, West (Hes.), O’Sullivan  
 **_sigla_ (coniecit _critic_):** Radt  
 **_sigla_ (coniecerunt _critics_):** Radt  
 
