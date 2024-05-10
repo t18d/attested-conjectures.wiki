@@ -12,13 +12,14 @@ This page keeps track of the terminology that editors use to indicate an atteste
 > **sicut coniecerat _critic_:** Housman  
 **sicut/sic ut coniecit _critic_:** Hense
 
-**ut coni. _critic_:** Wachsmuth, Boissevain, Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Beltrami, Westman, Winterbottom (Quint. Tac. only), Delz (1987), Hine
+**ut coni. _critic_:** Wachsmuth, Boissevain, Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Beltrami, Westman, Winterbottom (Quint., Tac.), Delz (1987), Hine
 
 > **ut ci. _critic_:** Usener, West (Hom.)  
-
 **ut coniecit _critic_:** Hense, Walters/Conway, Beltrami, Courtney
 
-> **ut voluit _critic_:** Clark (1901)
+**ut voluerat _critic_:** O. Schneider
+
+**ut voluit _critic_:** Clark (1901)
 
 **quod coni. _critic_:** Allen, Roos (Arr.)
 
@@ -36,7 +37,7 @@ This page keeps track of the terminology that editors use to indicate an atteste
 > **_sigla_ (ita coniecer. _critic_):** Guaglianone  
 **sic coniecer. _critic_:** Guaglianone  
 
-**et coni. _critic_:** Fränkel, Marcovich, Woodman (Vell. only), Håkanson
+**et coni. _critic_:** Fränkel, Marcovich, Woodman (Vell.), Håkanson
 
 > **et ci. _critic_:** Blass, Conomis, West (Hom.)
 
@@ -85,7 +86,7 @@ This page keeps track of the terminology that editors use to indicate an atteste
 
 **corr. _sigla_ _critic_:** Hubert
 
-**_randomly_:** Marshall (Nep. only), Willis
+**_randomly_:** Marshall (Nep.), Willis
 
 \***
 
