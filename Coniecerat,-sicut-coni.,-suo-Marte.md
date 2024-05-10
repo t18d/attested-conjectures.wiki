@@ -12,7 +12,7 @@ This page keeps track of the terminology that editors use to indicate an atteste
 > **sicut coniecerat _critic_:** Housman  
 **sicut/sic ut coniecit _critic_:** Hense
 
-**ut coni. _critic_:** Wachsmuth, Boissevain, Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Beltrami, Westman, Winterbottom (Quint., Tac.), Delz (1987), Hine
+**ut coni. _critic_:** O. Schneider, Wachsmuth, Boissevain, Hermes, Peterson (1907), A. Klotz, Allen (also **quod coni.**, **coni.**), Beltrami, Westman, Winterbottom (Quint., Tac.), Delz (1987), Hine
 
 > **ut ci. _critic_:** Usener, West (Hom.)  
 **ut coniecit _critic_:** Hense, Walters/Conway, Beltrami, Courtney
