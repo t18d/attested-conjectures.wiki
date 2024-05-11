@@ -50,7 +50,7 @@ This page keeps track of the terminology that editors use to indicate an atteste
 
 **_sigla_ (coni. _critic_):** Cohn, Wendland, Seel, Hohl, Mayhoff, Tarrant, Dorandi
 
-> **_sigla_ (ci. _critic_):** Blass, West (Hes. Op.), O’Sullivan  
+> **_sigla_ (ci. _critic_):** Blass, West (Hes. Op.), O’Sullivan, Boter  
 **_sigla_ (coniecit _critic_):** Radt  
 **_sigla_ (coniecerunt _critics_):** Radt  
 
