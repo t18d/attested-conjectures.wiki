@@ -39,13 +39,13 @@ This page keeps track of the terminology that editors use to indicate an atteste
 
 **et coni. _critic_:** Fränkel, Marcovich, Woodman (Vell.), Håkanson
 
-> **et ci. _critic_:** Blass, Conomis, West (Hom.)
+> **et ci. _critic_:** Blass, Conomis, West (Hom.), Tarán  
+**et _critic_ de/ex coniectura:** Viereck  
+**sic _sigla_ et de conj. _critic_:** Müller (Ptol.)  
 
 **_sigla_ et _critic_:** Vian, Dilts (ambiguous)
 
 > **_sigla_ (et _critic_):** Fedeli  
-**_sigla_, et ci. _critic_:** Tarán  
-**_sigla_ et _critic_ de/ex coniectura:** Viereck  
 **_sigla_ and _critic_:** De Lacy-Einarson
 
 **_sigla_ (coni. _critic_):** Cohn, Wendland, Seel, Hohl, Mayhoff, Tarrant, Dorandi
