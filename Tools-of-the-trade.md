@@ -120,6 +120,9 @@ Kaibel, Wilamowitz and early editions
 ## Plu.
 [Jacques Amyot: traducteur des Vies parallèles de Plutarque](https://www.google.com/books/edition/Jacques_Amyot_traducteur_des_Vies_parall/1JsKPFdikPIC?hl=en) (Sturel)
 
+## Ptol.
+[Carl Müller (1813–1894), S. Jacobs, and the making of classical maps in Paris for John Murray](https://www.jstor.org/stable/1151195) (Talbert)
+
 ## Publil.
 [Ein Nachtrag zu den Ausgaben des Publilius](https://books.google.com/books?id=5UfpYRE5E4wC&lpg=PA13&ots=1DxMxBCYtF&dq=fr%C3%B6hlich%20%22esse%20oportet%20aut%20supplicem%22&pg=PA1#v=onepage&q&f=false) (Meyer 1872)
 
