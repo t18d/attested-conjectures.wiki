@@ -41,7 +41,7 @@ This page keeps track of the terminology that editors use to indicate an atteste
 
 > **et ci. _critic_:** Blass, Conomis, West (Hom.), Tarán  
 **et _critic_ de/ex coniectura:** Viereck  
-**sic _sigla_ et de/ex conj. _critic_:** Müller (Ptol.)  
+**sic _sigla_ et de/ex conj. _critic_:** C. Müller (Ptol.)  
 
 **_sigla_ et _critic_:** Vian, Dilts (ambiguous)
 
