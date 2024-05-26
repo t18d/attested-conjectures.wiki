@@ -3,21 +3,23 @@ This page collects digital resources not already mentioned in Zeztel’s [biblio
 &nbsp;  
 [Commonest Abbreviations, Signs, etc. Used in the Apparatus to a Classical Text](https://github.com/t18d/attested-conjectures/raw/main/assets/Commonest%20Abbreviations%2C%20Signs%2C%20etc.%20Used%20in%20the%20Apparatus%20to%20a%20Classical%20Text.pdf) (Maurer-Scullion)
 
-[The E. L. Mark system](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1834803/pdf/bmj00308-0078.pdf) (Chernin)
+[The E. L. Mark system of citation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1834803/pdf/bmj00308-0078.pdf) (Chernin)
 
 [The Nomenclature of Manuscripts](https://archive.org/details/companiontoclass00halluoft/page/286/mode/1up) (Hall)
 
-[History of Classical Scholarship: A Biographical Dictionary](https://archive.org/details/isbn_9789004245938)
+[History of Classical Scholarship: A Biographical Dictionary](https://archive.org/details/isbn_9789004245938) (Brill)
 
 [The Latinizations of the Modern Surname](https://github.com/t18d/attested-conjectures/raw/main/assets/The%20Latinizations%20of%20the%20modern%20surname.pdf) (Bywater)
 
 > Doesn’t cover full names, which is a different matter
 
-[Distinguishing æ and œ](https://www.pgdp.net/wiki/Æ_and_œ_ligatures#Distinguishing_the_ligatures)
+[Distinguishing æ and œ](https://www.pgdp.net/wiki/Æ_and_œ_ligatures#Distinguishing_the_ligatures) (DPWiki)
 
 [Ancient Greek keyboard](https://www.lexilogos.com/keyboard/greek_ancient.htm) (Nègre)
 
 > actively maintained mobile keyboard
+
+[FAQ – Greek Language & Script](https://www.unicode.org/faq/greek.html#3) (Unicode Consortium)
 
 [Greek Unicode Issues](https://web.archive.org/web/20110523213507/http://www.tlg.uci.edu/~opoudjis//unicode/unicode.html) (Nicholas)
 
