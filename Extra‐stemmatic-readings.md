@@ -2,6 +2,10 @@
 <p align="right">—E. J. Kenney</p>
 
 &nbsp;  
+A propensity to emendation, so far from discrediting a manuscript, may be symptomatic of an interest in the text that also prompted the consultation of out-of-the-way copies.
+<p align="right">—M. L. West</p>
+
+&nbsp;  
 ## Lucan.
 _The Transmission of the Text of Lucan in the Ninth Century_ (Gotoff)
 
