@@ -9,6 +9,10 @@ This page collects digital resources not already mentioned in Zeztel’s [biblio
 
 [History of Classical Scholarship: A Biographical Dictionary](https://archive.org/details/isbn_9789004245938) (Brill)
 
+[The Firm of BG Teubner and its Connection with Classical Learning](https://www.jstor.org/stable/26307037) (Arethusa)
+
+> Die Loslösung des kritischen Apparates von den Texten war ein Mißstand, der sich aus dem ursprünglichen Plane des Unternehmens fast mit Notwendigkeit herausgebildet hatte: waren doch anfänglich nur Ausgaben für Schulzwecke vorgesehen, für die ein Apparat unter dem Texte entbehrlich erschien. (Norden)
+
 [The Latinizations of the Modern Surname](https://github.com/t18d/attested-conjectures/raw/main/assets/The%20Latinizations%20of%20the%20modern%20surname.pdf) (Bywater)
 
 > Doesn’t cover full names, which is a different matter
