@@ -113,7 +113,7 @@ Kaibel, Wilamowitz and early editions
 ## Lucr.
 [Editing Lucretius](https://www.uhu.es/publicaciones/ojs/index.php/exemplaria/article/view/5029/4245) (Zetzel)
 
-> _Perhaps the most disturbing word in the passage … is “Fortschritte”: D_[_eufert_] _presents the history of the text from its recovery in the ninth century up to the twenty-first century as an account of progress, and he eliminates those moments that he considers irrelevant to the onward march of Wissenschaft.… D.’s apparatus sacrifices breadth for focus, and unsurprisingly his focus is on the text that he thinks best_ (_his own_)_, and on the kinds of emendations of which he approves. That kind of teleological approach is perhaps inevitable, but the result is that D.’s apparatus implies a narrative written backward, a history of criticism of Lucretius intended to explain and justify his own text. That kind of Whig history has long been discredited in other historical disciplines_
+> _Perhaps the most disturbing word in the passage … is “Fortschritte”: D_[_eufert_] _presents the history of the text from its recovery in the ninth century up to the twenty-first century as an account of progress, and he eliminates those moments that he considers irrelevant to the onward march of Wissenschaft.… D.’s apparatus sacrifices breadth for focus, and unsurprisingly his focus is on the text that he thinks best_ (_his own_)_, and on the kinds of emendations of which he approves. That kind of teleological approach is perhaps inevitable, but the result is that D.’s apparatus implies a narrative written backward, a history of criticism of Lucretius intended to explain and justify his own text. That kind of Whig history has long been discredited in other historical disciplines …_
 
 ## Ov.
 [Emendationum Ovidianarum specimen](https://digital.ub.uni-duesseldorf.de/ulbdsp/periodical/pageview/6622515) (Rothmaler)
@@ -194,4 +194,4 @@ Kaibel, Wilamowitz and early editions
 [The Emendation of Vitruvius](https://www.jstor.org/stable/264905) (Granger)
 
 > _Krohn has attributed to later German scholars emendations due to_
-_Schneider, Voss, and Turnebus. The work of tracing emendations to their authors is far from complete in my edition, although I have carried the work of Schneider, Rose, and Krohn a step farther_
+_Schneider, Voss, and Turnebus. The work of tracing emendations to their authors is far from complete in my edition, although I have carried the work of Schneider, Rose, and Krohn a step farther._
