@@ -33,6 +33,10 @@ _Klotzii_ **Act. lit.** — Acta litteraria
 
 **al.** _in app._ — manus altera
 
+**aliter**
+
+> In a desperate attempt to avoid recognizing the obvious, that O<sup>3</sup> employed another manuscript, Butterfield claims that O<sup>3</sup> used _aliter_ to introduce a conjecture, a word used elsewhere only to introduce variants of collation. Most students of the subject believe that Carolingian scribes rarely if ever conjecture: they collate. (Zetzel)
+
 **antep.** — linea antepenultima
 
 **cons.** — consentit, consentiunt, consentiente, consentientibus
