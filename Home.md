@@ -5,3 +5,9 @@ The writers currently covered are those of F. W. Hall’s [_Companion_](https://
 Conjectures based on ancient translation are not recorded; restorations to papyri are recorded only if they emend a previous restoration. A conjecture is included, on the other hand, even if it was retracted; no praise is withheld where it is due. ‘Manuscripts’ are understood broadly (_libri manu scripti_), as opposed to printed books (_impressi_) and their marginalia. Readings marked by editors with ‘dispexit’, ‘ut videtur’, ‘fortasse’, ‘?’ or as glosses are not used. [Extra-stemmatic readings](https://github.com/t18d/attested-conjectures/wiki/Extra%E2%80%90stemmatic-readings) are rejected as anonymous conjectures only if external evidence shows this to be the case.
 
 The schema was designed to harmonise with that used in the [Amsterdam Database of NT Conjectures](https://ntvmr.uni-muenster.de/nt-conjectures-attribution).
+
+Navigate to documentation:
+
+* [Notes for Contributors](https://t18d.github.io/attested-conjectures/contributing/)
+* [Coniecerat, sicut coni., suo Marte](https://t18d.github.io/attested-conjectures/coniecerat/)
+* 
