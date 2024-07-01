@@ -6,8 +6,14 @@ Conjectures based on ancient translation are not recorded; restorations to papyr
 
 The schema was designed to harmonise with that used in the [Amsterdam Database of NT Conjectures](https://ntvmr.uni-muenster.de/nt-conjectures-attribution).
 
+&nbsp;  
 Navigate to documentation:
 
 * [Notes for Contributors](https://t18d.github.io/attested-conjectures/contributing/)
 * [Coniecerat, sicut coni., suo Marte](https://t18d.github.io/attested-conjectures/coniecerat/)
-* 
+* [Extra‐stemmatic Readings](https://t18d.github.io/attested-conjectures/extra-stemmatic/)
+* [On ‘Confirmed Conjectures’](https://t18d.github.io/attested-conjectures/hine/) (Hine)
+* [Tools of the Trade](https://t18d.github.io/attested-conjectures/tools/)
+* [Classical Abbreviations](https://t18d.github.io/attested-conjectures/abbreviations/)
+
+See side bar for draft pages.
