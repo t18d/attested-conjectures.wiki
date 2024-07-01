@@ -3,37 +3,40 @@ This page collects digital resources not already mentioned in Zeztel’s [biblio
 &nbsp;  
 [Commonest Abbreviations, Signs, etc. Used in the Apparatus to a Classical Text](https://github.com/t18d/attested-conjectures/raw/main/assets/Commonest%20Abbreviations%2C%20Signs%2C%20etc.%20Used%20in%20the%20Apparatus%20to%20a%20Classical%20Text.pdf) (Maurer-Scullion)
 
-[The E. L. Mark system of citation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1834803/pdf/bmj00308-0078.pdf) (Chernin)
-
 [The Nomenclature of Manuscripts](https://archive.org/details/companiontoclass00halluoft/page/286/mode/1up) (Hall)
 
-[History of Classical Scholarship: A Biographical Dictionary](https://archive.org/details/isbn_9789004245938) (Brill)
+[The E. L. Mark system of citation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1834803/pdf/bmj00308-0078.pdf) (Chernin)
 
-[The Firm of BG Teubner and its Connection with Classical Learning](https://www.jstor.org/stable/26307037) (Arethusa)
+## Wissenschaftsgeschichte
+[The Firm of BG Teubner and its Connection with Classical Learning](https://www.jstor.org/stable/26307037) (_Arethusa_)
 
 > Die Loslösung des kritischen Apparates von den Texten war ein Mißstand, der sich aus dem ursprünglichen Plane des Unternehmens fast mit Notwendigkeit herausgebildet hatte: waren doch anfänglich nur Ausgaben für Schulzwecke vorgesehen, für die ein Apparat unter dem Texte entbehrlich erschien. (Norden)
 
-[The Latinizations of the Modern Surname](https://github.com/t18d/attested-conjectures/raw/main/assets/The%20Latinizations%20of%20the%20modern%20surname.pdf) (Bywater)
-
-> Doesn’t cover full names, which is a different matter
-
-[Distinguishing æ and œ](https://www.pgdp.net/wiki/Æ_and_œ_ligatures#Distinguishing_the_ligatures) (DPWiki)
-
-[Ancient Greek keyboard](https://www.lexilogos.com/keyboard/greek_ancient.htm) (Nègre)
-
-> actively maintained mobile keyboard
-
+## Palaeography
 [FAQ – Greek Language & Script](https://www.unicode.org/faq/greek.html#3) (Unicode Consortium)
 
 [Greek Unicode Issues](https://web.archive.org/web/20110523213507/http://www.tlg.uci.edu/~opoudjis//unicode/unicode.html) (Nicholas)
 
-> a wide-ranging series from his TLG years
+> a wide-ranging series from TLG years
+
+[Ancient Greek keyboard](https://www.lexilogos.com/keyboard/greek_ancient.htm) (Nègre)
+
+> an actively maintained mobile keyboard
+
+[Distinguishing æ and œ](https://www.pgdp.net/wiki/Æ_and_œ_ligatures#Distinguishing_the_ligatures) (DPWiki)
+
+## Moderns
+[History of Classical Scholarship: A Biographical Dictionary](https://archive.org/details/isbn_9789004245938) (Brill)
+
+[The Latinizations of the Modern Surname](https://github.com/t18d/attested-conjectures/raw/main/assets/The%20Latinizations%20of%20the%20modern%20surname.pdf) (Bywater)
+
+> Doesn’t cover full names, which is another story
+
+[Franciscus Modius als Handschriftenforscher](https://archive.org/details/franciscusmodius00lehm/) (Lehmann)
 
 [M. L. West and the British Philological Method](https://github.com/t18d/attested-conjectures/raw/main/assets/M_L_West_and_the_British_Philological_Me.pdf) (Nikolaev)
 
 > from the horse’s mouth 
-
-[Kritische Beiträge zur Erklärung der Griechischen Tragiker](https://hdl.handle.net/2027/coo.31924026460356) (Weidner)
 
 ## Aesch.
 [The Source of the Aldine Edition of Aeschylus’ _Supplices_](https://www.jstor.org/stable/43646869) (McCall)
@@ -96,6 +99,8 @@ Kaibel, Wilamowitz and early editions
 [Sigla for Euripidean Manuscripts](https://euripidesscholia.org/EurSch2023_SiglaTable.html) (Mastronarde)
 
 > also has detailed description of each manuscript 
+
+[Kritische Beiträge zur Erklärung der Griechischen Tragiker](https://hdl.handle.net/2027/coo.31924026460356) (Weidner)
 
 [Die Editio Princeps Aldina des Euripides und ihre Vorlagen](http://www.rhm.uni-koeln.de/118/Sicherl.pdf) (Sicherl)
 
