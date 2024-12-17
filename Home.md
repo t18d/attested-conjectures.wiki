@@ -9,7 +9,7 @@ The schema was designed to harmonise with that used in the [Amsterdam Database o
 &nbsp;  
 Navigate to documentation:
 
-* [Notes for Contributors](https://t18d.github.io/attested-conjectures/contributing/)
+* [Notes to Contributors](https://t18d.github.io/attested-conjectures/contributing/)
 * [Coniecerat, sicut coni., suo Marte](https://t18d.github.io/attested-conjectures/coniecerat/)
 * [Extra‐stemmatic Readings](https://t18d.github.io/attested-conjectures/extra-stemmatic/)
 * [On ‘Confirmed Conjectures’](https://t18d.github.io/attested-conjectures/hine/) (Hine)
