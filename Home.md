@@ -11,6 +11,7 @@ Navigate to documentation:
 
 * [Notes to Contributors](https://t18d.github.io/attested-conjectures/contributing/)
 * [Coniecerat, sicut coni., suo Marte](https://t18d.github.io/attested-conjectures/coniecerat/)
+* [Pasquali’s Twelve Commandments](https://t18d.github.io/attested-conjectures/decalogo/)
 * [Extra‐stemmatic Readings](https://t18d.github.io/attested-conjectures/extra-stemmatic/)
 * [On ‘Confirmed Conjectures’](https://t18d.github.io/attested-conjectures/hine/) (Hine)
 * [Des noms latins](https://t18d.github.io/attested-conjectures/des-noms-latins/)
