@@ -4,6 +4,9 @@
 
 [Ernesti (1774)](https://catalog.hathitrust.org/Record/008691982)
 
+## Sen.
+Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies de Sénèque (1478–1878)_
+
 ## Them.
 
 [Petavius (1613)](https://www.google.com/books/edition/Themistii_Euphradae_Orationes_XVI_Graece/QYDbeydY4okC?hl=en)
