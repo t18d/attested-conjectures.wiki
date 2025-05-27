@@ -45,7 +45,7 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 ## Köchly
 
-[_Conjectaneorum epicorum_ fasc. I (1851)](https://books.google.com/books?id=W7m0AAAAMAAJ&pg=RA3-PA1#v=onepage&q&f=false)
+[_Conjectaneorum epicorum_ fasc. I](https://books.google.com/books?id=W7m0AAAAMAAJ&pg=RA3-PA1#v=onepage&q&f=false) (1851)
 
 ## Köhler
 
@@ -67,9 +67,6 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 [_Mélanges gréco-romains_, 6 vols](https://catalog.hathitrust.org/Record/008697220)
 
-## Sen.
-Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies de Sénèque (1478–1878)_
-
 ## Pi.
 
 [Ty. Mommsen (1866)](https://archive.org/details/bub_gb_bCMPVAxwVRYC)
@@ -80,14 +77,17 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 
 ## Richter
 
-[Bemerkungen und Verbesserungen zu einigen Reden des Cicero (1861)](https://books.google.com/books?id=05ZBAAAAYAAJ&pg=PA1#v=onepage&q=confirmatam&f=false)
+[Bemerkungen und Verbesserungen zu einigen Reden des Cicero](https://books.google.com/books?id=05ZBAAAAYAAJ&pg=PA1#v=onepage&q=confirmatam&f=false) (1861)
 
 ## Rothmaler
 [Emendationum Ovidianarum specimen](https://digital.ub.uni-duesseldorf.de/ulbdsp/periodical/pageview/6622515)
 
 ## Schenkl
 
-[Zur Kritik späterer lateinischer Dichter (1863)](https://archive.org/details/sitzungsbericht43klasgoog/page/39/)
+[Zur Kritik späterer lateinischer Dichter](https://archive.org/details/sitzungsbericht43klasgoog/page/39/) (1863)
+
+## Sen.
+Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies de Sénèque (1478–1878)_
 
 ## Sturel
 [_Jacques Amyot: traducteur des Vies parallèles de Plutarque_](https://www.google.com/books/edition/Jacques_Amyot_traducteur_des_Vies_parall/1JsKPFdikPIC?hl=en)
