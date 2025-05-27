@@ -10,6 +10,10 @@
 
 > plus more conjectures
 
+## Bentley
+
+[Notes on the Odyssey](https://hdl.handle.net/2027/mdp.39015039331114?urlappend=%3Bseq=36%3Bownerid=9007199255361549-38)
+
 ## Cic.
 
 [Lambinus (1565–66)](https://catalog.hathitrust.org/Record/100220625)
@@ -19,6 +23,9 @@
 ## D’Orville
 
 _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.com/books/edition/Animadversiones_in_Charitonis_Aphrodisie/B041_pmo9EIC?hl=en), [1783](https://www.google.com/books/edition/Charitonis_Aphrodisiensis_De_Chaerea_Et/DyhUAAAAcAAJ?hl=en))
+
+## Heerwagen
+[On Alschefski](https://books.google.com/books?id=u4oFAAAAQAAJ&vq=36&pg=RA1-PA35#v=onepage&q&f=false)
 
 ## Jacobs
 
@@ -66,6 +73,9 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 ## Richter
 
 [Bemerkungen und Verbesserungen zu einigen Reden des Cicero (1861)](https://books.google.com/books?id=05ZBAAAAYAAJ&pg=PA1#v=onepage&q=confirmatam&f=false)
+
+## Rothmaler
+[Emendationum Ovidianarum specimen](https://digital.ub.uni-duesseldorf.de/ulbdsp/periodical/pageview/6622515)
 
 ## Schenkl
 
