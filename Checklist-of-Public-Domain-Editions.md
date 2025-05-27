@@ -34,7 +34,7 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 
 ## Rau
 
-[Variarum lectionum liber ad Ciceronis orationes pertinens](https://catalog.hathitrust.org/Record/009786878)
+[_Variarum lectionum liber ad Ciceronis orationes pertinens_](https://catalog.hathitrust.org/Record/009786878)
 
 ## Them.
 
