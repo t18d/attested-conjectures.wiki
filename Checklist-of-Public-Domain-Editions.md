@@ -19,6 +19,10 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 [On Halm (1851)](https://books.google.com/books?id=mwxyRZkzdxcC&lpg=PA121&ots=6_ErpQEir2&dq=%22jordan%22%20%22c.%20Cethego%22%C2%A0&pg=PA120#v=onepage&q&f=false)
 
+## Köchly
+
+[_Conjectaneorum epicorum_ fasc. I (1851)](https://books.google.com/books?id=W7m0AAAAMAAJ&pg=RA3-PA1#v=onepage&q&f=false)
+
 ## Köhler
 
 [Über die Diadochengeschichte des Arrian’s](https://digilib.bbaw.de/digilib/digilib.html?fn=/silo10/Bibliothek.tiff/10-sitz/1890-2/tif&pn=8)
@@ -53,6 +57,10 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 ## Richter
 
 [Bemerkungen und Verbesserungen zu einigen Reden des Cicero (1861)](https://books.google.com/books?id=05ZBAAAAYAAJ&pg=PA1#v=onepage&q=confirmatam&f=false)
+
+## Schenkl
+
+[Zur Kritik späterer lateinischer Dichter (1863)](https://archive.org/details/sitzungsbericht43klasgoog/page/39/)
 
 ## Them.
 
