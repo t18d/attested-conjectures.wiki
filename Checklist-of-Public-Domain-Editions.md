@@ -32,6 +32,9 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 ## Eyssenhardt
 [Lectiones panegyricae](https://catalog.hathitrust.org/Record/011601054) (1867)
 
+## Haupt
+[_In L. Annaei Senecae scripta philosophica_](https://www.google.com/books/edition/Index_lectionum_quae_auspiciis_Regis_Aug/VolPAAAAcAAJ?hl=en&gl=US) (1866)
+
 ## Heerwagen
 [On Alschefski](https://books.google.com/books?id=u4oFAAAAQAAJ&vq=36&pg=RA1-PA35#v=onepage&q&f=false)
 
@@ -43,6 +46,9 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 [On Halm](https://books.google.com/books?id=mwxyRZkzdxcC&lpg=PA121&ots=6_ErpQEir2&dq=%22jordan%22%20%22c.%20Cethego%22%C2%A0&pg=PA120#v=onepage&q&f=false) (1851)
 
+## Koch
+[Zu Senecas Briefen](https://books.google.com/books?id=xE4QQT7IfF4C&pg=PA715#v=onepage&q&f=false) (1875)
+
 ## Köchly
 
 [_Conjectaneorum epicorum_ fasc. I](https://books.google.com/books?id=W7m0AAAAMAAJ&pg=RA3-PA1#v=onepage&q&f=false) (1851)
@@ -53,9 +59,14 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 ## Madvig
 
-[Epistola critica ad. C. Halmium](https://books.google.com/books?id=oEVEAAAAcAAJ&pg=PA664#v=onepage&q&f=false)
+[Epistola critica ad. C. Halmium](https://books.google.com/books?id=oEVEAAAAcAAJ&pg=PA664#v=onepage&q&f=false) (1855)
 
-> re Rab. Post. a. 1855
+> re Rab. Post.
+
+## Meyer
+[Ein Nachtrag zu den Ausgaben des Publilius](https://books.google.com/books?id=5UfpYRE5E4wC&lpg=PA13&ots=1DxMxBCYtF&dq=fr%C3%B6hlich%20%22esse%20oportet%20aut%20supplicem%22&pg=PA1#v=onepage&q&f=false) (1872)
+
+> cites the Fröhlich Nachlass
 
 ## Moser
 
@@ -98,3 +109,6 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 
 ## Weidner
 [_Kritische Beiträge zur Erklärung der Griechischen Tragiker_](https://hdl.handle.net/2027/coo.31924026460356)
+
+## Wolters
+[_Emendationes ad Senecae epistulas morales LXXXVIII priores_](https://books.google.com/books?id=kTdRAAAAYAAJ&pg=PA30#v=onepage&q&f=false) (1881)
