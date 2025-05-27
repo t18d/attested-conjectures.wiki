@@ -50,6 +50,10 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 
 [_Variarum lectionum liber ad Ciceronis orationes pertinens_](https://catalog.hathitrust.org/Record/009786878)
 
+## Richter
+
+[Bemerkungen und Verbesserungen zu einigen Reden des Cicero (1861)](https://books.google.com/books?id=05ZBAAAAYAAJ&pg=PA1#v=onepage&q=confirmatam&f=false)
+
 ## Them.
 
 [Petavius (1613)](https://www.google.com/books/edition/Themistii_Euphradae_Orationes_XVI_Graece/QYDbeydY4okC?hl=en)
