@@ -4,12 +4,12 @@
 ## Ath.
 [Casaubon–Kaibel synoptic Athenaeus](https://www.digitalathenaeus.org/tools/Casaubon-Kaibel_converter/)
 
-## E. Baehrens
+## Baehrens, E.
 [On Jeep](https://zs.thulb.uni-jena.de/receive/jportal_jparticle_00146715) (1875)
 
 > plus more conjectures
 
-## W. A. Baehrens
+## Baehrens, W. A.
 
 [Panegyricorum Latinorum editionis novae praefatio maior](https://archive.org/details/panegyricorumlat00plin/) (Baehrens 1910)
 
@@ -88,6 +88,9 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 ## Schenkl
 
 [Zur Kritik späterer lateinischer Dichter (1863)](https://archive.org/details/sitzungsbericht43klasgoog/page/39/)
+
+## Sturel
+[_Jacques Amyot: traducteur des Vies parallèles de Plutarque_](https://www.google.com/books/edition/Jacques_Amyot_traducteur_des_Vies_parall/1JsKPFdikPIC?hl=en)
 
 ## Them.
 
