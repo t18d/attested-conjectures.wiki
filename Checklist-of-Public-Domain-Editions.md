@@ -1,5 +1,14 @@
+## Arndt
+[_Emendationes Epicureae_](https://catalog.hathitrust.org/Record/009467706)
+
 ## Ath.
 [Casaubon–Kaibel synoptic Athenaeus](https://www.digitalathenaeus.org/tools/Casaubon-Kaibel_converter/)
+
+## Baehrens
+
+[On Jeep](https://zs.thulb.uni-jena.de/receive/jportal_jparticle_00146715) (1875)
+
+> plus more conjectures
 
 ## Cic.
 
@@ -17,7 +26,7 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 ## Jordan
 
-[On Halm (1851)](https://books.google.com/books?id=mwxyRZkzdxcC&lpg=PA121&ots=6_ErpQEir2&dq=%22jordan%22%20%22c.%20Cethego%22%C2%A0&pg=PA120#v=onepage&q&f=false)
+[On Halm](https://books.google.com/books?id=mwxyRZkzdxcC&lpg=PA121&ots=6_ErpQEir2&dq=%22jordan%22%20%22c.%20Cethego%22%C2%A0&pg=PA120#v=onepage&q&f=false) (1851)
 
 ## Köchly
 
@@ -65,3 +74,6 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 ## Them.
 
 [Petavius (1613)](https://www.google.com/books/edition/Themistii_Euphradae_Orationes_XVI_Graece/QYDbeydY4okC?hl=en)
+
+## Weidner
+[_Kritische Beiträge zur Erklärung der Griechischen Tragiker_](https://hdl.handle.net/2027/coo.31924026460356)
