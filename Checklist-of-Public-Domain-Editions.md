@@ -1,3 +1,8 @@
+## Andresen
+[De codicibus Mediceis Annalium Taciti](https://archive.org/details/decodicibusmedic00andruoft/)
+
+> _Gymn.-Programm Berlin 1892_ in Wellesley
+
 ## Arndt
 [_Emendationes Epicureae_](https://catalog.hathitrust.org/Record/009467706)
 
@@ -24,6 +29,11 @@
 [Lambinus (1565–66)](https://catalog.hathitrust.org/Record/100220625)
 
 [Ernesti (1774)](https://catalog.hathitrust.org/Record/008691982)
+
+## Classen
+[Joannis Classeni symbolarum criticarum: particula altera](https://hdl.handle.net/2027/uiuo.ark:/13960/t6zw33k7g)
+
+> _Gymn.-Programm Frankfurt/Main 1863_ in Wellesley
 
 ## D’Orville
 
@@ -82,6 +92,11 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 ## Nauck
 
 [_Mélanges gréco-romains_, 6 vols](https://catalog.hathitrust.org/Record/008697220)
+
+## Nipperdey
+[Emendationes historiarum Taciti](https://www.google.com/books/edition/Emendationes_historiarum_Taciti/6CwUAAAAQAAJ?hl=en)
+
+> _Diss. Jena 1855_ in Wellesley
 
 ## Petersen
 [_Annotationum in C. Tacitum specimen_ primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en)
