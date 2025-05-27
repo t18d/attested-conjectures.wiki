@@ -7,8 +7,6 @@
 
 [Ernesti (1774)](https://catalog.hathitrust.org/Record/008691982)
 
-[Jordan (1851) on Halm](https://books.google.com/books?id=mwxyRZkzdxcC&lpg=PA121&ots=6_ErpQEir2&dq=%22jordan%22%20%22c.%20Cethego%22%C2%A0&pg=PA120#v=onepage&q&f=false)
-
 ## D’Orville
 
 _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.com/books/edition/Animadversiones_in_Charitonis_Aphrodisie/B041_pmo9EIC?hl=en), [1783](https://www.google.com/books/edition/Charitonis_Aphrodisiensis_De_Chaerea_Et/DyhUAAAAcAAJ?hl=en))
@@ -17,9 +15,25 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 [_Reiskii coniecturae ineditae ad Alciphronem Bergleri_](https://books.google.com/books?id=Xq5g8N7QEp0C&pg=PA55#v=onepage&q&f=false)
 
+## Jordan
+
+[On Halm (1851)](https://books.google.com/books?id=mwxyRZkzdxcC&lpg=PA121&ots=6_ErpQEir2&dq=%22jordan%22%20%22c.%20Cethego%22%C2%A0&pg=PA120#v=onepage&q&f=false)
+
 ## Köhler
 
 [Über die Diadochengeschichte des Arrian’s](https://digilib.bbaw.de/digilib/digilib.html?fn=/silo10/Bibliothek.tiff/10-sitz/1890-2/tif&pn=8)
+
+## Madvig
+
+[Epistola critica ad. C. Halmium](https://books.google.com/books?id=oEVEAAAAcAAJ&pg=PA664#v=onepage&q&f=false)
+
+> re Rab. Post. a. 1855
+
+## Moser
+
+[Symbolarum criticarum ad Ciceronem specimen octavum](https://books.google.com/books?id=7vBNAAAAcAAJ)
+
+> _Progr. Ulm. a. 1851_ in Sjörgen
 
 ## Nauck
 
