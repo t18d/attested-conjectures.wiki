@@ -1,8 +1,13 @@
+## Ath.
+[Casaubon–Kaibel synoptic Athenaeus](https://www.digitalathenaeus.org/tools/Casaubon-Kaibel_converter/)
+
 ## Cic.
 
 [Lambinus (1565–66)](https://catalog.hathitrust.org/Record/100220625)
 
 [Ernesti (1774)](https://catalog.hathitrust.org/Record/008691982)
+
+[Jordan (1851) on Halm](https://books.google.com/books?id=mwxyRZkzdxcC&lpg=PA121&ots=6_ErpQEir2&dq=%22jordan%22%20%22c.%20Cethego%22%C2%A0&pg=PA120#v=onepage&q&f=false)
 
 ## D’Orville
 
@@ -26,6 +31,10 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 ## Pi.
 
 [Ty. Mommsen (1866)](https://archive.org/details/bub_gb_bCMPVAxwVRYC)
+
+## Rau
+
+[Variarum lectionum liber ad Ciceronis orationes pertinens](https://catalog.hathitrust.org/Record/009786878)
 
 ## Them.
 
