@@ -132,6 +132,11 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 
 [Petavius (1613)](https://www.google.com/books/edition/Themistii_Euphradae_Orationes_XVI_Graece/QYDbeydY4okC?hl=en)
 
+## Varro
+[Satires Ménippées. 12. Sexagessis -Testamentum](https://www.persee.fr/doc/efr_0000-0000_1998_edc_9_12) (Cèbe)
+
+> all 13 volumes open-access
+
 ## Weidner
 [_Kritische Beiträge zur Erklärung der Griechischen Tragiker_](https://hdl.handle.net/2027/coo.31924026460356)
 
