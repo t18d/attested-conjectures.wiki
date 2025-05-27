@@ -8,6 +8,14 @@
 
 _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.com/books/edition/Animadversiones_in_Charitonis_Aphrodisie/B041_pmo9EIC?hl=en), [1783](https://www.google.com/books/edition/Charitonis_Aphrodisiensis_De_Chaerea_Et/DyhUAAAAcAAJ?hl=en))
 
+## Jacobs
+
+[_Reiskii coniecturae ineditae ad Alciphronem Bergleri_](https://books.google.com/books?id=Xq5g8N7QEp0C&pg=PA55#v=onepage&q&f=false)
+
+## Köhler
+
+[Über die Diadochengeschichte des Arrian’s](https://digilib.bbaw.de/digilib/digilib.html?fn=/silo10/Bibliothek.tiff/10-sitz/1890-2/tif&pn=8)
+
 ## Nauck
 
 [_Mélanges gréco-romains_, 6 vols](https://catalog.hathitrust.org/Record/008697220)
