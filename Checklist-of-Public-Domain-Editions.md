@@ -4,6 +4,10 @@
 
 [Ernesti (1774)](https://catalog.hathitrust.org/Record/008691982)
 
+## D’Orville
+
+_Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.com/books/edition/Animadversiones_in_Charitonis_Aphrodisie/B041_pmo9EIC?hl=en), [1783](https://www.google.com/books/edition/Charitonis_Aphrodisiensis_De_Chaerea_Et/DyhUAAAAcAAJ?hl=en))
+
 ## Nauck
 
 [_Mélanges gréco-romains_, 6 vols](https://catalog.hathitrust.org/Record/008697220)
