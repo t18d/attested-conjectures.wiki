@@ -35,6 +35,10 @@
 
 > _Gymn.-Programm Frankfurt/Main 1863_ in Wellesley
 
+## Dobree
+
+_Adversaria_ ([1831](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adversaria_Edente_Jac/5mEOp4CvWD0C?hl=en), [1833](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adversaria_Edente_Jac/hgF09BmseWYC?hl=en))
+
 ## D’Orville
 
 _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.com/books/edition/Animadversiones_in_Charitonis_Aphrodisie/B041_pmo9EIC?hl=en), [1783](https://www.google.com/books/edition/Charitonis_Aphrodisiensis_De_Chaerea_Et/DyhUAAAAcAAJ?hl=en))
