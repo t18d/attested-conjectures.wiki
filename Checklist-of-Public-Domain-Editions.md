@@ -4,11 +4,16 @@
 ## Ath.
 [Casaubon–Kaibel synoptic Athenaeus](https://www.digitalathenaeus.org/tools/Casaubon-Kaibel_converter/)
 
-## Baehrens
-
+## E. Baehrens
 [On Jeep](https://zs.thulb.uni-jena.de/receive/jportal_jparticle_00146715) (1875)
 
 > plus more conjectures
+
+## W. A. Baehrens
+
+[Panegyricorum Latinorum editionis novae praefatio maior](https://archive.org/details/panegyricorumlat00plin/) (Baehrens 1910)
+
+> diss. Gron.
 
 ## Bentley
 
@@ -23,6 +28,9 @@
 ## D’Orville
 
 _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.com/books/edition/Animadversiones_in_Charitonis_Aphrodisie/B041_pmo9EIC?hl=en), [1783](https://www.google.com/books/edition/Charitonis_Aphrodisiensis_De_Chaerea_Et/DyhUAAAAcAAJ?hl=en))
+
+## Eyssenhardt
+[Lectiones panegyricae](https://catalog.hathitrust.org/Record/011601054) (1867)
 
 ## Heerwagen
 [On Alschefski](https://books.google.com/books?id=u4oFAAAAQAAJ&vq=36&pg=RA1-PA35#v=onepage&q&f=false)
