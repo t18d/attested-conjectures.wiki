@@ -107,6 +107,13 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 > _Gymn.-Programm ~~Coblenz~~ Kreuznach 1835_ in Wellesley
 
+## Phld. 
+### Piet.
+
+[Gomperz (1866)](https://books.google.com/books?id=wI0sAQAAMAAJ)
+
+[Schober (1988 [1923])](http://dge.cchs.csic.es/dge-i/lst-d/Fuji/Schober%201988.pdf)
+
 ## Pi.
 
 [Ty. Mommsen (1866)](https://archive.org/details/bub_gb_bCMPVAxwVRYC)
