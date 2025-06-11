@@ -129,6 +129,10 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 ## Rothmaler
 [Emendationum Ovidianarum specimen](https://digital.ub.uni-duesseldorf.de/ulbdsp/periodical/pageview/6622515)
 
+## Rutherford
+
+[_Scholia Aristophanica_ (+ _A Chapter in the History of Annotation_)](https://catalog.hathitrust.org/Record/012240113) (1896–1905)
+
 ## Schenkl
 
 [Zur Kritik späterer lateinischer Dichter](https://archive.org/details/sitzungsbericht43klasgoog/page/39/) (1863)
