@@ -86,6 +86,8 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 [Withof (1741)](https://www.google.com/books/edition/J_H_W_Enc%C3%A6nia_critica_sive_Lucanus_Avia/7_WmRDxdM5MC?hl=en)
 
+[Prada (1919)](https://www.google.com/books/edition/Elegiae/hK1AAQAAMAAJ?hl=en)
+
 ## Meyer
 [Ein Nachtrag zu den Ausgaben des Publilius](https://books.google.com/books?id=5UfpYRE5E4wC&lpg=PA13&ots=1DxMxBCYtF&dq=fr%C3%B6hlich%20%22esse%20oportet%20aut%20supplicem%22&pg=PA1#v=onepage&q&f=false) (1872)
 
