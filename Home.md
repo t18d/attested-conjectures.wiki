@@ -20,5 +20,6 @@ Navigate to documentation:
 * [Des noms latins](https://t18d.github.io/attested-conjectures/des-noms-latins/)
 * [Tools of the Trade](https://t18d.github.io/attested-conjectures/tools/)
 * [Classical Abbreviations](https://t18d.github.io/attested-conjectures/abbreviations/)
+* [Checklist of Public Domain Editions](https://github.com/t18d/attested-conjectures/wiki/Checklist-of-Public-Domain-Editions) (WIP)
 
 See side bar for draft pages.
