@@ -126,7 +126,7 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 ## Purgold
 
-[Observationes criticae in Sophoclem, Euripidem, Anthologiam Graecam et Ciceronem](https://www.google.com/books/edition/Observationes_criticae_in_Sophoclem_Euri/vzi-VOvtDA0C?hl=en) (1802)
+[_Observationes criticae in Sophoclem, Euripidem, Anthologiam Graecam et Ciceronem_](https://www.google.com/books/edition/Observationes_criticae_in_Sophoclem_Euri/vzi-VOvtDA0C?hl=en) (1802)
 
 ## Rau
 
