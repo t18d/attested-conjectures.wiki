@@ -150,6 +150,11 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 ## Sen.
 Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies de Sénèque (1478–1878)_
 
+## Soph.
+### OT
+
+[Erfurdt (1809)](https://www.google.com/books/edition/Sophoclis_Tragodiae_septem_ac_deperditar/R6RHAAAAYAAJ?hl=en)
+
 ## Sturel
 [_Jacques Amyot: traducteur des Vies parallèles de Plutarque_](https://www.google.com/books/edition/Jacques_Amyot_traducteur_des_Vies_parall/1JsKPFdikPIC?hl=en)
 
