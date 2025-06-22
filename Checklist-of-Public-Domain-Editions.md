@@ -124,6 +124,10 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 [Ty. Mommsen (1866)](https://archive.org/details/bub_gb_bCMPVAxwVRYC)
 
+## Purgold
+
+[Observationes criticae in Sophoclem, Euripidem, Anthologiam Graecam et Ciceronem](https://www.google.com/books/edition/Observationes_criticae_in_Sophoclem_Euri/vzi-VOvtDA0C?hl=en) (1802)
+
 ## Rau
 
 [_Variarum lectionum liber ad Ciceronis orationes pertinens_](https://catalog.hathitrust.org/Record/009786878)
