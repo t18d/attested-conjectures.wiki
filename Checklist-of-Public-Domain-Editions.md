@@ -155,7 +155,13 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 
 [Erfurdt (1809)](https://www.google.com/books/edition/Sophoclis_Tragodiae_septem_ac_deperditar/R6RHAAAAYAAJ?hl=en)
 
+[Blaydes (1859)](https://www.google.com/books/edition/Sophocles_Birth_and_life_Oedipus_Tyrannu/-sENAAAAYAAJ?hl=en)
+
 [Kennedy (1885)](https://www.google.com/books/edition/The_Oedipus_Tyrannus_of_Sophocles/ckNgAAAAMAAJ?hl=en&gl=US)
+
+### Phil.
+
+[Blaydes (1870)](https://www.google.com/books/edition/The_Philoctetes_of_Sophocles/NmcIAQAAMAAJ?hl=en)
 
 ## Sturel
 [_Jacques Amyot: traducteur des Vies parallèles de Plutarque_](https://www.google.com/books/edition/Jacques_Amyot_traducteur_des_Vies_parall/1JsKPFdikPIC?hl=en)
