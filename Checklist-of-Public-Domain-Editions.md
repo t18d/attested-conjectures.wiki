@@ -153,6 +153,8 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 ## Soph.
 ### OT
 
+[Burton (1758)](https://archive.org/details/bim_eighteenth-century_selections-pentalogia_sophocles_1758/)
+
 [Erfurdt (1809)](https://www.google.com/books/edition/Sophoclis_Tragodiae_septem_ac_deperditar/R6RHAAAAYAAJ?hl=en)
 
 [Blaydes (1859)](https://www.google.com/books/edition/Sophocles_Birth_and_life_Oedipus_Tyrannu/-sENAAAAYAAJ?hl=en)
