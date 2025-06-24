@@ -165,6 +165,8 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 
 [Blaydes (1859)](https://www.google.com/books/edition/Sophocles_Birth_and_life_Oedipus_Tyrannu/-sENAAAAYAAJ?hl=en)
 
+[Wolff (1870)](https://www.google.com/books/edition/Sophokles_K%C3%B6nig_Oidipus/3vgmxQMnsqMC?hl=en)
+
 [Kennedy (1885)](https://www.google.com/books/edition/The_Oedipus_Tyrannus_of_Sophocles/ckNgAAAAMAAJ?hl=en&gl=US)
 
 ### Phil.
