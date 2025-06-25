@@ -153,7 +153,7 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 ## Schmidt, M.
 
-[Kritische und exegetische Bemerkungen zum König Oedipus](https://books.google.com/books?id=qa1IAAAAcAAJ&pg=PA1)
+[Kritische und exegetische Bemerkungen zum König Oedipus](https://books.google.com/books?id=qa1IAAAAcAAJ&pg=PA1&hl=en&source=gb_mobile_search&sa=X&ved=2ahUKEwixxJmVwoyOAxUbADQIHRLvJMoQ6AF6BAgKEAM#v=onepage)
 
 ## Sen.
 Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies de Sénèque (1478–1878)_
