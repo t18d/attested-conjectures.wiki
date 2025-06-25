@@ -43,6 +43,10 @@ _Adversaria_ ([1831](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adv
 
 _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.com/books/edition/Animadversiones_in_Charitonis_Aphrodisie/B041_pmo9EIC?hl=en), [1783](https://www.google.com/books/edition/Charitonis_Aphrodisiensis_De_Chaerea_Et/DyhUAAAAcAAJ?hl=en))
 
+## Estienne, H.
+
+[_Annotationes in Sophoclem et Euripidem_](https://www.google.com/books/edition/Annotationes_in_Sophoclem_et_Euripidem/l_XJ39qU7CYC?hl=en)
+
 ## Eyssenhardt
 [Lectiones panegyricae](https://catalog.hathitrust.org/Record/011601054) (1867)
 
