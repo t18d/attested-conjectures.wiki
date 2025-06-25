@@ -56,6 +56,10 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 ## Heerwagen
 [On Alschefski](https://books.google.com/books?id=u4oFAAAAQAAJ&vq=36&pg=RA1-PA35#v=onepage&q&f=false)
 
+## Heimsoeth
+
+[_Kritische Studien zu den griechischen Tragikern_, i: _Eine nothwendige Ergänzung der kritischen Methode_](https://www.google.com/books/edition/Kritische_Studien_zu_der_Griechischen_Tr/f_L_SSoE_WoC?hl=en) (1865)
+
 ## Jacob
 [Observationes ad Taciti annales criticae: particula altera](https://www.google.com/books/edition/Einladungsschrift_zu_den_öffentlichen_P/qqBAAAAAcAAJ?hl=en)
 
