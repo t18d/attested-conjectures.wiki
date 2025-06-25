@@ -163,6 +163,8 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 
 [Erfurdt (1809)](https://www.google.com/books/edition/Sophoclis_Tragodiae_septem_ac_deperditar/R6RHAAAAYAAJ?hl=en)
 
+[Erfurdt (1811)](https://books.google.com/books/about/Sophoclis_Oedipvs_rex.html?id=mmtFAAAAMAAJ)
+
 [Blaydes (1859)](https://www.google.com/books/edition/Sophocles_Birth_and_life_Oedipus_Tyrannu/-sENAAAAYAAJ?hl=en)
 
 [Wolff (1870)](https://www.google.com/books/edition/Sophokles_K%C3%B6nig_Oidipus/3vgmxQMnsqMC?hl=en)
