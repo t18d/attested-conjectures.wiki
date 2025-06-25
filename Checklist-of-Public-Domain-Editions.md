@@ -168,6 +168,8 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 
 ## Soph.
 
+[Turnebus (1553)](https://www.google.com/books/edition/Sophokleus_Trag%C5%8Ddiai/BAeZFJK-_14C?hl=en)
+
 [H. Estienne (1568)](https://www.google.com/books/edition/Sophokleous_hai_hepta_trago_%CC%84diai_Sopho/JgD-aMSiDoQC?hl=en)
 
 ### OT
