@@ -45,7 +45,7 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 ## Estienne, H.
 
-[_Annotationes in Sophoclem et Euripidem_](https://www.google.com/books/edition/Annotationes_in_Sophoclem_et_Euripidem/l_XJ39qU7CYC?hl=en)
+[_Annotationes in Sophoclem et Euripidem_](https://www.google.com/books/edition/Annotationes_in_Sophoclem_et_Euripidem/l_XJ39qU7CYC?hl=en) (1568)
 
 ## Eyssenhardt
 [Lectiones panegyricae](https://catalog.hathitrust.org/Record/011601054) (1867)
@@ -167,6 +167,9 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies de Sénèque (1478–1878)_
 
 ## Soph.
+
+[H. Estienne (1568)](https://www.google.com/books/edition/Sophokleous_hai_hepta_trago_%CC%84diai_Sopho/JgD-aMSiDoQC?hl=en)
+
 ### OT
 
 [Burton (1758)](https://archive.org/details/bim_eighteenth-century_selections-pentalogia_sophocles_1758/)
