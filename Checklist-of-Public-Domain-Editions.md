@@ -63,6 +63,10 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 ## Haupt
 [_In L. Annaei Senecae scripta philosophica_](https://www.google.com/books/edition/Index_lectionum_quae_auspiciis_Regis_Aug/VolPAAAAcAAJ?hl=en&gl=US) (1866)
 
+## Heath
+
+[Notae sive lectiones ad tragicorum graecorum veterum](https://www.google.com/books/edition/Notae_sive_lectiones_ad_Tragicorum_graec/5Hz_pdQgblIC?hl=en) (1762)
+
 ## Heerwagen
 [On Alschefski](https://books.google.com/books?id=u4oFAAAAQAAJ&vq=36&pg=RA1-PA35#v=onepage&q&f=false)
 
