@@ -35,6 +35,10 @@
 
 > _Gymn.-Programm Frankfurt/Main 1863_ in Wellesley
 
+## Dawes
+
+[_Miscellanea critica in sectiones quinque dispertita_](https://www.google.com/books/edition/Miscellanea_critica_in_sectiones_quinque/zWJHAAAAYAAJ?hl=en) (1745)
+
 ## Dobree
 
 _Adversaria_ ([1831](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adversaria_Edente_Jac/5mEOp4CvWD0C?hl=en), [1833](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adversaria_Edente_Jac/hgF09BmseWYC?hl=en))
