@@ -130,6 +130,12 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 > _Diss. Jena 1855_ in Wellesley
 
+## Pervig. Ven.
+
+[Clementi (1928)](https://catalog.hathitrust.org/Record/001221206)
+
+> The first edition of this volume was prepared by me in Hongkong, where no classical library exists.
+
 ## Petersen
 [_Annotationum in C. Tacitum specimen_ primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en)
 
