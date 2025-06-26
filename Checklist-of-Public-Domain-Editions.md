@@ -182,6 +182,10 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 
 [H. Estienne (1568)](https://www.google.com/books/edition/Sophokleous_hai_hepta_trago_%CC%84diai_Sopho/JgD-aMSiDoQC?hl=en)
 
+### OC
+
+Reisig: [text](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/mX7s246lBacC?hl=en) (1820), [commentary](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/4DyDhsAGoP4C?hl=en&gl=US) (1822), [enarratio](https://www.google.com/books/edition/Caroli_Reisigii_Thuringi_Commentarii_in/I0o-AAAAcAAJ?hl=en&gl=US) (1823)
+
 ### OT
 
 [Burton (1758)](https://archive.org/details/bim_eighteenth-century_selections-pentalogia_sophocles_1758/)
