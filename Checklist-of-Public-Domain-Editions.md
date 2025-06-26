@@ -39,6 +39,8 @@
 
 [_Miscellanea critica in sectiones quinque dispertita_](https://www.google.com/books/edition/Miscellanea_critica_in_sectiones_quinque/zWJHAAAAYAAJ?hl=en) (1745)
 
+[_Miscellanea critica_ iterum edita](https://www.google.com/books/edition/Ricardi_Dawes_Miscellanea_critica/tx0UAAAAQAAJ?hl=en) (1781)
+
 ## Dobree
 
 _Adversaria_ ([1831](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adversaria_Edente_Jac/5mEOp4CvWD0C?hl=en), [1833](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adversaria_Edente_Jac/hgF09BmseWYC?hl=en))
