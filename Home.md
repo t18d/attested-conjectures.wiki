@@ -12,14 +12,14 @@ The schema was designed to harmonise with that used in the [Amsterdam Database o
 &nbsp;  
 Navigate to documentation:
 
-* [Notes to Contributors](https://t18d.github.io/attested-conjectures/contributing/)
-* [Coniecerat, sicut coni., suo Marte](https://t18d.github.io/attested-conjectures/coniecerat/)
-* [Pasquali’s Twelve Commandments](https://t18d.github.io/attested-conjectures/decalogo/)
-* [Extra‐stemmatic Readings](https://t18d.github.io/attested-conjectures/extra-stemmatic/)
-* [On ‘Confirmed Conjectures’](https://t18d.github.io/attested-conjectures/hine/) (Hine)
-* [Des noms latins](https://t18d.github.io/attested-conjectures/des-noms-latins/)
-* [Tools of the Trade](https://t18d.github.io/attested-conjectures/tools/)
-* [Classical Abbreviations](https://t18d.github.io/attested-conjectures/abbreviations/)
-* [Checklist of Public Domain Editions](https://github.com/t18d/attested-conjectures/wiki/Checklist-of-Public-Domain-Editions) (WIP)
+- [Notes to Contributors](https://t18d.github.io/attested-conjectures/contributing/)
+- [Coniecerat, sicut coni., suo Marte](https://t18d.github.io/attested-conjectures/coniecerat/)
+- [Extra‐stemmatic Readings](https://t18d.github.io/attested-conjectures/extra-stemmatic/)
+- [Des noms latins](https://t18d.github.io/attested-conjectures/des-noms-latins/)
+- [Tools of the Trade](https://t18d.github.io/attested-conjectures/tools/)
+- [Classical Abbreviations](https://t18d.github.io/attested-conjectures/abbreviations/)
+- [Checklist of Public Domain Editions](https://github.com/t18d/attested-conjectures/wiki/Checklist-of-Public-Domain-Editions) (WIP)
+- [On ‘Confirmed Conjectures’](https://t18d.github.io/attested-conjectures/hine/) (Hine)
+- [Twelve Commandments](https://t18d.github.io/attested-conjectures/decalogo/) (Pasquali)
 
 See side bar for draft pages.
