@@ -210,6 +210,8 @@ Reisig: [text](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/
 
 [Wolff (1870)](https://www.google.com/books/edition/Sophokles_K%C3%B6nig_Oidipus/3vgmxQMnsqMC?hl=en)
 
+[Schmidt (1871)](https://www.google.com/books/edition/Oedipus_Tyrannus/DoRBAQAAMAAJ?hl=en)
+
 [Kennedy (1885)](https://www.google.com/books/edition/The_Oedipus_Tyrannus_of_Sophocles/ckNgAAAAMAAJ?hl=en&gl=US)
 
 ### Phil.
