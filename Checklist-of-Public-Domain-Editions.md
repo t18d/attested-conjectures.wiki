@@ -150,6 +150,8 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 ## Pi.
 
+[Schmid (1616)](https://archive.org/details/pindarouperiodos00pind)
+
 Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC?hl=en), [1798](https://www.google.com/books/edition/Pindari_Carmina_cum_lectionis_varietate/0V026dqoRA8C?hl=en), [1817](https://www.google.com/books/edition/Carmina/mwFDAQAAMAAJ?hl=en))
 
 [Ty. Mommsen (1866)](https://archive.org/details/bub_gb_bCMPVAxwVRYC)
