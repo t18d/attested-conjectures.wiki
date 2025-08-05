@@ -206,6 +206,8 @@ Reisig: [text](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/
 
 [Erfurdt (1811)](https://books.google.com/books/about/Sophoclis_Oedipvs_rex.html?id=mmtFAAAAMAAJ)
 
+[Bergk (1858)](https://www.google.com/books/edition/Sophoclis_Tragoediae_Edidit_Theodorus_Be/XbFcAAAAcAAJ?hl=en)
+
 [Blaydes (1859)](https://www.google.com/books/edition/Sophocles_Birth_and_life_Oedipus_Tyrannu/-sENAAAAYAAJ?hl=en)
 
 [Wolff (1870)](https://www.google.com/books/edition/Sophokles_K%C3%B6nig_Oidipus/3vgmxQMnsqMC?hl=en)
