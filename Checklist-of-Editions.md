@@ -164,6 +164,10 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC?
 
 [_Variarum lectionum liber ad Ciceronis orationes pertinens_](https://catalog.hathitrust.org/Record/009786878)
 
+## Reiske
+
+[Animadversiones ad Sophoclem](https://www.google.com/books/edition/Animadversiones_ad_Sophoclem/FNO-Mt1Ze9EC?hl=en) (1753)
+
 ## Richter
 
 [Bemerkungen und Verbesserungen zu einigen Reden des Cicero](https://books.google.com/books?id=05ZBAAAAYAAJ&pg=PA1#v=onepage&q=confirmatam&f=false) (1861)
