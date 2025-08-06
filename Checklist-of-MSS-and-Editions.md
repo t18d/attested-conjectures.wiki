@@ -192,6 +192,10 @@ Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies
 
 ## Soph.
 
+Laur. conv. soppr. 152
+
+> This ms. once was in the Badia Fiorentina with old numbers 91, and then 2725.… The mss. of the Badia Fiorentina were transferred to the Laurentian Library in 1809. (Turyn)
+
 [Turnebus (1553)](https://www.google.com/books/edition/Sophokleus_Trag%C5%8Ddiai/BAeZFJK-_14C?hl=en)
 
 [H. Estienne (1568)](https://www.google.com/books/edition/Sophokleous_hai_hepta_trago_%CC%84diai_Sopho/JgD-aMSiDoQC?hl=en)
