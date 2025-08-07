@@ -241,6 +241,10 @@ Reisig: [text](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/
 
 [Petavius (1613)](https://www.google.com/books/edition/Themistii_Euphradae_Orationes_XVI_Graece/QYDbeydY4okC?hl=en)
 
+## Thiersch, Bernhardt
+
+[Scholae Tremonienses](https://www.google.com/books/edition/Scholae_Tremonienses/tVTaRl0SJHgC?hl=en) (1841)
+
 ## Varro
 [Satires Ménippées. 12. Sexagessis -Testamentum](https://www.persee.fr/doc/efr_0000-0000_1998_edc_9_12) (Cèbe)
 
