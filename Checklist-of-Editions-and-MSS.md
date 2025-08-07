@@ -5,8 +5,13 @@
 
 > _Gymn.-Programm Berlin 1892_ in Wellesley
 
-## Arndt
-[_Emendationes Epicureae_](https://catalog.hathitrust.org/Record/009467706)
+## Arndt, C. F. G.
+
+[Quaestiones criticae de quibusdam Sophoclis locis](https://www.google.com/books/edition/Quaestiones_criticae_de_quibusdam_Sophoc/T5RAAAAAcAAJ) (1844)
+
+## Arndt, Walter
+
+[_Emendationes Epicureae_](https://catalog.hathitrust.org/Record/009467706) (1913)
 
 ## Ath.
 [Casaubon–Kaibel synoptic Athenaeus](https://www.digitalathenaeus.org/tools/Casaubon-Kaibel_converter/)
