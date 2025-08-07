@@ -215,6 +215,8 @@ Laur. conv. soppr. 152
 
 [Wunder (1836)](https://www.google.com/books/edition/Sophoclis_Tragoediae_sect_1_Electra_Ed_1/TNATAAAAYAAJ?hl=en)
 
+[Blaydes (1873)](https://www.google.com/books/edition/The_Electra_of_Sophocles_critically_revi/PepZAAAAcAAJ)
+
 ### OC
 
 Reisig: [text](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/mX7s246lBacC?hl=en) (1820), [commentary](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/4DyDhsAGoP4C?hl=en&gl=US) (1822), [enarratio](https://www.google.com/books/edition/Caroli_Reisigii_Thuringi_Commentarii_in/I0o-AAAAcAAJ?hl=en&gl=US) (1823)
