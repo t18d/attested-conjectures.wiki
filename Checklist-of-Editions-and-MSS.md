@@ -58,6 +58,8 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 ## Estienne, H.
 
+[_Poetae Graeci principes heroici carminis & alii nonnulli_](https://www.google.com/books/edition/Poetae_Graeci_Principes_heroici_carminis/Y3ZeAAAAcAAJ?hl=en) (1566)
+
 [_Annotationes in Sophoclem et Euripidem_](https://www.google.com/books/edition/Annotationes_in_Sophoclem_et_Euripidem/l_XJ39qU7CYC?hl=en) (1568)
 
 ## Eyssenhardt
@@ -184,7 +186,7 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC?
 
 ## Ruhnken
 
-[Epistola critica I. in Homeridarum Hymnos et Hesiodum](https://www.google.com/books/edition/Epistola_critica_I_in_Homeridarum_Hymnos/MjBnAAAAcAAJ) (1781/2)
+[_Epistola critica_ I. in Homeridarum Hymnos et Hesiodum](https://www.google.com/books/edition/Epistola_critica_I_in_Homeridarum_Hymnos/MjBnAAAAcAAJ) (1781/2)
 
 ## Rutherford
 
