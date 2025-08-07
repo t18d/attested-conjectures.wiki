@@ -182,6 +182,10 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC?
 ## Rothmaler
 [Emendationum Ovidianarum specimen](https://digital.ub.uni-duesseldorf.de/ulbdsp/periodical/pageview/6622515)
 
+## Ruhnken
+
+[Epistola critica I. in Homeridarum Hymnos et Hesiodum](https://www.google.com/books/edition/Epistola_critica_I_in_Homeridarum_Hymnos/MjBnAAAAcAAJ) (1781/2)
+
 ## Rutherford
 
 [_Scholia Aristophanica_ (+ _A Chapter in the History of Annotation_)](https://catalog.hathitrust.org/Record/012240113) (1896–1905)
