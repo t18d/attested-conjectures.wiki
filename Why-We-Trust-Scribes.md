@@ -1,0 +1,3 @@
+We have taken the view that copies made before <em>c.</em>1300 are more likely to remain unaffected by theoperations of Byzantine scholars (Lloyd-Jones/Wilson 1990)
+
+The redating of K to the twelfth century makes it more likely that any given unique reading reflects ancient tradition rather than Byzantine conjecture, as deliberate emendation is less common in manuscripts of this date compared with those from later periods. (Finglass 2008)
