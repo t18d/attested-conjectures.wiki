@@ -1,3 +1,5 @@
+\* MSS are mentioned only when there was a shelfmark change.
+
 ## Andresen
 [De codicibus Mediceis Annalium Taciti](https://archive.org/details/decodicibusmedic00andruoft/)
 
