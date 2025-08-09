@@ -13,6 +13,10 @@
 
 [_Emendationes Epicureae_](https://catalog.hathitrust.org/Record/009467706) (1913)
 
+## _Atene e Roma_
+
+[back issues](https://onlinebooks.library.upenn.edu/webbin/serial?id=ateneroma)
+
 ## Ath.
 [Casaubon–Kaibel synoptic Athenaeus](https://www.digitalathenaeus.org/tools/Casaubon-Kaibel_converter/)
 
@@ -261,6 +265,11 @@ Reisig: [text](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/
 ## Thiersch, Bernhardt
 
 [Scholae Tremonienses](https://www.google.com/books/edition/Scholae_Tremonienses/tVTaRl0SJHgC?hl=en) (1841)
+
+## Timpanaro
+[bibliography](https://sebastianotimpanaro.wordpress.com/)
+
+[Un nuovo commento all’_Hercules Furens_ di Seneca nel quadro della critica recente](https://www.aicc-nazionale.com/app/download/27030010/Atene+e+Roma_n.3-4_1981.pdf) (1981)
 
 ## Varro
 [Satires Ménippées. 12. Sexagessis -Testamentum](https://www.persee.fr/doc/efr_0000-0000_1998_edc_9_12) (Cèbe)
