@@ -35,6 +35,8 @@
 
 [Notes on the Odyssey](https://hdl.handle.net/2027/mdp.39015039331114?urlappend=%3Bseq=36%3Bownerid=9007199255361549-38)
 
+[Bentleys Emendationen zu Senecas Tragödien](https://books.google.com/books?id=S5Z1VytAwNwC&pg=PA481) (1882)
+
 ## Cic.
 
 [Lambinus (1565–66)](https://catalog.hathitrust.org/Record/100220625)
