@@ -37,6 +37,8 @@
 
 [Ernesti (1774)](https://catalog.hathitrust.org/Record/008691982)
 
+_Onomasticon Tullianum_, [i (1836)](https://www.google.com/books/edition/Onomasticon_Tullianum_continens_M_Tullii/LfM9AAAAcAAJ)
+
 ## Classen
 [Joannis Classeni symbolarum criticarum: particula altera](https://hdl.handle.net/2027/uiuo.ark:/13960/t6zw33k7g)
 
