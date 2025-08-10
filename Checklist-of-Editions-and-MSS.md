@@ -78,6 +78,11 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 ## Eyssenhardt
 [Lectiones panegyricae](https://catalog.hathitrust.org/Record/011601054) (1867)
 
+## Frontin.
+### aq.
+
+[Krohn (1922)](https://www.google.com/books/edition/De_aquaeductu_urbis_Romae_commentarius/onMIAQAAMAAJ?hl=en)
+
 ## Halbertsma
 
 [Tjallingi Halbertsmae _adversaria critica_](https://www.google.com/books/edition/Tjallingi_Halbertsmae_adversaria_critica/7TDb93tDdLkC?hl=en) (1896)
