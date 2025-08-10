@@ -5,6 +5,11 @@
 
 > _Gymn.-Programm Berlin 1892_ in Wellesley
 
+## Arist.
+### HA
+
+[Aubert and Wimmer (1868](https://www.google.com/books/edition/Aristoteles_Thierkunde/-sgQfXheyA4C)
+
 ## Arndt, C. F. G.
 
 [Quaestiones criticae de quibusdam Sophoclis locis](https://www.google.com/books/edition/Quaestiones_criticae_de_quibusdam_Sophoc/T5RAAAAAcAAJ) (1844)
