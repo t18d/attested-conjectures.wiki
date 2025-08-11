@@ -61,6 +61,10 @@ _Onomasticon Tullianum_, [i (1836)](https://www.google.com/books/edition/Onomast
 
 [_Miscellanea critica_ iterum edita](https://www.google.com/books/edition/Ricardi_Dawes_Miscellanea_critica/tx0UAAAAQAAJ?hl=en) (1781)
 
+## Del Río, Martín
+
+[_Syntagma tragoediae Latinae_](https://www.google.com/books/edition/Martini_Antonii_Delrii_ex_Societate_Iesu/YeTyMKX9RwkC) (1593–4)
+
 ## Dobree
 
 _Adversaria_ ([1831](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adversaria_Edente_Jac/5mEOp4CvWD0C?hl=en), [1833](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adversaria_Edente_Jac/hgF09BmseWYC?hl=en))
@@ -156,6 +160,12 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 [Emendationes historiarum Taciti](https://www.google.com/books/edition/Emendationes_historiarum_Taciti/6CwUAAAAQAAJ?hl=en)
 
 > _Diss. Jena 1855_ in Wellesley
+
+## Octavia
+
+[Del Río (1576)](https://www.google.com/books/edition/In_Senecae_Tragoedias_X_commentarii_Mart/v0g8AAAAcAAJ)
+
+[Del Río (1594)](https://www.google.com/books/edition/Martini_Antonii_Delrii_ex_Societate_Iesu/wsNDxpxqZNgC) = Del Río (1593–4), iii
 
 ## Pervig. Ven.
 
