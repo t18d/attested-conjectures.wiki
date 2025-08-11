@@ -171,7 +171,7 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 [Heinsius (1652)](https://www.google.com/books/edition/Operum_P_Ovidii_Nasonis_editio_nova/Go6vHCUgh-kC)
 
-Heinsius (1658–61): i ([text+notes](https://www.google.com/books/edition/Operum_P_Ovidii_Nasonis_editio_nova/io8DXK4SBOUC)), ii ([text](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/_WteAAAAcAAJ), [notes](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/FWxeAAAAcAAJ)), iii ([text](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/82teAAAAcAAJ), [notes](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/JGxeAAAAcAAJ))
+Heinsius (1658–61): i ([text+notes](https://www.google.com/books/edition/Operum_P_Ovidii_Nasonis_editio_nova/io8DXK4SBOUC)), ii ([text](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/_WteAAAAcAAJ), [notes](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/FWxeAAAAcAAJ)), iii ([text](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/82teAAAAcAAJ), [notes](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/JGxeAAAAcAAJ)), [notes 3 in 1](https://catalog.hathitrust.org/Record/008923356)
 
 ## Pervig. Ven.
 
