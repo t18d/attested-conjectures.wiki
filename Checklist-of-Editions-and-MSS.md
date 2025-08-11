@@ -167,6 +167,12 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 [Del Río (1594)](https://www.google.com/books/edition/Martini_Antonii_Delrii_ex_Societate_Iesu/wsNDxpxqZNgC) = Del Río (1593–4), iii
 
+## Ov.
+
+[Heinsius (1652)](https://www.google.com/books/edition/Operum_P_Ovidii_Nasonis_editio_nova/Go6vHCUgh-kC)
+
+[Heinsius (1658)](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/f2teAAAAcAAJ)
+
 ## Pervig. Ven.
 
 [Clementi (1928)](https://catalog.hathitrust.org/Record/001221206)
