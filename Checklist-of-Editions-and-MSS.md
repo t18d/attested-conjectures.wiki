@@ -8,7 +8,7 @@
 ## Arist.
 ### HA
 
-[Aubert and Wimmer (1868](https://www.google.com/books/edition/Aristoteles_Thierkunde/-sgQfXheyA4C)
+[Aubert and Wimmer (1868)](https://www.google.com/books/edition/Aristoteles_Thierkunde/-sgQfXheyA4C)
 
 ## Arndt, C. F. G.
 
