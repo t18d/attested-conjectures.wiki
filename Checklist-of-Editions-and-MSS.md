@@ -175,6 +175,8 @@ _Adversaria critica ad scriptores Graecos et Latinos_ ([1871](https://www.google
 
 Heinsius (1658–61): i ([text+notes](https://www.google.com/books/edition/Operum_P_Ovidii_Nasonis_editio_nova/io8DXK4SBOUC)), ii ([text](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/_WteAAAAcAAJ), [notes](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/FWxeAAAAcAAJ)), iii ([text](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/82teAAAAcAAJ), [notes](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/JGxeAAAAcAAJ)), [notes 3 in 1](https://catalog.hathitrust.org/Record/008923356)
 
+Ehwald: [i (1888)](https://www.google.com/books/edition/P_Ovidius_Naso/boQ1AQAAMAAJ)
+
 ## Pervig. Ven.
 
 [Clementi (1928)](https://catalog.hathitrust.org/Record/001221206)
