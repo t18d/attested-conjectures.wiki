@@ -82,6 +82,10 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 ## Eyssenhardt
 [Lectiones panegyricae](https://catalog.hathitrust.org/Record/011601054) (1867)
 
+## Foss
+
+[De loco in quo Prometheus apud Aeschylum vinctus sit](https://www.google.com/books/edition/De_loco_in_quo_Prometheus_apud_Aeschylum/0hE-AAAAcAAJ) (1862)
+
 ## Frontin.
 ### aq.
 
@@ -174,6 +178,8 @@ _Adversaria critica ad scriptores Graecos et Latinos_ ([1871](https://www.google
 [Heinsius (1652)](https://www.google.com/books/edition/Operum_P_Ovidii_Nasonis_editio_nova/Go6vHCUgh-kC)
 
 Heinsius (1658–61): i ([text+notes](https://www.google.com/books/edition/Operum_P_Ovidii_Nasonis_editio_nova/io8DXK4SBOUC)), ii ([text](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/_WteAAAAcAAJ), [notes](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/FWxeAAAAcAAJ)), iii ([text](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/82teAAAAcAAJ), [notes](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/JGxeAAAAcAAJ)), [notes 3 in 1](https://catalog.hathitrust.org/Record/008923356)
+
+> First look at Heinsius (1658–61) to eliminate _ex cod._ readings, and then see what’s printed in Heinsius (1652) to determine when a conjecture first made it into print.
 
 Ehwald: [i (1888)](https://www.google.com/books/edition/P_Ovidius_Naso/boQ1AQAAMAAJ)
 
