@@ -91,6 +91,10 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 [Krohn (1922)](https://www.google.com/books/edition/De_aquaeductu_urbis_Romae_commentarius/onMIAQAAMAAJ?hl=en)
 
+## Gildersleeve
+
+[Gildersleeve–Lodge (1894)](https://www.google.com/books/edition/Gildersleeve_s_Latin_Grammar/X8U2HP-49OYC)
+
 ## Halbertsma
 
 [Tjallingi Halbertsmae _adversaria critica_](https://www.google.com/books/edition/Tjallingi_Halbertsmae_adversaria_critica/7TDb93tDdLkC?hl=en) (1896)
@@ -184,6 +188,8 @@ Heinsius (1658–61): i ([text+notes](https://www.google.com/books/edition/Operu
 > First look at Heinsius (1658–61) to eliminate _ex cod._ readings, and then see what’s printed in Heinsius (1652) to determine when a conjecture first made it into print.
 
 Ehwald: [i (1888)](https://www.google.com/books/edition/P_Ovidius_Naso/boQ1AQAAMAAJ)
+
+[Lewis May (1930)](https://archive.org/details/dli.ministry.16521/)
 
 ### epist.
 
