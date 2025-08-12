@@ -57,9 +57,9 @@ _Onomasticon Tullianum_, [i (1836)](https://www.google.com/books/edition/Onomast
 
 ## Dawes
 
-[_Miscellanea critica in sectiones quinque dispertita_](https://www.google.com/books/edition/Miscellanea_critica_in_sectiones_quinque/zWJHAAAAYAAJ?hl=en) (1745)
+[_Miscellanea critica in sectiones quinque dispertita_](https://www.google.com/books/edition/Miscellanea_critica_in_sectiones_quinque/zWJHAAAAYAAJ) (1745)
 
-[_Miscellanea critica_ iterum edita](https://www.google.com/books/edition/Ricardi_Dawes_Miscellanea_critica/tx0UAAAAQAAJ?hl=en) (1781)
+[_Miscellanea critica_ iterum edita](https://www.google.com/books/edition/Ricardi_Dawes_Miscellanea_critica/tx0UAAAAQAAJ) (1781)
 
 ## Del Río, Martín
 
@@ -67,17 +67,17 @@ _Onomasticon Tullianum_, [i (1836)](https://www.google.com/books/edition/Onomast
 
 ## Dobree
 
-_Adversaria_ ([1831](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adversaria_Edente_Jac/5mEOp4CvWD0C?hl=en), [1833](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adversaria_Edente_Jac/hgF09BmseWYC?hl=en))
+_Adversaria_ ([1831](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adversaria_Edente_Jac/5mEOp4CvWD0C), [1833](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adversaria_Edente_Jac/hgF09BmseWYC))
 
 ## D’Orville
 
-_Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.com/books/edition/Animadversiones_in_Charitonis_Aphrodisie/B041_pmo9EIC?hl=en), [1783](https://www.google.com/books/edition/Charitonis_Aphrodisiensis_De_Chaerea_Et/DyhUAAAAcAAJ?hl=en))
+_Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.com/books/edition/Animadversiones_in_Charitonis_Aphrodisie/B041_pmo9EIC), [1783](https://www.google.com/books/edition/Charitonis_Aphrodisiensis_De_Chaerea_Et/DyhUAAAAcAAJ))
 
 ## Estienne, H.
 
-[_Poetae Graeci principes heroici carminis & alii nonnulli_](https://www.google.com/books/edition/Poetae_Graeci_Principes_heroici_carminis/Y3ZeAAAAcAAJ?hl=en) (1566)
+[_Poetae Graeci principes heroici carminis & alii nonnulli_](https://www.google.com/books/edition/Poetae_Graeci_Principes_heroici_carminis/Y3ZeAAAAcAAJ) (1566)
 
-[_Annotationes in Sophoclem et Euripidem_](https://www.google.com/books/edition/Annotationes_in_Sophoclem_et_Euripidem/l_XJ39qU7CYC?hl=en) (1568)
+[_Annotationes in Sophoclem et Euripidem_](https://www.google.com/books/edition/Annotationes_in_Sophoclem_et_Euripidem/l_XJ39qU7CYC) (1568)
 
 ## Eyssenhardt
 [Lectiones panegyricae](https://catalog.hathitrust.org/Record/011601054) (1867)
@@ -89,7 +89,7 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 ## Frontin.
 ### aq.
 
-[Krohn (1922)](https://www.google.com/books/edition/De_aquaeductu_urbis_Romae_commentarius/onMIAQAAMAAJ?hl=en)
+[Krohn (1922)](https://www.google.com/books/edition/De_aquaeductu_urbis_Romae_commentarius/onMIAQAAMAAJ)
 
 ## Gildersleeve
 
@@ -97,24 +97,24 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 ## Halbertsma
 
-[Tjallingi Halbertsmae _adversaria critica_](https://www.google.com/books/edition/Tjallingi_Halbertsmae_adversaria_critica/7TDb93tDdLkC?hl=en) (1896)
+[Tjallingi Halbertsmae _adversaria critica_](https://www.google.com/books/edition/Tjallingi_Halbertsmae_adversaria_critica/7TDb93tDdLkC) (1896)
 
 ## Haupt
-[_In L. Annaei Senecae scripta philosophica_](https://www.google.com/books/edition/Index_lectionum_quae_auspiciis_Regis_Aug/VolPAAAAcAAJ?hl=en&gl=US) (1866)
+[_In L. Annaei Senecae scripta philosophica_](https://www.google.com/books/edition/Index_lectionum_quae_auspiciis_Regis_Aug/VolPAAAAcAAJ) (1866)
 
 ## Heath
 
-[Notae sive lectiones ad tragicorum graecorum veterum](https://www.google.com/books/edition/Notae_sive_lectiones_ad_Tragicorum_graec/5Hz_pdQgblIC?hl=en) (1762)
+[Notae sive lectiones ad tragicorum graecorum veterum](https://www.google.com/books/edition/Notae_sive_lectiones_ad_Tragicorum_graec/5Hz_pdQgblIC) (1762)
 
 ## Heerwagen
 [On Alschefski](https://books.google.com/books?id=u4oFAAAAQAAJ&vq=36&pg=RA1-PA35#v=onepage&q&f=false)
 
 ## Heimsoeth
 
-[_Kritische Studien zu den griechischen Tragikern_, i: _Eine nothwendige Ergänzung der kritischen Methode_](https://www.google.com/books/edition/Kritische_Studien_zu_der_Griechischen_Tr/f_L_SSoE_WoC?hl=en) (1865)
+[_Kritische Studien zu den griechischen Tragikern_, i: _Eine nothwendige Ergänzung der kritischen Methode_](https://www.google.com/books/edition/Kritische_Studien_zu_der_Griechischen_Tr/f_L_SSoE_WoC) (1865)
 
 ## Jacob
-[Observationes ad Taciti annales criticae: particula altera](https://www.google.com/books/edition/Einladungsschrift_zu_den_öffentlichen_P/qqBAAAAAcAAJ?hl=en)
+[Observationes ad Taciti annales criticae: particula altera](https://www.google.com/books/edition/Einladungsschrift_zu_den_öffentlichen_P/qqBAAAAAcAAJ)
 
 > _Gymn.-Programm Lübeck 1842_ in Wellesley
 
@@ -147,9 +147,9 @@ _Adversaria critica ad scriptores Graecos et Latinos_ ([1871](https://www.google
 
 ## Maxim.
 
-[Withof (1741)](https://www.google.com/books/edition/J_H_W_Enc%C3%A6nia_critica_sive_Lucanus_Avia/7_WmRDxdM5MC?hl=en)
+[Withof (1741)](https://www.google.com/books/edition/J_H_W_Enc%C3%A6nia_critica_sive_Lucanus_Avia/7_WmRDxdM5MC)
 
-[Prada (1919)](https://www.google.com/books/edition/Elegiae/hK1AAQAAMAAJ?hl=en)
+[Prada (1919)](https://www.google.com/books/edition/Elegiae/hK1AAQAAMAAJ)
 
 ## Meyer
 [Ein Nachtrag zu den Ausgaben des Publilius](https://books.google.com/books?id=5UfpYRE5E4wC&lpg=PA13&ots=1DxMxBCYtF&dq=fr%C3%B6hlich%20%22esse%20oportet%20aut%20supplicem%22&pg=PA1#v=onepage&q&f=false) (1872)
@@ -167,7 +167,7 @@ _Adversaria critica ad scriptores Graecos et Latinos_ ([1871](https://www.google
 [_Mélanges gréco-romains_, 6 vols](https://catalog.hathitrust.org/Record/008697220)
 
 ## Nipperdey
-[Emendationes historiarum Taciti](https://www.google.com/books/edition/Emendationes_historiarum_Taciti/6CwUAAAAQAAJ?hl=en)
+[Emendationes historiarum Taciti](https://www.google.com/books/edition/Emendationes_historiarum_Taciti/6CwUAAAAQAAJ)
 
 > _Diss. Jena 1855_ in Wellesley
 
@@ -204,7 +204,7 @@ Ehwald: [i (1888)](https://www.google.com/books/edition/P_Ovidius_Naso/boQ1AQAAM
 > The first edition of this volume was prepared by me in Hongkong, where no classical library exists.
 
 ## Petersen
-[_Annotationum in C. Tacitum specimen_ primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC?hl=en)
+[_Annotationum in C. Tacitum specimen_ primum + alterum](https://www.google.com/books/edition/Annotationum_in_C_Tacitum_specimen_primu/w0RaNbGG_DgC)
 
 > _Gymn.-Programm ~~Coblenz~~ Kreuznach 1835_ in Wellesley
 
@@ -219,13 +219,13 @@ Ehwald: [i (1888)](https://www.google.com/books/edition/P_Ovidius_Naso/boQ1AQAAM
 
 [Schmidt (1616)](https://archive.org/details/pindarouperiodos00pind)
 
-Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC?hl=en), [1798](https://www.google.com/books/edition/Pindari_Carmina_cum_lectionis_varietate/0V026dqoRA8C?hl=en), [1817](https://www.google.com/books/edition/Carmina/mwFDAQAAMAAJ?hl=en))
+Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC), [1798](https://www.google.com/books/edition/Pindari_Carmina_cum_lectionis_varietate/0V026dqoRA8C), [1817](https://www.google.com/books/edition/Carmina/mwFDAQAAMAAJ))
 
 [Ty. Mommsen (1866)](https://archive.org/details/bub_gb_bCMPVAxwVRYC)
 
 ## Purgold
 
-[_Observationes criticae in Sophoclem, Euripidem, Anthologiam Graecam et Ciceronem_](https://www.google.com/books/edition/Observationes_criticae_in_Sophoclem_Euri/vzi-VOvtDA0C?hl=en) (1802)
+[_Observationes criticae in Sophoclem, Euripidem, Anthologiam Graecam et Ciceronem_](https://www.google.com/books/edition/Observationes_criticae_in_Sophoclem_Euri/vzi-VOvtDA0C) (1802)
 
 ## Rau
 
@@ -233,7 +233,7 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC?
 
 ## Reiske
 
-[Animadversiones ad Sophoclem](https://www.google.com/books/edition/Animadversiones_ad_Sophoclem/FNO-Mt1Ze9EC?hl=en) (1753)
+[Animadversiones ad Sophoclem](https://www.google.com/books/edition/Animadversiones_ad_Sophoclem/FNO-Mt1Ze9EC) (1753)
 
 ## Richter
 
@@ -267,56 +267,56 @@ Laur. conv. soppr. 152
 
 > This ms. once was in the Badia Fiorentina with old numbers 91, and then 2725.… The mss. of the Badia Fiorentina were transferred to the Laurentian Library in 1809. (Turyn)
 
-[Turnebus (1553)](https://www.google.com/books/edition/Sophokleus_Trag%C5%8Ddiai/BAeZFJK-_14C?hl=en)
+[Turnebus (1553)](https://www.google.com/books/edition/Sophokleus_Trag%C5%8Ddiai/BAeZFJK-_14C)
 
-[H. Estienne (1568)](https://www.google.com/books/edition/Sophokleous_hai_hepta_trago_%CC%84diai_Sopho/JgD-aMSiDoQC?hl=en)
+[H. Estienne (1568)](https://www.google.com/books/edition/Sophokleous_hai_hepta_trago_%CC%84diai_Sopho/JgD-aMSiDoQC)
 
 [Musgrave (1800)](https://www.google.com/books/edition/Sophokleous_hai_hepta_trag%C5%8Didiai/SWBHAAAAYAAJ)
 
-[Bergk (1858)](https://www.google.com/books/edition/Sophoclis_Tragoediae_Edidit_Theodorus_Be/XbFcAAAAcAAJ?hl=en)
+[Bergk (1858)](https://www.google.com/books/edition/Sophoclis_Tragoediae_Edidit_Theodorus_Be/XbFcAAAAcAAJ)
 
 ### El.
 
-[Wunder (1836)](https://www.google.com/books/edition/Sophoclis_Tragoediae_sect_1_Electra_Ed_1/TNATAAAAYAAJ?hl=en)
+[Wunder (1836)](https://www.google.com/books/edition/Sophoclis_Tragoediae_sect_1_Electra_Ed_1/TNATAAAAYAAJ)
 
 [Blaydes (1873)](https://www.google.com/books/edition/The_Electra_of_Sophocles_critically_revi/PepZAAAAcAAJ)
 
 ### OC
 
-Reisig: [text](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/mX7s246lBacC?hl=en) (1820), [commentary](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/4DyDhsAGoP4C?hl=en&gl=US) (1822), [enarratio](https://www.google.com/books/edition/Caroli_Reisigii_Thuringi_Commentarii_in/I0o-AAAAcAAJ?hl=en&gl=US) (1823)
+Reisig: [text](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/mX7s246lBacC) (1820), [commentary](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/4DyDhsAGoP4C) (1822), [enarratio](https://www.google.com/books/edition/Caroli_Reisigii_Thuringi_Commentarii_in/I0o-AAAAcAAJ) (1823)
 
 ### OT
 
 [Burton (1758)](https://archive.org/details/bim_eighteenth-century_selections-pentalogia_sophocles_1758/)
 
-[Burton–Burgess (1779)](https://www.google.com/books/edition/Pentalogia_sive_Tragoediarum_graecarum_d/PNI8AAAAYAAJ?hl=en&gl=US)
+[Burton–Burgess (1779)](https://www.google.com/books/edition/Pentalogia_sive_Tragoediarum_graecarum_d/PNI8AAAAYAAJ)
 
-[Erfurdt (1809)](https://www.google.com/books/edition/Sophoclis_Tragodiae_septem_ac_deperditar/R6RHAAAAYAAJ?hl=en)
+[Erfurdt (1809)](https://www.google.com/books/edition/Sophoclis_Tragodiae_septem_ac_deperditar/R6RHAAAAYAAJ)
 
 [Erfurdt (1811)](https://books.google.com/books/about/Sophoclis_Oedipvs_rex.html?id=mmtFAAAAMAAJ)
 
-[Blaydes (1859)](https://www.google.com/books/edition/Sophocles_Birth_and_life_Oedipus_Tyrannu/-sENAAAAYAAJ?hl=en)
+[Blaydes (1859)](https://www.google.com/books/edition/Sophocles_Birth_and_life_Oedipus_Tyrannu/-sENAAAAYAAJ)
 
-[Wolff (1870)](https://www.google.com/books/edition/Sophokles_K%C3%B6nig_Oidipus/3vgmxQMnsqMC?hl=en)
+[Wolff (1870)](https://www.google.com/books/edition/Sophokles_K%C3%B6nig_Oidipus/3vgmxQMnsqMC)
 
-[Schmidt (1871)](https://www.google.com/books/edition/Oedipus_Tyrannus/DoRBAQAAMAAJ?hl=en)
+[Schmidt (1871)](https://www.google.com/books/edition/Oedipus_Tyrannus/DoRBAQAAMAAJ)
 
-[Kennedy (1885)](https://www.google.com/books/edition/The_Oedipus_Tyrannus_of_Sophocles/ckNgAAAAMAAJ?hl=en&gl=US)
+[Kennedy (1885)](https://www.google.com/books/edition/The_Oedipus_Tyrannus_of_Sophocles/ckNgAAAAMAAJ)
 
 ### Phil.
 
-[Blaydes (1870)](https://www.google.com/books/edition/The_Philoctetes_of_Sophocles/NmcIAQAAMAAJ?hl=en)
+[Blaydes (1870)](https://www.google.com/books/edition/The_Philoctetes_of_Sophocles/NmcIAQAAMAAJ)
 
 ## Sturel
-[_Jacques Amyot: traducteur des Vies parallèles de Plutarque_](https://www.google.com/books/edition/Jacques_Amyot_traducteur_des_Vies_parall/1JsKPFdikPIC?hl=en)
+[_Jacques Amyot: traducteur des Vies parallèles de Plutarque_](https://www.google.com/books/edition/Jacques_Amyot_traducteur_des_Vies_parall/1JsKPFdikPIC)
 
 ## Them.
 
-[Petavius (1613)](https://www.google.com/books/edition/Themistii_Euphradae_Orationes_XVI_Graece/QYDbeydY4okC?hl=en)
+[Petavius (1613)](https://www.google.com/books/edition/Themistii_Euphradae_Orationes_XVI_Graece/QYDbeydY4okC)
 
 ## Thiersch, Bernhardt
 
-[Scholae Tremonienses](https://www.google.com/books/edition/Scholae_Tremonienses/tVTaRl0SJHgC?hl=en) (1841)
+[Scholae Tremonienses](https://www.google.com/books/edition/Scholae_Tremonienses/tVTaRl0SJHgC) (1841)
 
 ## Timpanaro
 [bibliography](https://sebastianotimpanaro.wordpress.com/)
