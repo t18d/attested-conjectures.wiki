@@ -135,6 +135,8 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 > re Rab. Post.
 
+_Adversaria critica ad scriptores Graecos et Latinos_ ([1871](https://www.google.com/books/edition/Johan_Nicolai_Madvigii_adversaria_critic/KJGBmoRduMAC), [1873](https://www.google.com/books/edition/Johan_Nicolai_Madvigii_adversaria_critic/tTu9yu--6EEC), [1884](https://www.google.com/books/edition/_/qhoWAAAAYAAJ))
+
 ## Maxim.
 
 [Withof (1741)](https://www.google.com/books/edition/J_H_W_Enc%C3%A6nia_critica_sive_Lucanus_Avia/7_WmRDxdM5MC?hl=en)
