@@ -175,6 +175,8 @@ _Adversaria critica ad scriptores Graecos et Latinos_ ([1871](https://www.google
 
 ## Ov.
 
+[Marius (1518)](https://www.google.com/books/edition/P_Ovidii_Nasonis_Amorum_libri_tres_De_me/qzpoAAAAcAAJ)
+
 [Heinsius (1652)](https://www.google.com/books/edition/Operum_P_Ovidii_Nasonis_editio_nova/Go6vHCUgh-kC)
 
 Heinsius (1658–61): i ([text+notes](https://www.google.com/books/edition/Operum_P_Ovidii_Nasonis_editio_nova/io8DXK4SBOUC)), ii ([text](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/_WteAAAAcAAJ), [notes](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/FWxeAAAAcAAJ)), iii ([text](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/82teAAAAcAAJ), [notes](https://www.google.com/books/edition/Operum_ed_nova_Nicolaus_Heinsius_rec_ac/JGxeAAAAcAAJ)), [notes 3 in 1](https://catalog.hathitrust.org/Record/008923356)
