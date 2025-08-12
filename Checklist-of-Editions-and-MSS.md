@@ -189,6 +189,8 @@ Ehwald: [i (1888)](https://www.google.com/books/edition/P_Ovidius_Naso/boQ1AQAAM
 
 [Palmer (1874)](https://www.google.com/books/edition/P_Ovidii_Nasonis_Heroides_XIV_Edited_by/6ChyrkP-lQQC)
 
+[Palmer (1898)](https://www.google.com/books/edition/Heroides/4JWTI37spGoC)
+
 ## Pervig. Ven.
 
 [Clementi (1928)](https://catalog.hathitrust.org/Record/001221206)
