@@ -145,6 +145,10 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 _Adversaria critica ad scriptores Graecos et Latinos_ ([1871](https://www.google.com/books/edition/Johan_Nicolai_Madvigii_adversaria_critic/KJGBmoRduMAC), [1873](https://www.google.com/books/edition/Johan_Nicolai_Madvigii_adversaria_critic/tTu9yu--6EEC), [1884](https://www.google.com/books/edition/_/qhoWAAAAYAAJ))
 
+## Manil.
+
+Housman: [i (1903)](https://www.google.com/books/edition/M_Manilii_Astronomicon/78dEAQAAIAAJ), [ii (1912)](https://www.google.com/books/edition/M_Manilii_Astronomicon_liber_secundus_re/ZVRYAAAAYAAJ)
+
 ## Maxim.
 
 [Withof (1741)](https://www.google.com/books/edition/J_H_W_Enc%C3%A6nia_critica_sive_Lucanus_Avia/7_WmRDxdM5MC)
