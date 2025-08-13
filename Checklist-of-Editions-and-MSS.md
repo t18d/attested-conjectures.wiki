@@ -175,12 +175,6 @@ Housman: [i (1903)](https://www.google.com/books/edition/M_Manilii_Astronomicon/
 
 > _Diss. Jena 1855_ in Wellesley
 
-## Octavia
-
-[Del Río (1576)](https://www.google.com/books/edition/In_Senecae_Tragoedias_X_commentarii_Mart/v0g8AAAAcAAJ)
-
-[Del Río (1594)](https://www.google.com/books/edition/Martini_Antonii_Delrii_ex_Societate_Iesu/wsNDxpxqZNgC) = Del Río (1593–4), iii
-
 ## Ov.
 
 [Marius (1518)](https://www.google.com/books/edition/P_Ovidii_Nasonis_Amorum_libri_tres_De_me/qzpoAAAAcAAJ)
@@ -263,6 +257,10 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC)
 [Kritische und exegetische Bemerkungen zum König Oedipus](https://books.google.com/books?id=qa1IAAAAcAAJ&pg=PA1&hl=en&source=gb_mobile_search&sa=X&ved=2ahUKEwixxJmVwoyOAxUbADQIHRLvJMoQ6AF6BAgKEAM#v=onepage) (1864)
 
 ## Sen. fil.
+
+[Del Río (1576)](https://www.google.com/books/edition/In_Senecae_Tragoedias_X_commentarii_Mart/v0g8AAAAcAAJ)
+
+[Del Río (1594)](https://www.google.com/books/edition/Martini_Antonii_Delrii_ex_Societate_Iesu/wsNDxpxqZNgC) = Del Río (1593–4), iii
 
 [Farnaby (1613)](https://www.google.com/books/edition/L_et_M_Annaei_Senecae_atque_aliorum_trag/racUAAAAQAAJ)
 
