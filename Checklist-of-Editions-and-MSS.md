@@ -262,8 +262,11 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC)
 
 [Kritische und exegetische Bemerkungen zum König Oedipus](https://books.google.com/books?id=qa1IAAAAcAAJ&pg=PA1&hl=en&source=gb_mobile_search&sa=X&ved=2ahUKEwixxJmVwoyOAxUbADQIHRLvJMoQ6AF6BAgKEAM#v=onepage) (1864)
 
-## Sen.
-Cf. Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies de Sénèque (1478–1878)_
+## Sen. fil.
+
+[Gronovius (1661)](https://www.google.com/books/edition/L_Annaei_Senecae_Tragoediae/WCATAAAAQAAJ)
+
+See further Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies de Sénèque (1478–1878)_.
 
 ## Soph.
 
