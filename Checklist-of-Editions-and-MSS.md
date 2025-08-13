@@ -55,6 +55,10 @@ _Onomasticon Tullianum_, [i (1836)](https://www.google.com/books/edition/Onomast
 
 > _Gymn.-Programm Frankfurt/Main 1863_ in Wellesley
 
+## Cobet
+
+[_Novae lectiones_](https://www.google.com/books/edition/Novae_lectiones_quibus_continentur_obser/C54UAAAAYAAJ) (1858)
+
 ## Dawes
 
 [_Miscellanea critica in sectiones quinque dispertita_](https://www.google.com/books/edition/Miscellanea_critica_in_sectiones_quinque/zWJHAAAAYAAJ) (1745)
