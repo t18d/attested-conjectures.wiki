@@ -159,6 +159,10 @@ Housman: [i (1903)](https://www.google.com/books/edition/M_Manilii_Astronomicon/
 
 [Prada (1919)](https://www.google.com/books/edition/Elegiae/hK1AAQAAMAAJ)
 
+## Meineke
+
+FCG: [iii (1840)](https://www.google.com/books/edition/Fragmenta_Comicorum_Gr%C3%A6corum/Z_cpAAAAYAAJ)
+
 ## Meyer
 [Ein Nachtrag zu den Ausgaben des Publilius](https://books.google.com/books?id=5UfpYRE5E4wC&lpg=PA13&ots=1DxMxBCYtF&dq=fr%C3%B6hlich%20%22esse%20oportet%20aut%20supplicem%22&pg=PA1#v=onepage&q&f=false) (1872)
 
