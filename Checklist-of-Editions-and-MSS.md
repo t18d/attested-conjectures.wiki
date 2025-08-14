@@ -345,6 +345,8 @@ Reisig: [text](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/
 
 ## Verg.
 
+[Scaliger (1572)](https://www.google.com/books/edition/Publii_Virgilii_Maronis_Appendix_cum_sup/OUV17EAwFGAC)
+
 Heyne: [iv (1775)](https://www.google.com/books/edition/P_V_M_opera_including_the_minor_poems_at/q9NIGBJD5loC)
 
 Heyne–Wagner: [iv (1832)](https://www.google.com/books/edition/P_V_M_varietate_lectionis_et_perpetua_ad/Kr4YHMGyZIMC)
