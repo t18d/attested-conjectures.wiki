@@ -42,6 +42,18 @@
 
 [Bentleys Emendationen zu Senecas Tragödien](https://books.google.com/books?id=S5Z1VytAwNwC&pg=PA481) (1882)
 
+## Bergk
+
+[Commentationum criticarum specimen II](https://www.google.com/books/edition/_/CEEQiIoE9hsC) (1844)
+
+[Commentationum criticarum specimen III](https://www.google.com/books/edition/_/UCnN7E6YMl0C) (1845)
+
+[Commentationum criticarum specimen IV](https://www.google.com/books/edition/Commentationum_criticarum_specimen_II_VI/oGYHoBocnkIC) (1847)
+
+[Commentationum criticarum specimen V](https://www.google.com/books/edition/Commentationum_criticarum_specimen_II_VI/TZc1qKZ-gPsC) (1850)
+
+[Commentationum criticarum specimen VI](https://www.google.com/books/edition/Commentationum_criticarum_specimen_II_VI/PX_nAQJG_C0C) (1851)
+
 ## Cic.
 
 [Lambinus (1565–66)](https://catalog.hathitrust.org/Record/100220625)
