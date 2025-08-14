@@ -264,6 +264,10 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC)
 
 [Kritische und exegetische Bemerkungen zum König Oedipus](https://books.google.com/books?id=qa1IAAAAcAAJ&pg=PA1&hl=en&source=gb_mobile_search&sa=X&ved=2ahUKEwixxJmVwoyOAxUbADQIHRLvJMoQ6AF6BAgKEAM#v=onepage) (1864)
 
+## Schwab
+
+[_In Cirin carmen observationes_, i](https://www.google.com/books/edition/In_Cirin_carmen_observationes/Jr9SAAAAcAAJ) (1871)
+
 ## Sen. fil.
 
 [Del Río (1576)](https://www.google.com/books/edition/In_Senecae_Tragoedias_X_commentarii_Mart/v0g8AAAAcAAJ)
