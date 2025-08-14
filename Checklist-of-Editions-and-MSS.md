@@ -343,6 +343,12 @@ Reisig: [text](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/
 
 > all 13 volumes open-access
 
+## Verg.
+
+[Haupt (1858)](https://www.google.com/books/edition/P_Vergilius_Maro/DzB1q3yJ3kIC)
+
+[Haupt (1873)](https://www.google.com/books/edition/P_Vergilii_Marionis_Opera/RftZAAAAcAAJ)
+
 ## Weidner
 [_Kritische Beiträge zur Erklärung der Griechischen Tragiker_](https://hdl.handle.net/2027/coo.31924026460356)
 
