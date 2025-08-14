@@ -345,6 +345,10 @@ Reisig: [text](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/
 
 ## Verg.
 
+Heyne: [iv (1775)](https://www.google.com/books/edition/P_V_M_opera_including_the_minor_poems_at/q9NIGBJD5loC)
+
+Heyne–Wagner: [iv (1832)](https://www.google.com/books/edition/P_V_M_varietate_lectionis_et_perpetua_ad/Kr4YHMGyZIMC)
+
 [Haupt (1858)](https://www.google.com/books/edition/P_Vergilius_Maro/DzB1q3yJ3kIC)
 
 [Haupt (1873)](https://www.google.com/books/edition/P_Vergilii_Marionis_Opera/RftZAAAAcAAJ)
