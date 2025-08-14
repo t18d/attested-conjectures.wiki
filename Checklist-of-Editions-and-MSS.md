@@ -353,6 +353,8 @@ Heyne–Wagner: [iv (1832)](https://www.google.com/books/edition/P_V_M_varietate
 
 [Haupt (1858)](https://www.google.com/books/edition/P_Vergilius_Maro/DzB1q3yJ3kIC)
 
+Ribbeck: [iv (1868)](https://www.google.com/books/edition/P_Vergili_Maronis_opera/3PvJOQ-g51IC)
+
 [Haupt (1873)](https://www.google.com/books/edition/P_Vergilii_Marionis_Opera/RftZAAAAcAAJ)
 
 ## Weidner
