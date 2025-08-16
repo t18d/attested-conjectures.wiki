@@ -243,6 +243,10 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC)
 
 [Ty. Mommsen (1866)](https://archive.org/details/bub_gb_bCMPVAxwVRYC)
 
+## Pomponius
+
+[_Grammaticae compendium_](https://www.google.com/books/edition/Grammaticae_compendium/1WxIcnwNXPgC) (1484)
+
 ## Purgold
 
 [_Observationes criticae in Sophoclem, Euripidem, Anthologiam Graecam et Ciceronem_](https://www.google.com/books/edition/Observationes_criticae_in_Sophoclem_Euri/vzi-VOvtDA0C) (1802)
