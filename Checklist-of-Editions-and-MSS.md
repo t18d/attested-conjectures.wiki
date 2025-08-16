@@ -247,6 +247,8 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC)
 
 [_Grammaticae compendium_](https://www.google.com/books/edition/Grammaticae_compendium/1WxIcnwNXPgC) (1484)
 
+See further Keith Percival, ‘[Pomponio Leto's Grammatical Writings](http://www.repertoriumpomponianum.it/themata/grammatical_writings.htm)’, Repertorium Pomponianum.
+
 ## Purgold
 
 [_Observationes criticae in Sophoclem, Euripidem, Anthologiam Graecam et Ciceronem_](https://www.google.com/books/edition/Observationes_criticae_in_Sophoclem_Euri/vzi-VOvtDA0C) (1802)
