@@ -115,6 +115,10 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 [Tjallingi Halbertsmae _adversaria critica_](https://www.google.com/books/edition/Tjallingi_Halbertsmae_adversaria_critica/7TDb93tDdLkC) (1896)
 
+## Hartman
+
+[_De Ovidio poeta commentatio_](https://www.google.com/books/edition/De_Ovidio_poeta_commentatio_scripsit/sz3p0yG4A2wC) (1905)
+
 ## Haupt
 [_In L. Annaei Senecae scripta philosophica_](https://www.google.com/books/edition/Index_lectionum_quae_auspiciis_Regis_Aug/VolPAAAAcAAJ) (1866)
 
