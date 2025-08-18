@@ -125,6 +125,8 @@ _Epistolae quarum pleraeque ad emendationem scriptorum veterum pertinent_: [i (1
 
 _Observationum libri III_ ([1639](https://www.google.com/books/edition/Observationum_libri_III/wWms9LJGJM8C), [1662](https://www.google.com/books/edition/Johannis_Frederici_Gronovii_Observationv/YrNeAAAAcAAJ))
 
+[_Observationvm libri qvatvor_](https://www.google.com/books/edition/Joh_Freder_Gronovii_Observationum_libri/8uH6Xdf2gDMC) (1755)
+
 ## Halbertsma
 
 [Tjallingi Halbertsmae _adversaria critica_](https://www.google.com/books/edition/Tjallingi_Halbertsmae_adversaria_critica/7TDb93tDdLkC) (1896)
