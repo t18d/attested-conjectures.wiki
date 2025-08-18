@@ -100,6 +100,10 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 ## Eyssenhardt
 [Lectiones panegyricae](https://catalog.hathitrust.org/Record/011601054) (1867)
 
+## Fèvre, Tanneguy le
+
+_Epistolae quarum pleraeque ad emendationem scriptorum veterum pertinent_: [i (1659) + ii (1665)](https://www.google.com/books/edition/Tanaquilli_Fabri_Epistolae_quarum_plerae/AmATAAAAQAAJ), [ii (1665)](https://www.google.com/books/edition/Tanaquilli_Fabri_Epistolae_quarum_plerae/LzLxohjuVgoC)
+
 ## Foss
 
 [De loco in quo Prometheus apud Aeschylum vinctus sit](https://www.google.com/books/edition/De_loco_in_quo_Prometheus_apud_Aeschylum/0hE-AAAAcAAJ) (1862)
