@@ -239,6 +239,8 @@ Ehwald: [i (1888)](https://www.google.com/books/edition/P_Ovidius_Naso/boQ1AQAAM
 
 ### met.
 
+[Burman (1727)](https://www.google.com/books/edition/Publii_Ovidii_Nasonis_Metamorphoseon_lib/nouW8E4_VWkC)
+
 [Bothe (1818)](https://www.google.com/books/edition/Metamorphoseon_libri_XV/pTGltnGmzoIC)
 
 [Zingerle (1884)](https://www.google.com/books/edition/P_Ovidius_Nasonis_Carmina_Metamorphoses/LcVGAAAAIAAJ)
