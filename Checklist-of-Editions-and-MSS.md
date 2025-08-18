@@ -121,6 +121,10 @@ _Epistolae quarum pleraeque ad emendationem scriptorum veterum pertinent_: [i (1
 
 [Gildersleeve–Lodge (1894)](https://www.google.com/books/edition/Gildersleeve_s_Latin_Grammar/X8U2HP-49OYC)
 
+## Gronovius
+
+_Observationum libri III_ ([1639](https://www.google.com/books/edition/Observationum_libri_III/wWms9LJGJM8C), [1662](https://www.google.com/books/edition/Johannis_Frederici_Gronovii_Observationv/YrNeAAAAcAAJ))
+
 ## Halbertsma
 
 [Tjallingi Halbertsmae _adversaria critica_](https://www.google.com/books/edition/Tjallingi_Halbertsmae_adversaria_critica/7TDb93tDdLkC) (1896)
