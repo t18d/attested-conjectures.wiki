@@ -217,6 +217,10 @@ Ehwald: [i (1888)](https://www.google.com/books/edition/P_Ovidius_Naso/boQ1AQAAM
 
 [Palmer (1898)](https://www.google.com/books/edition/Heroides/4JWTI37spGoC)
 
+### met.
+
+[Bothe (1818)](https://www.google.com/books/edition/Metamorphoseon_libri_XV/pTGltnGmzoIC)
+
 ## Pervig. Ven.
 
 [Clementi (1928)](https://catalog.hathitrust.org/Record/001221206)
