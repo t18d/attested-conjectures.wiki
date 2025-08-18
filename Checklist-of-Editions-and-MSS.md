@@ -241,6 +241,8 @@ Ehwald: [i (1888)](https://www.google.com/books/edition/P_Ovidius_Naso/boQ1AQAAM
 
 [Burman (1727)](https://www.google.com/books/edition/Publii_Ovidii_Nasonis_Metamorphoseon_lib/nouW8E4_VWkC)
 
+[Lenz (1792)](https://www.google.com/books/edition/Erkl%C3%A4rende_Anmerkungen_zu_Ovids_Metamor/H4hkeLakBW8C)
+
 [Bothe (1818)](https://www.google.com/books/edition/Metamorphoseon_libri_XV/pTGltnGmzoIC)
 
 [Zingerle (1884)](https://www.google.com/books/edition/P_Ovidius_Nasonis_Carmina_Metamorphoses/LcVGAAAAIAAJ)
