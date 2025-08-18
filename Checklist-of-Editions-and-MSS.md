@@ -77,6 +77,10 @@ _Onomasticon Tullianum_, [i (1836)](https://www.google.com/books/edition/Onomast
 
 [_Novae lectiones_](https://www.google.com/books/edition/Novae_lectiones_quibus_continentur_obser/C54UAAAAYAAJ) (1858)
 
+## Costanzi, Giacomo
+
+[_Collectaneorum hecatostys prima Hadriano cardinali dicata. In Ibin Ouidii sarritiones annotationum ultra centum. In eiusdem methamorphoses assumenta: annotationum supra ter centum_](https://www.google.com/books/edition/Iacobi_Constantii_Fanensis_Collectaneoru/Ytz0DyfsXXMC) (1508)
+
 ## Dawes
 
 [_Miscellanea critica in sectiones quinque dispertita_](https://www.google.com/books/edition/Miscellanea_critica_in_sectiones_quinque/zWJHAAAAYAAJ) (1745)
