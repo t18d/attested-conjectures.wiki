@@ -221,6 +221,8 @@ Ehwald: [i (1888)](https://www.google.com/books/edition/P_Ovidius_Naso/boQ1AQAAM
 
 [Bothe (1818)](https://www.google.com/books/edition/Metamorphoseon_libri_XV/pTGltnGmzoIC)
 
+[Magnus (1914)](https://www.google.com/books/edition/P_Ovidi_Nasonis_Metamorphoseon_libri_XV/fHtfAAAAMAAJ)
+
 ## Pervig. Ven.
 
 [Clementi (1928)](https://catalog.hathitrust.org/Record/001221206)
