@@ -42,6 +42,8 @@
 
 [Bentleys Emendationen zu Senecas Tragödien](https://books.google.com/books?id=S5Z1VytAwNwC&pg=PA481) (1882)
 
+[_Ovidius Bentleianus_](https://www.google.com/books/edition/Edmundi_Hedickii_Studia_Bentleiana/_3QyAQAAMAAJ) (1905)
+
 ## Bergk
 
 [Commentationum criticarum specimen II](https://www.google.com/books/edition/_/CEEQiIoE9hsC) (1844)
