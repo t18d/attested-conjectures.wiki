@@ -56,6 +56,10 @@
 
 [Commentationum criticarum specimen VI](https://www.google.com/books/edition/Commentationum_criticarum_specimen_II_VI/PX_nAQJG_C0C) (1851)
 
+## Bothe
+
+[_Vindiciae Ovidianae_](https://www.google.com/books/edition/Vindiciae_Ovidianae/LfJPDf7Je5AC) (1818)
+
 ## Cic.
 
 [Lambinus (1565–66)](https://catalog.hathitrust.org/Record/100220625)
