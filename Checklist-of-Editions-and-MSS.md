@@ -231,6 +231,8 @@ Ehwald: [i (1888)](https://www.google.com/books/edition/P_Ovidius_Naso/boQ1AQAAM
 
 [Bothe (1818)](https://www.google.com/books/edition/Metamorphoseon_libri_XV/pTGltnGmzoIC)
 
+[Zingerle (1884)](https://www.google.com/books/edition/P_Ovidius_Nasonis_Carmina_Metamorphoses/LcVGAAAAIAAJ)
+
 Polle (12th edn, 1888): [ii](https://www.google.com/books/edition/P_Ovidii_Nasonis_Metamorphoses/BVVDAAAAYAAJ)
 
 [Magnus (1914)](https://www.google.com/books/edition/P_Ovidi_Nasonis_Metamorphoseon_libri_XV/fHtfAAAAMAAJ)
