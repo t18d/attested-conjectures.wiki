@@ -249,6 +249,8 @@ Ehwald: [i (1888)](https://www.google.com/books/edition/P_Ovidius_Naso/boQ1AQAAM
 
 ### met.
 
+[Bersmann (1582)](https://www.google.com/books/edition/Pvb_Ovidii_Nasonis_Metamorphoseon_Libri/h7ENAKQogzQC)
+
 [Burman (1727)](https://www.google.com/books/edition/Publii_Ovidii_Nasonis_Metamorphoseon_lib/nouW8E4_VWkC)
 
 Rode (1791): [i](https://www.google.com/books/edition/Des_Publius_Ovidius_Naso_Verwandlungen/yTkHHutLQY4C), [ii](https://www.google.com/books/edition/Des_Publius_Ovidius_Naso_Verwandlungen/DLFoAAAAcAAJ)
