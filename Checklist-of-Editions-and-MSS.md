@@ -99,6 +99,10 @@ _Adversaria_ ([1831](https://www.google.com/books/edition/Petri_Pauli_Dobree_Adv
 
 _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.com/books/edition/Animadversiones_in_Charitonis_Aphrodisie/B041_pmo9EIC), [1783](https://www.google.com/books/edition/Charitonis_Aphrodisiensis_De_Chaerea_Et/DyhUAAAAcAAJ))
 
+## Ehwald
+
+[Jahresbericht über Ovid von 7.1886 — 12.1893](https://www.google.com/books/edition/Jahresbericht_%C3%BCber_die_Fortschritte_der/EEErOF04AA8C) (1895)
+
 ## Estienne, H.
 
 [_Poetae Graeci principes heroici carminis & alii nonnulli_](https://www.google.com/books/edition/Poetae_Graeci_Principes_heroici_carminis/Y3ZeAAAAcAAJ) (1566)
