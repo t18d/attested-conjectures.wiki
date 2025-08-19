@@ -263,6 +263,8 @@ Polle (12th edn, 1888): [ii](https://www.google.com/books/edition/P_Ovidii_Nason
 
 [Magnus (1914)](https://www.google.com/books/edition/P_Ovidi_Nasonis_Metamorphoseon_libri_XV/fHtfAAAAMAAJ)
 
+[Ehwald (1915)](https://www.google.com/books/edition/P_Ovidius_Naso_ex_Rudolphi_Merkelii_reco/xwFOAQAAIAAJ)
+
 ## Pervig. Ven.
 
 [Clementi (1928)](https://catalog.hathitrust.org/Record/001221206)
