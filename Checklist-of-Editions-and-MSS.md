@@ -237,6 +237,8 @@ Heinsius (1658–61): i ([text+notes](https://www.google.com/books/edition/Operu
 
 Ehwald: [i (1888)](https://www.google.com/books/edition/P_Ovidius_Naso/boQ1AQAAMAAJ)
 
+[CPL (1894)](https://www.google.com/books/edition/Corpus_Poetarum_Latinorum_a_Se_Aliisque/pjMOAAAAYAAJ)
+
 [Lewis May (1930)](https://archive.org/details/dli.ministry.16521/)
 
 ### epist.
