@@ -259,6 +259,8 @@ Rode (1791): [i](https://www.google.com/books/edition/Des_Publius_Ovidius_Naso_V
 
 [Bothe (1818)](https://www.google.com/books/edition/Metamorphoseon_libri_XV/pTGltnGmzoIC)
 
+[Korn (1880)](https://www.google.com/books/edition/P_Ovidius_Naso/EXIgmuZNirwC)
+
 [Zingerle (1884)](https://www.google.com/books/edition/P_Ovidius_Nasonis_Carmina_Metamorphoses/LcVGAAAAIAAJ)
 
 Polle (12th edn, 1888): [ii](https://www.google.com/books/edition/P_Ovidii_Nasonis_Metamorphoses/BVVDAAAAYAAJ)
