@@ -402,6 +402,10 @@ Reisig: [text](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/
 
 [Un nuovo commento all’_Hercules Furens_ di Seneca nel quadro della critica recente](https://www.aicc-nazionale.com/app/download/27030010/Atene+e+Roma_n.3-4_1981.pdf) (1981)
 
+## Unger, R.
+
+[_Analecta Propertiana … quaestiones Philetaeas atque emendationes Arnobianas_](https://www.google.com/books/edition/Analecta_Propertiana_scripsit_quaestione/NrEOAAAAQAAJ) (1850)
+
 ## Varro
 [Satires Ménippées. 12. Sexagessis -Testamentum](https://www.persee.fr/doc/efr_0000-0000_1998_edc_9_12) (Cèbe)
 
