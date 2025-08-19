@@ -437,6 +437,10 @@ Ribbeck: [iv (1868)](https://www.google.com/books/edition/P_Vergili_Maronis_oper
 
 [Haupt (1873)](https://www.google.com/books/edition/P_Vergilii_Marionis_Opera/RftZAAAAcAAJ)
 
+## Waddel
+
+[_Animadversiones criticae_](https://www.google.com/books/edition/Georgii_Waddeli_Animadversiones_criticae/6K0TAAAAQAAJ) (1734)
+
 ## Weidner
 [_Kritische Beiträge zur Erklärung der Griechischen Tragiker_](https://hdl.handle.net/2027/coo.31924026460356)
 
