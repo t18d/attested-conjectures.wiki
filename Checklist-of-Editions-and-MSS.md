@@ -452,10 +452,6 @@ Ribbeck: [iv (1868)](https://www.google.com/books/edition/P_Vergili_Maronis_oper
 ## Weidner
 [_Kritische Beiträge zur Erklärung der Griechischen Tragiker_](https://hdl.handle.net/2027/coo.31924026460356)
 
-## Winbolt
-
-[_Latin Hexameter Verse_](https://www.google.com/books/edition/Latin_Hexameter_Verse/yz9xAAAAIAAJ) (1903)
-
 ## Wolf, H.
 [Annotatio locorum aliquot](https://www.digitale-sammlungen.de/de/view/bsb11088512?page=382) (1563)
 
