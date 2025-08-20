@@ -157,6 +157,10 @@ _Observationum libri III_ ([1639](https://www.google.com/books/edition/Observati
 
 [_Kritische Studien zu den griechischen Tragikern_, i: _Eine nothwendige Ergänzung der kritischen Methode_](https://www.google.com/books/edition/Kritische_Studien_zu_der_Griechischen_Tr/f_L_SSoE_WoC) (1865)
 
+## Hellmuth
+
+[Emendations-Versuche zu Ovids Metamorphosen](https://www.google.com/books/edition/Emendations_Versuche_zu_Ovids_Metamorpho/XGgNVZGnFNUC) (1880)
+
 ## Jacob
 [Observationes ad Taciti annales criticae: particula altera](https://www.google.com/books/edition/Einladungsschrift_zu_den_öffentlichen_P/qqBAAAAAcAAJ)
 
