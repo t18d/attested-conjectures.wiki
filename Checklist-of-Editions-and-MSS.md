@@ -265,6 +265,8 @@ Rode (1791): [i](https://www.google.com/books/edition/Des_Publius_Ovidius_Naso_V
 
 Polle (12th edn, 1888): [ii](https://www.google.com/books/edition/P_Ovidii_Nasonis_Metamorphoses/BVVDAAAAYAAJ)
 
+Ehwald: [ii (1898)](https://www.google.com/books/edition/Die_Metamorphosen_des_P_Ovidius_Naso_Buc/vykqAAAAYAAJ)
+
 [Magnus (1914)](https://www.google.com/books/edition/P_Ovidi_Nasonis_Metamorphoseon_libri_XV/fHtfAAAAMAAJ)
 
 [Ehwald (1915)](https://www.google.com/books/edition/P_Ovidius_Naso_ex_Rudolphi_Merkelii_reco/xwFOAQAAIAAJ)
