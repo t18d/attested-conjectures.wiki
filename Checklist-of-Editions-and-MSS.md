@@ -263,6 +263,8 @@ Rode (1791): [i](https://www.google.com/books/edition/Des_Publius_Ovidius_Naso_V
 
 [Bothe (1818)](https://www.google.com/books/edition/Metamorphoseon_libri_XV/pTGltnGmzoIC)
 
+[Merkel (1850)](https://www.google.com/books/edition/P_Ovidius_Naso_Ex_recognitione_R_Merkeli/I9d2Pc9tc3gC)
+
 [Korn (1880)](https://www.google.com/books/edition/P_Ovidius_Naso/EXIgmuZNirwC)
 
 [Zingerle (1884)](https://www.google.com/books/edition/P_Ovidius_Nasonis_Carmina_Metamorphoses/LcVGAAAAIAAJ)
