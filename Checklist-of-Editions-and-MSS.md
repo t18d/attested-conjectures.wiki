@@ -472,6 +472,10 @@ Ribbeck: [iv (1868)](https://www.google.com/books/edition/P_Vergili_Maronis_oper
 
 [_Emendationes M. Tullii Ciceronis epistolarum, Tusculanarum Disputationum_](https://www.google.com/books/edition/Emendationes_M_T_Ciceronis_epistolarum/Myg9AAAAcAAJ) (1840–4)
 
+## Wolf, F. A.
+
+[Vorlesungen über die Tusculanen](https://books.google.com/books?id=AeFON3JI-9UC&pg=PA324) (1829)
+
 ## Wolf, H.
 [Annotatio locorum aliquot](https://www.digitale-sammlungen.de/de/view/bsb11088512?page=382) (1563)
 
