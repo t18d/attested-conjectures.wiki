@@ -125,9 +125,9 @@ _Epistolae quarum pleraeque ad emendationem scriptorum veterum pertinent_: [i (1
 
 [Krohn (1922)](https://www.google.com/books/edition/De_aquaeductu_urbis_Romae_commentarius/onMIAQAAMAAJ)
 
-## Gildersleeve
+## Gebhard
 
-[Gildersleeve–Lodge (1894)](https://www.google.com/books/edition/Gildersleeve_s_Latin_Grammar/X8U2HP-49OYC)
+[_Crepundiorum seu iuvenilium curarum libri tres_](https://www.google.com/books/edition/Jani_Gebhardi_Crepundiorum_seu_iuveniliu/DfuKD9LRUGsC)
 
 ## Gronovius
 
