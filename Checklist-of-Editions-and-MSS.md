@@ -76,6 +76,8 @@ _Onomasticon Tullianum_, [i (1836)](https://www.google.com/books/edition/Onomast
 
 Davies ([1709](https://archive.org/details/bim_eighteenth-century_tusculanae-disputatione_cicero-marcus-tullius_1709), [1723](https://www.google.com/books/edition/M_Tullii_Ciceronis_Tusculanarum_disputat/5ypcAAAAcAAJ), [1730](https://www.google.com/books/edition/M_Tullii_Ciceronis_Tusculanarum_disputat/sRZhAAAAcAAJ), [1805](https://www.google.com/books/edition/M_Tullii_Ciceronis_Tusculanarum_disputat/5jZTAAAAcAAJ))
 
+[Seyffert (1864)](https://www.google.com/books/edition/M_Tulli_Ciceronis_Tusculanarum_disputati/UoUCAAAAQAAJ)
+
 ### fin.
 
 Madvig ([1839](https://www.google.com/books/edition/M_Tulli_Ciceronis_De_finibus_bonorum_et/DgUS02fW7JgC), [1869](https://www.google.com/books/edition/M_Tullii_Ciceronis_De_finibus_bonorum_et/vPm8y_81B8IC))
