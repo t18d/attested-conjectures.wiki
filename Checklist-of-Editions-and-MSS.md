@@ -68,6 +68,10 @@
 
 _Onomasticon Tullianum_, [i (1836)](https://www.google.com/books/edition/Onomasticon_Tullianum_continens_M_Tullii/LfM9AAAAcAAJ)
 
+### Tusc.
+
+Davies ([1709](https://archive.org/details/bim_eighteenth-century_tusculanae-disputatione_cicero-marcus-tullius_1709), [1723](https://www.google.com/books/edition/M_Tullii_Ciceronis_Tusculanarum_disputat/5ypcAAAAcAAJ), [1730](https://www.google.com/books/edition/M_Tullii_Ciceronis_Tusculanarum_disputat/sRZhAAAAcAAJ))
+
 ## Classen
 [Joannis Classeni symbolarum criticarum: particula altera](https://hdl.handle.net/2027/uiuo.ark:/13960/t6zw33k7g)
 
