@@ -452,6 +452,10 @@ Ribbeck: [iv (1868)](https://www.google.com/books/edition/P_Vergili_Maronis_oper
 ## Weidner
 [_Kritische Beiträge zur Erklärung der Griechischen Tragiker_](https://hdl.handle.net/2027/coo.31924026460356)
 
+## Wesenberg
+
+[_Emendationes M. Tullii Ciceronis epistolarum, Tusculanarum Disputationum_](https://www.google.com/books/edition/Emendationes_M_T_Ciceronis_epistolarum/Myg9AAAAcAAJ) (1840–4)
+
 ## Wolf, H.
 [Annotatio locorum aliquot](https://www.digitale-sammlungen.de/de/view/bsb11088512?page=382) (1563)
 
