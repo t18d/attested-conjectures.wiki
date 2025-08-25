@@ -70,7 +70,7 @@ _Onomasticon Tullianum_, [i (1836)](https://www.google.com/books/edition/Onomast
 
 ### Tusc.
 
-Davies ([1709](https://archive.org/details/bim_eighteenth-century_tusculanae-disputatione_cicero-marcus-tullius_1709), [1723](https://www.google.com/books/edition/M_Tullii_Ciceronis_Tusculanarum_disputat/5ypcAAAAcAAJ), [1730](https://www.google.com/books/edition/M_Tullii_Ciceronis_Tusculanarum_disputat/sRZhAAAAcAAJ))
+Davies ([1709](https://archive.org/details/bim_eighteenth-century_tusculanae-disputatione_cicero-marcus-tullius_1709), [1723](https://www.google.com/books/edition/M_Tullii_Ciceronis_Tusculanarum_disputat/5ypcAAAAcAAJ), [1730](https://www.google.com/books/edition/M_Tullii_Ciceronis_Tusculanarum_disputat/sRZhAAAAcAAJ), [1805](https://www.google.com/books/edition/M_Tullii_Ciceronis_Tusculanarum_disputat/5jZTAAAAcAAJ))
 
 ## Classen
 [Joannis Classeni symbolarum criticarum: particula altera](https://hdl.handle.net/2027/uiuo.ark:/13960/t6zw33k7g)
