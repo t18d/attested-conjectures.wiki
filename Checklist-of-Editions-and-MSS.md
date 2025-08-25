@@ -36,6 +36,10 @@
 
 > diss. Gron.
 
+## Bake
+
+_Scholica hypomnemata_: [iii–iv](https://www.google.com/books/edition/Scholica_hypomnemata/waEUAAAAYAAJ) (1844–52)
+
 ## Bentley
 
 [Notes on the Odyssey](https://hdl.handle.net/2027/mdp.39015039331114?urlappend=%3Bseq=36%3Bownerid=9007199255361549-38)
