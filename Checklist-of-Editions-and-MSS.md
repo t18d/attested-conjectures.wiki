@@ -74,7 +74,7 @@ Davies ([1709](https://archive.org/details/bim_eighteenth-century_tusculanae-dis
 
 ### fin.
 
-[Madvig (1869)](https://www.google.com/books/edition/M_Tullii_Ciceronis_De_finibus_bonorum_et/vPm8y_81B8IC)
+Madvig ([1839](https://www.google.com/books/edition/M_Tulli_Ciceronis_De_finibus_bonorum_et/DgUS02fW7JgC), [1869](https://www.google.com/books/edition/M_Tullii_Ciceronis_De_finibus_bonorum_et/vPm8y_81B8IC))
 
 ## Classen
 [Joannis Classeni symbolarum criticarum: particula altera](https://hdl.handle.net/2027/uiuo.ark:/13960/t6zw33k7g)
