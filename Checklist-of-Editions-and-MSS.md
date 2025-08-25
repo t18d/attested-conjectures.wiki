@@ -60,6 +60,10 @@
 
 [_Vindiciae Ovidianae_](https://www.google.com/books/edition/Vindiciae_Ovidianae/LfJPDf7Je5AC) (1818)
 
+## Bouhier
+
+[_Remarques sur les Tusculanes de Cicéron_](https://www.google.com/books/edition/_/mdcPAAAAQAAJ?sa=X&ved=2ahUKEwiwzMeP_qWPAxVAweYEHVYwGtsQ7_IDKAB6BAgWEAM) (1737)
+
 ## Cic.
 
 [Lambinus (1565–66)](https://catalog.hathitrust.org/Record/100220625)
