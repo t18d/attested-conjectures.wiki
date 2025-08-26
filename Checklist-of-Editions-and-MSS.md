@@ -18,13 +18,6 @@
 
 [_Emendationes Epicureae_](https://catalog.hathitrust.org/Record/009467706) (1913)
 
-## _Atene e Roma_
-
-[back issues](https://onlinebooks.library.upenn.edu/webbin/serial?id=ateneroma)
-
-## Ath.
-[Casaubon–Kaibel synoptic Athenaeus](https://www.digitalathenaeus.org/tools/Casaubon-Kaibel_converter/)
-
 ## Baehrens, E.
 [On Jeep](https://zs.thulb.uni-jena.de/receive/jportal_jparticle_00146715) (1875)
 
@@ -73,8 +66,6 @@ _Scholica hypomnemata_: [iii–iv](https://www.google.com/books/edition/Scholica
 [Lambinus (1565–66)](https://catalog.hathitrust.org/Record/100220625)
 
 [Ernesti (1774)](https://catalog.hathitrust.org/Record/008691982)
-
-_Onomasticon Tullianum_, [i (1836)](https://www.google.com/books/edition/Onomasticon_Tullianum_continens_M_Tullii/LfM9AAAAcAAJ)
 
 ### Tusc.
 
@@ -334,12 +325,6 @@ Ehwald: [ii (1898)](https://www.google.com/books/edition/Die_Metamorphosen_des_P
 Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC), [1798](https://www.google.com/books/edition/Pindari_Carmina_cum_lectionis_varietate/0V026dqoRA8C), [1817](https://www.google.com/books/edition/Carmina/mwFDAQAAMAAJ))
 
 [Ty. Mommsen (1866)](https://archive.org/details/bub_gb_bCMPVAxwVRYC)
-
-## Pomponius
-
-[_Grammaticae compendium_](https://www.google.com/books/edition/Grammaticae_compendium/1WxIcnwNXPgC) (1484)
-
-See further Keith Percival, ‘[Pomponio Leto's Grammatical Writings](http://www.repertoriumpomponianum.it/themata/grammatical_writings.htm)’, Repertorium Pomponianum.
 
 ## Purgold
 
