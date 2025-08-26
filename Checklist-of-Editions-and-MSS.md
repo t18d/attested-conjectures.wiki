@@ -430,6 +430,11 @@ Reisig: [text](https://www.google.com/books/edition/Sophoclis_Oedipus_in_Colono/
 
 [Blaydes (1870)](https://www.google.com/books/edition/The_Philoctetes_of_Sophocles/NmcIAQAAMAAJ)
 
+## Stat.
+### Theb.
+
+[Klotz (1908)](https://www.google.com/books/edition/P_Papini_Stati_Thebais/13-U1CQYIf8C)
+
 ## Sturel
 [_Jacques Amyot: traducteur des Vies parallèles de Plutarque_](https://www.google.com/books/edition/Jacques_Amyot_traducteur_des_Vies_parall/1JsKPFdikPIC)
 
