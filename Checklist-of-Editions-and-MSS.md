@@ -78,6 +78,8 @@ _Onomasticon Tullianum_, [i (1836)](https://www.google.com/books/edition/Onomast
 
 ### Tusc.
 
+[Beroaldus (1496)](https://www.google.com/books/edition/Tusculanae_disputationes/uXeHgQeJu24C)
+
 [Camerarius (1543)](https://www.google.com/books/edition/Commentarii_Explicationum_in_reliquos_qu/oUhXAAAAcAAJ)
 
 Davies ([1709](https://archive.org/details/bim_eighteenth-century_tusculanae-disputatione_cicero-marcus-tullius_1709), [1723](https://www.google.com/books/edition/M_Tullii_Ciceronis_Tusculanarum_disputat/5ypcAAAAcAAJ), [1730](https://www.google.com/books/edition/M_Tullii_Ciceronis_Tusculanarum_disputat/sRZhAAAAcAAJ), [1805](https://www.google.com/books/edition/M_Tullii_Ciceronis_Tusculanarum_disputat/5jZTAAAAcAAJ))
