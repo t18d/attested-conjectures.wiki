@@ -90,6 +90,8 @@ Davies ([1709](https://archive.org/details/bim_eighteenth-century_tusculanae-dis
 
 [Baiter (1861)](https://books.google.com/books?id=Twle3y5nVfEC&pg=PA207)
 
+[Baiter (1863)](https://www.google.com/books/edition/M_Tullii_Ciceronis_opera_quae_supersunt/tGPuA3LRcqsC)
+
 Heine ([1864](https://www.google.com/books/edition/Ciceronis_Tusculanarum_disputationum_lib/G5h7IMxhJcMC), [1873](https://www.google.com/books/edition/Tusculanarum_disputationum_libri_V/5vUyAQAAIAAJ))
 
 [Seyffert (1864)](https://www.google.com/books/edition/M_Tulli_Ciceronis_Tusculanarum_disputati/UoUCAAAAQAAJ)
