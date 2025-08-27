@@ -210,8 +210,6 @@ _Observationum libri III_ ([1639](https://www.google.com/books/edition/Observati
 
 ## Madvig
 
-De formarum quarundam verbi Latini natura et usu disputationes: [i (1835)](https://www.google.com/books/edition/De_formarum_quarundam_verbi_Latini_natur/OZ_FVnypRtoC), [ii (1836)](https://www.google.com/books/edition/Jo_Nic_Madvigii_de_formarum_quarundam_ve/-ZFEAAAAcAAJ)
-
 [Epistola critica ad. C. Halmium](https://books.google.com/books?id=oEVEAAAAcAAJ&pg=PA664#v=onepage&q&f=false) (1855)
 
 > re Rab. Post.
