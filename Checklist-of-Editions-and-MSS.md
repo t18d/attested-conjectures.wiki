@@ -184,6 +184,10 @@ _Observationum libri III_ ([1639](https://www.google.com/books/edition/Observati
 
 [Emendations-Versuche zu Ovids Metamorphosen](https://www.google.com/books/edition/Emendations_Versuche_zu_Ovids_Metamorpho/XGgNVZGnFNUC) (1880)
 
+## Iuv.
+
+[Housman (1905)](https://www.google.com/books/edition/Q_Horatii_Flacci_Epistola_ad_Pisones_Edi/dPnb4qh8HrkC)
+
 ## Jacob
 [Observationes ad Taciti annales criticae: particula altera](https://www.google.com/books/edition/Einladungsschrift_zu_den_öffentlichen_P/qqBAAAAAcAAJ)
 
