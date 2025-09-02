@@ -393,7 +393,7 @@ See further Pascale Paré-Rey, _Histoire culturelle des éditions latines des tr
 
 ### benef.
 
-[Gertz (1876)](https://www.google.com/books/edition/L_Annaei_Senecae_libri_De_beneficiis_et/UIcCAAAAQAAJ)
+[Gertz (1876)](https://www.google.com/books/edition/Libri_de_Beneficiis_et_de_Clementia/HPdCAQAAMAAJ)
 
 ## Soph.
 
