@@ -249,6 +249,10 @@ FCG: [iii (1840)](https://www.google.com/books/edition/Fragmenta_Comicorum_Gr%C3
 
 > _Progr. Ulm. a. 1851_ in Sjörgen
 
+## Müller, C. G.
+
+[_Ad C. Suetonium Tranquillum observationes_](https://www.google.com/books/edition/Ad_C_Suetonium_Tranquillum_observationes/v4E9AAAAcAAJ) (1804)
+
 ## Nauck
 
 [_Mélanges gréco-romains_, 6 vols](https://catalog.hathitrust.org/Record/008697220)
@@ -382,6 +386,10 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC)
 Gronovius ([1661](https://www.google.com/books/edition/L_Annaei_Senecae_Tragoediae/WCATAAAAQAAJ)/[1662](https://www.google.com/books/edition/L_Annaei_tragoediae_I_F_Gronovius_recens/HLDo886usfEC))
 
 See further Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies de Sénèque (1478–1878)_.
+
+### benef.
+
+[Gertz (1876)](https://www.google.com/books/edition/L_Annaei_Senecae_libri_De_beneficiis_et/UIcCAAAAQAAJ)
 
 ## Soph.
 
