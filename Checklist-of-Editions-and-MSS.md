@@ -389,6 +389,8 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC)
 
 [Del Río (1594)](https://www.google.com/books/edition/Martini_Antonii_Delrii_ex_Societate_Iesu/wsNDxpxqZNgC) = Del Río (1593–4), iii
 
+[Gruterus (1594)](https://www.google.com/books/edition/L_Annaeus_Seneca_a_M_Antonio_Mureto_corr/dWyBKhkamFwC)
+
 [Lipsius (1605)](https://www.google.com/books/edition/L_Annaei_Senecae_philosophi_Opera_quae_e/Alp0Pdo1kjcC)
 
 [Farnaby (1613)](https://www.google.com/books/edition/L_et_M_Annaei_Senecae_atque_aliorum_trag/racUAAAAQAAJ)
