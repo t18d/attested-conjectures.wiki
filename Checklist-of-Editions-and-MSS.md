@@ -132,6 +132,8 @@ _Animadversiones in Charitonis Aphrodisiensis …_ ([1750](https://www.google.co
 
 [_Annotationes in Sophoclem et Euripidem_](https://www.google.com/books/edition/Annotationes_in_Sophoclem_et_Euripidem/l_XJ39qU7CYC) (1568)
 
+[_Ad Senecae lectionem proodopœïa_](https://www.google.com/books/edition/Ad_Senecae_lectionem_proodopoe%C3%AFa/uL8A2knK_CoC) (1586)
+
 ## Eyssenhardt
 [Lectiones panegyricae](https://catalog.hathitrust.org/Record/011601054) (1867)
 
