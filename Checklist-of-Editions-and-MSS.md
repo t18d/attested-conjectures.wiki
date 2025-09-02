@@ -381,7 +381,11 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC)
 
 ## Sen. fil.
 
+[Pincianus (1536)](https://www.google.com/books/edition/Fernandi_Pinciani_In_omnia_L_Annei_Senec/D-lQPPJkL2AC)
+
 [Del Río (1576)](https://www.google.com/books/edition/In_Senecae_Tragoedias_X_commentarii_Mart/v0g8AAAAcAAJ)
+
+[Muretus (1585)](https://www.google.com/books/edition/L_Annaeus_Seneca_a_M_Antonio_Mureto_corr/-w1at_OyQawC)
 
 [Del Río (1594)](https://www.google.com/books/edition/Martini_Antonii_Delrii_ex_Societate_Iesu/wsNDxpxqZNgC) = Del Río (1593–4), iii
 
