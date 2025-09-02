@@ -383,6 +383,8 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC)
 
 [Farnaby (1613)](https://www.google.com/books/edition/L_et_M_Annaei_Senecae_atque_aliorum_trag/racUAAAAQAAJ)
 
+Gronovius ([1649](https://www.google.com/books/edition/Joh_Fred_Gronovii_Ad_L_M_Annaeos_Senecas/Ubkf9Z0MtU4C), [1658](https://www.google.com/books/edition/Joh_Fred_Gronovii_ad_L_M_Annaeos_Senecae/viI5gm7dG5QC))
+
 Gronovius ([1661](https://www.google.com/books/edition/L_Annaei_Senecae_Tragoediae/WCATAAAAQAAJ)/[1662](https://www.google.com/books/edition/L_Annaei_tragoediae_I_F_Gronovius_recens/HLDo886usfEC))
 
 See further Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies de Sénèque (1478–1878)_.
