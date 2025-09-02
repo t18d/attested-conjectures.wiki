@@ -381,6 +381,8 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC)
 
 [Del Río (1594)](https://www.google.com/books/edition/Martini_Antonii_Delrii_ex_Societate_Iesu/wsNDxpxqZNgC) = Del Río (1593–4), iii
 
+[Lipsius (1605)](https://www.google.com/books/edition/L_Annaei_Senecae_philosophi_Opera_quae_e/Alp0Pdo1kjcC)
+
 [Farnaby (1613)](https://www.google.com/books/edition/L_et_M_Annaei_Senecae_atque_aliorum_trag/racUAAAAQAAJ)
 
 Gronovius ([1649](https://www.google.com/books/edition/Joh_Fred_Gronovii_Ad_L_M_Annaeos_Senecas/Ubkf9Z0MtU4C), [1658](https://www.google.com/books/edition/Joh_Fred_Gronovii_ad_L_M_Annaeos_Senecae/viI5gm7dG5QC))
