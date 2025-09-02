@@ -39,7 +39,7 @@ _Scholica hypomnemata_: [iii–iv](https://www.google.com/books/edition/Scholica
 
 [Bentleys Emendationen zu Senecas Tragödien](https://books.google.com/books?id=S5Z1VytAwNwC&pg=PA481) (1882)
 
-[_Ovidius Bentleianus_](https://www.google.com/books/edition/Edmundi_Hedickii_Studia_Bentleiana/_3QyAQAAMAAJ) (1905)
+Hedicke: [ii (1899)](https://www.google.com/books/edition/Studia_Bentleiana/3pG-XjsHOaAC), [v (1905)](https://www.google.com/books/edition/Edmundi_Hedickii_Studia_Bentleiana/_3QyAQAAMAAJ)
 
 ## Bergk
 
