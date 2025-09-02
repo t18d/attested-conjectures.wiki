@@ -188,6 +188,10 @@ _Observationum libri III_ ([1639](https://www.google.com/books/edition/Observati
 
 [Rzach<sup>3</sup> (1913)](https://www.google.com/books/edition/Hesiodi_Carmina_recensuit_Aloisius_Rzach/x_tRAQAAMAAJ)
 
+## Hor.
+
+Bentley ([1711](https://www.google.com/books/edition/Q_Horatius_Flaccus_ex_recensione_cum_not/YfJWAAAAYAAJ)<sup>1</sup>, [1713](https://www.google.com/books/edition/Quintus_Horatius_Flaccus_ex_recensione_e/g0A251Mfnc4C)<sup>2</sup>)
+
 ## Iuv.
 
 [Housman (1905)](https://www.google.com/books/edition/Q_Horatii_Flacci_Epistola_ad_Pisones_Edi/dPnb4qh8HrkC)
