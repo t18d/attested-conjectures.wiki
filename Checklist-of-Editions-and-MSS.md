@@ -416,6 +416,8 @@ Gronovius ([1661](https://www.google.com/books/edition/L_Annaei_Senecae_Tragoedi
 
 Fickert: [i (1842)](https://www.google.com/books/edition/L_Annaei_Senecae_Opera/ZkvwLtJP40UC), [ii (1843)](https://www.google.com/books/edition/L_Annaei_Senecae_Ad_aebutium_liberalem_D/A_XSsbxb71QC), [iii (1845)](https://www.google.com/books/edition/L_Annaei_Senecae_Opera/Vv0RAAAAIAAJ)
 
+Haase: [i (1852)](https://www.google.com/books/edition/L_Annaei_Senecae_opera_quae_supersunt/aK7C83njgc8C), [ii (1852)](https://www.google.com/books/edition/L_Annaei_Senecae_opera_quae_supersunt/2CS0eR3tmuQC), [iii (1853)](https://www.google.com/books/edition/L_Annaei_Senecae_opera_quae_supersunt/cS8TAAAAQAAJ)
+
 See further Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies de Sénèque (1478–1878)_.
 
 ### benef.
