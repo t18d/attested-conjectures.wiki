@@ -61,6 +61,9 @@ Hedicke: [ii (1899)](https://www.google.com/books/edition/Studia_Bentleiana/3pG-
 
 [_Remarques sur les Tusculanes de Cicéron_](https://www.google.com/books/edition/_/mdcPAAAAQAAJ?sa=X&ved=2ahUKEwiwzMeP_qWPAxVAweYEHVYwGtsQ7_IDKAB6BAgWEAM) (1737)
 
+## Castiglioni
+[Studi Anneani, V. Osservazioni ai libri ‘de Clementia’](https://books.google.com/books?id=UTLSAAAAMAAJ&pg=RA1-PA75) (1921)
+
 ## Cic.
 
 [Lambinus (1565–66)](https://catalog.hathitrust.org/Record/100220625)
