@@ -174,6 +174,8 @@ _Observationum libri III_ ([1639](https://www.google.com/books/edition/Observati
 ## Haupt
 [_In L. Annaei Senecae scripta philosophica_](https://www.google.com/books/edition/Index_lectionum_quae_auspiciis_Regis_Aug/VolPAAAAcAAJ) (1866)
 
+_Opuscula_: [ii (1876)](https://www.google.com/books/edition/Mauricii_Hauptii_opuscula/t9gFAAAAQAAJ), [iii (1876)](https://www.google.com/books/edition/Opuscula/lqY4AQAAMAAJ)
+
 ## Heath
 
 [Notae sive lectiones ad tragicorum graecorum veterum](https://www.google.com/books/edition/Notae_sive_lectiones_ad_Tragicorum_graec/5Hz_pdQgblIC) (1762)
