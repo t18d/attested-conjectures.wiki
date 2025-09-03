@@ -420,9 +420,11 @@ Haase: [i (1852)](https://www.google.com/books/edition/L_Annaei_Senecae_opera_qu
 
 See further Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies de Sénèque (1478–1878)_.
 
-### benef.
+### benef./clem.
 
 [Gertz (1876)](https://www.google.com/books/edition/Libri_de_Beneficiis_et_de_Clementia/HPdCAQAAMAAJ)
+
+Hosius ([1900](https://www.google.com/books/edition/De_beneficiis_libri_VII/o5cGAQAAIAAJ), [1914](https://www.google.com/books/edition/Opera_quae_supersunt_fasc_2_De_beneficii/LcEzAQAAMAAJ))
 
 ## Soph.
 
