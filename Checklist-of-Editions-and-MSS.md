@@ -249,6 +249,10 @@ FCG: [iii (1840)](https://www.google.com/books/edition/Fragmenta_Comicorum_Gr%C3
 
 > cites the Fröhlich Nachlass
 
+## Modius
+
+[_Novantiquae lectiones, tributae in epistolas centum_](https://www.google.com/books/edition/Franc_Modi_Brug_Nouantiquae_lectiones_tr/uhHnuI_ZENEC)
+
 ## Moser
 
 [Symbolarum criticarum ad Ciceronem specimen octavum](https://books.google.com/books?id=7vBNAAAAcAAJ)
