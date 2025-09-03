@@ -359,8 +359,10 @@ Heyne ([1773](https://www.google.com/books/edition/Pindari_Carmina/tvSoyp62DVsC)
 [Animadversiones ad Sophoclem](https://www.google.com/books/edition/Animadversiones_ad_Sophoclem/FNO-Mt1Ze9EC) (1753)
 
 ## Richter
-
 [Bemerkungen und Verbesserungen zu einigen Reden des Cicero](https://books.google.com/books?id=05ZBAAAAYAAJ&pg=PA1#v=onepage&q=confirmatam&f=false) (1861)
+
+## Rossbach
+[Disquisitionum de Senecae filii scriptis criticarum capita II](https://www.google.com/books/edition/Disquisitionum_de_Senecae_filii_scriptis/qkOsUvXbJLgC) (1882)
 
 ## Rothmaler
 [Emendationum Ovidianarum specimen](https://digital.ub.uni-duesseldorf.de/ulbdsp/periodical/pageview/6622515)
