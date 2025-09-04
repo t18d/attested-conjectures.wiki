@@ -414,6 +414,8 @@ Gronovius ([1649](https://www.google.com/books/edition/Joh_Fred_Gronovii_Ad_L_M_
 
 Gronovius ([1661](https://www.google.com/books/edition/L_Annaei_Senecae_Tragoediae/WCATAAAAQAAJ)/[1662](https://www.google.com/books/edition/L_Annaei_tragoediae_I_F_Gronovius_recens/HLDo886usfEC))
 
+Ruhkopf: [iv (1808)](https://www.google.com/books/edition/L_Annaei_Senecae_philosophi_opera_omnia/-aZESV4LAIAC)
+
 Fickert: [i (1842)](https://www.google.com/books/edition/L_Annaei_Senecae_Opera/ZkvwLtJP40UC), [ii (1843)](https://www.google.com/books/edition/L_Annaei_Senecae_Ad_aebutium_liberalem_D/A_XSsbxb71QC), [iii (1845)](https://www.google.com/books/edition/L_Annaei_Senecae_Opera/Vv0RAAAAIAAJ)
 
 Haase: [i (1852)](https://www.google.com/books/edition/L_Annaei_Senecae_opera_quae_supersunt/aK7C83njgc8C), [ii (1852)](https://www.google.com/books/edition/L_Annaei_Senecae_opera_quae_supersunt/2CS0eR3tmuQC), [iii (1853)](https://www.google.com/books/edition/L_Annaei_Senecae_opera_quae_supersunt/cS8TAAAAQAAJ)
