@@ -54,12 +54,13 @@ Hedicke: [ii (1899)](https://www.google.com/books/edition/Studia_Bentleiana/3pG-
 [Commentationum criticarum specimen VI](https://www.google.com/books/edition/Commentationum_criticarum_specimen_II_VI/PX_nAQJG_C0C) (1851)
 
 ## Bothe
-
 [_Vindiciae Ovidianae_](https://www.google.com/books/edition/Vindiciae_Ovidianae/LfJPDf7Je5AC) (1818)
 
 ## Bouhier
-
 [_Remarques sur les Tusculanes de Cicéron_](https://www.google.com/books/edition/_/mdcPAAAAQAAJ?sa=X&ved=2ahUKEwiwzMeP_qWPAxVAweYEHVYwGtsQ7_IDKAB6BAgWEAM) (1737)
+
+## Buck, J.
+[Seneca De beneficiis und De clementia in der Ueberlieferung](https://www.google.com/books/edition/Seneca_De_beneficiis_und_De_clementia_in/e-YTAQAAIAAJ) (1908)
 
 ## Castiglioni
 [Studi Anneani, V. Osservazioni ai libri ‘de Clementia’](https://books.google.com/books?id=UTLSAAAAMAAJ&pg=RA1-PA75) (1921)
