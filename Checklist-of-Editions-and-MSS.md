@@ -418,6 +418,8 @@ Fickert: [i (1842)](https://www.google.com/books/edition/L_Annaei_Senecae_Opera/
 
 Haase: [i (1852)](https://www.google.com/books/edition/L_Annaei_Senecae_opera_quae_supersunt/aK7C83njgc8C), [ii (1852)](https://www.google.com/books/edition/L_Annaei_Senecae_opera_quae_supersunt/2CS0eR3tmuQC), [iii (1853)](https://www.google.com/books/edition/L_Annaei_Senecae_opera_quae_supersunt/cS8TAAAAQAAJ)
 
+Haase: [iii (1878)](https://www.google.com/books/edition/L_Annaei_Senecae_opera_quae_supersunt_re/xc8IAAAAQAAJ)
+
 See further Pascale Paré-Rey, _Histoire culturelle des éditions latines des tragédies de Sénèque (1478–1878)_.
 
 ### benef./clem.
