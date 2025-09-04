@@ -431,9 +431,15 @@ See further Pascale Paré-Rey, _Histoire culturelle des éditions latines des tr
 
 Hosius ([1900](https://www.google.com/books/edition/De_beneficiis_libri_VII/o5cGAQAAIAAJ), [1914](https://www.google.com/books/edition/Opera_quae_supersunt_fasc_2_De_beneficii/LcEzAQAAMAAJ))
 
+### benef.
+
+[Préchac (1926)](https://www.google.com/books/edition/S%C3%A9n%C3%A8que_Des_bienfaits/haUfAAAAMAAJ)
+
 ### clem.
 
 [Calvin (1532)](https://www.google.com/books/edition/Libri_duo_de_clementia_ad_Neronem_Caesar/pkM8AAAAcAAJ)
+
+[Préchac (1921)](https://www.google.com/books/edition/De_la_cl%C3%A9mence/-5RfAAAAMAAJ)
 
 ## Soph.
 
