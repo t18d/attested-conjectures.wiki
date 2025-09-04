@@ -19,9 +19,9 @@
 [_Emendationes Epicureae_](https://catalog.hathitrust.org/Record/009467706) (1913)
 
 ## Baehrens, E.
-[On Jeep](https://zs.thulb.uni-jena.de/receive/jportal_jparticle_00146715) (1875)
+[on Jeep](https://zs.thulb.uni-jena.de/receive/jportal_jparticle_00146715) (1875)
 
-> plus more conjectures
+[on Gertz](https://books.google.com/books?id=cioaJqrx-K8C&pg=PA62) (1877)
 
 ## Baehrens, W. A.
 
