@@ -200,6 +200,10 @@ _Opuscula_: [ii (1876)](https://www.google.com/books/edition/Mauricii_Hauptii_op
 
 Bentley ([1711](https://www.google.com/books/edition/Q_Horatius_Flaccus_ex_recensione_cum_not/YfJWAAAAYAAJ)<sup>1</sup>, [1713](https://www.google.com/books/edition/Quintus_Horatius_Flaccus_ex_recensione_e/g0A251Mfnc4C)<sup>2</sup>)
 
+## Hyp.
+
+Blass ([1869](https://books.google.com/books?id=_4vmuCW4b3IC)<sup>1</sup>, [1894](https://archive.org/details/hyperidisoratio00hype)<sup>2</sup>)
+
 ## Iuv.
 
 [Housman (1905)](https://www.google.com/books/edition/Q_Horatii_Flacci_Epistola_ad_Pisones_Edi/dPnb4qh8HrkC)
