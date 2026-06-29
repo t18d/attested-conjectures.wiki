@@ -29,6 +29,10 @@
 
 > diss. Gron.
 
+## Baiter–Sauppe (1845–50)
+
+_Oratores Attici_: [ii (1850)](https://archive.org/details/bub_gb_a8RAAAAAcAAJ)
+
 ## Bake
 
 _Scholica hypomnemata_: [iii–iv](https://www.google.com/books/edition/Scholica_hypomnemata/waEUAAAAYAAJ) (1844–52)
@@ -202,7 +206,7 @@ Bentley ([1711](https://www.google.com/books/edition/Q_Horatius_Flaccus_ex_recen
 
 ## Hyp.
 
-Blass ([1869](https://books.google.com/books?id=_4vmuCW4b3IC)<sup>1</sup>, [1894](https://archive.org/details/hyperidisoratio00hype)<sup>2</sup>)
+Blass ([1869](https://books.google.com/books?id=_4vmuCW4b3IC)<sup>1</sup>, [1894](https://archive.org/details/hyperidisoratio00hype)<sup>3</sup>)
 
 ## Iuv.
 
